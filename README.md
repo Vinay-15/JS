@@ -1,6 +1,6 @@
 # AI Infra New-Grad Job Watch
 
-**Last updated:** 2026-12-05 03:52 MST · **89 open roles** · **0 new in the last 24 hours** · 46 of 48 sources read
+**Last updated:** 2026-12-05 12:12 MST · **89 open roles** · **0 new in the last 24 hours** · 46 of 48 sources read
 
 US new-grad and early-career roles in AI/ML infrastructure, checked every 30 minutes. Roles that say they can't sponsor, need US citizenship or a security clearance, are internships, or ask for 3+ years are left out. 🆕 marks roles first seen in the last 24 hours; ⭐ marks infra titles.
 
@@ -59,17 +59,17 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Dec 05 03:52 | **Figure AI** | ⭐ PCBA Reliability Engineer - All Levels | San Jose, CA | 2026-11-09 | 2+ yrs | Not stated | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4728462006) |
 | Dec 05 03:52 | **SambaNova** | ⭐ Machine Learning Engineer - New Grad | Austin, Texas, United States; San Jose, California, Unite… | 2026-11-03 | New grad | Not stated | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6240725004) |
 | Dec 05 03:52 | **Together AI** | ⭐ (Senior/Junior AI Inference Reliability Engineer, Compute Infra | San Francisco | 2026-10-27 | New grad | Not stated | [Apply](https://job-boards.greenhouse.io/togetherai/jobs/5268939007) |
-| Dec 05 03:52 | **SambaNova** | ⭐ Cloud Platform Engineer - New Grad | Austin, Texas, United States; San Jose, California, Unite… | 2026-10-27 | New grad | Not stated | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224940004) |
 | Dec 05 03:52 | **SambaNova** | ⭐ Compiler Engineer - New Grad | Austin, Texas, United States; San Jose, California, Unite… | 2026-10-27 | New grad | Not stated | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224835004) |
-| Dec 05 03:52 | **SambaNova** | ⭐ ML Infrastructure Engineer - New Grad | Austin, Texas, United States; San Jose, California, Unite… | 2026-10-27 | New grad | Not stated | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224938004) |
 | Dec 05 03:52 | **SambaNova** | ⭐ Runtime Engineer - New Grad | Austin, Texas, United States; San Jose, California, Unite… | 2026-10-27 | New grad | Not stated | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224843004) |
+| Dec 05 03:52 | **SambaNova** | ⭐ ML Infrastructure Engineer - New Grad | Austin, Texas, United States; San Jose, California, Unite… | 2026-10-27 | New grad | Not stated | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224938004) |
+| Dec 05 03:52 | **SambaNova** | ⭐ Cloud Platform Engineer - New Grad | Austin, Texas, United States; San Jose, California, Unite… | 2026-10-27 | New grad | Not stated | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224940004) |
 | Dec 05 03:52 | **SambaNova** | ⭐ AI Performance Engineer - New Grad | Austin, Texas, United States; San Jose, California, Unite… | 2026-10-20 | New grad | Not stated | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224936004) |
 | Dec 05 03:52 | **Etched** | ⭐ Internal Acceleration, Engineer (Production) | San Jose (United States) | 2026-10-15 | 1+ yrs | Not stated | [Apply](https://jobs.ashbyhq.com/Etched/778a762d-4a30-4a8b-aad9-ee18855ce75c) |
 | Dec 05 03:52 | **Etched** | ⭐ Internal Acceleration, Research Engineer (Production) | San Jose (United States) | 2026-10-15 | 1+ yrs | Not stated | [Apply](https://jobs.ashbyhq.com/Etched/85731463-f580-48dc-870b-5ba305a22fe4) |
 | Dec 05 03:52 | **Perplexity** | ⭐ Member of Technical Staff (New Grad) | San Francisco (United States) | 2026-09-28 | New grad | Not stated | [Apply](https://jobs.ashbyhq.com/Perplexity/5a4cec8b-5688-497c-a5ec-884f75d09511) |
 | Dec 05 03:52 | **Perplexity** | ⭐ Member of Technical Staff, AI Products (Early Career - Industry) | San Francisco (United States) | 2026-09-23 | New grad | Not stated | [Apply](https://jobs.ashbyhq.com/Perplexity/daa9120e-94ff-46e0-b4bd-4d2d290cb409) |
-| Dec 05 03:52 | **Nuro** | ⭐ Software Engineer, ML Inference Platform | Mountain View, California (HQ) | 2026-08-11 | 1+ yrs | Not stated | [Apply](https://nuro.ai/careersitem?gh_jid=8122537) |
 | Dec 05 03:52 | **Nuro** | ⭐ Software Engineer, ML Infrastructure Platform | Mountain View, California (HQ) | 2026-08-11 | 1+ yrs | Not stated | [Apply](https://nuro.ai/careersitem?gh_jid=8122483) |
+| Dec 05 03:52 | **Nuro** | ⭐ Software Engineer, ML Inference Platform | Mountain View, California (HQ) | 2026-08-11 | 1+ yrs | Not stated | [Apply](https://nuro.ai/careersitem?gh_jid=8122537) |
 | Dec 05 03:52 | **NewsBreak** | ⭐ Applied AI Engineer, Advertising Agents (New Grad) | Mountain View, California, United States | 2026-07-27 | New grad | Not stated | [Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4700278006) |
 | Dec 05 03:52 | **Cerebras** | ⭐ Kernel Engineer - New Grad | Sunnyvale, CA (United States) | 2026-07-23 | New grad | Not stated | [Apply](https://jobs.ashbyhq.com/cerebras/9c7da4b8-446b-4bf2-8d07-23241590bf2e) |
 | Dec 05 03:52 | **Nuro** | ⭐ Software Engineer, ML Infrastructure, Optimization | Mountain View, California (HQ) | 2026-06-16 | 2+ yrs | Not stated | [Apply](https://nuro.ai/careersitem?gh_jid=6916236) |
@@ -85,8 +85,8 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Dec 05 03:52 | **Apple** | New Grad 2027: Engineer Evolve Services Rotation Program | Cupertino, CA New York, NY Seattle, WA | 2026-11-23 | New grad | List doesn't say | [Apply](https://go.vansh.nyc/1Kc?s=A) |
 | Dec 05 03:52 | **Amazon** | Software Development Engineer - VirtSat Team | Redmond, WA | 2026-11-22 | New grad (list) | List doesn't say | [Apply](https://www.amazon.jobs/jobs/10612974/apply) |
 | Dec 05 03:52 | **Amazon** | Network Deployment Engineer - Amazon Dedicated Cloud - NIDD | Broomfield, CO | 2026-11-21 | New grad (list) | List doesn't say | [Apply](https://www.amazon.jobs/jobs/10610384/apply) |
-| Dec 05 03:52 | **Apple** | AR/VR Software Engineer - Spatial System UI - Vision Products Software | Sunnyvale, CA; Boulder, CO | 2026-11-20 | New grad (list) | List doesn't say | [Apply](https://jobs.apple.com/en-us/details/200696147) |
 | Dec 05 03:52 | **Apple** | Engineer New Grad - Evolve - An Apple Services Rotation Program | Seattle, WA; NYC; Cupertino, CA | 2026-11-20 | New grad | List doesn't say | [Apply](https://jobs.apple.com/en-us/details/200695965) |
+| Dec 05 03:52 | **Apple** | AR/VR Software Engineer - Spatial System UI - Vision Products Software | Sunnyvale, CA; Boulder, CO | 2026-11-20 | New grad (list) | List doesn't say | [Apply](https://jobs.apple.com/en-us/details/200696147) |
 | Dec 05 03:52 | **Amazon** | Software Engineer I | San Francisco, CA | 2026-11-20 | New grad | List doesn't say | [Apply](https://www.amazon.jobs/jobs/10608848/apply) |
 | Dec 05 03:52 | **Microsoft** | Software Engineer | United States | 2026-11-19 | New grad (list) | List doesn't say | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557075456) |
 | Dec 05 03:52 | **Amazon** | Software Engineer I - Commerce | Seattle, WA | 2026-11-19 | New grad | List doesn't say | [Apply](https://www.amazon.jobs/jobs/10607758/apply) |
@@ -133,8 +133,8 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Ashby · TensorWave | 42 | 0 | OK |
 | Ashby · Thinking Machines Lab | 59 | 0 | OK |
 | Ashby · d-Matrix | 42 | 0 | OK |
-| Greenhouse · Anthropic | 668 | 0 | OK |
-| Greenhouse · CoreWeave | 332 | 1 | OK |
+| Greenhouse · Anthropic | 667 | 0 | OK |
+| Greenhouse · CoreWeave | 331 | 1 | OK |
 | Greenhouse · Databricks | 847 | 1 | OK |
 | Greenhouse · Figure AI | 103 | 1 | OK |
 | Greenhouse · Lightmatter | 83 | 0 | OK |
@@ -142,7 +142,7 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Greenhouse · Nuance Labs | 6 | 1 | OK |
 | Greenhouse · Nuro | 99 | 4 | OK |
 | Greenhouse · SambaNova | 96 | 6 | OK |
-| Greenhouse · Samsara | 298 | 0 | OK |
+| Greenhouse · Samsara | 291 | 0 | OK |
 | Greenhouse · Scale AI | 160 | 3 | OK |
 | Greenhouse · Snorkel AI | 42 | 0 | OK |
 | Greenhouse · Tenstorrent | 140 | 0 | OK |
