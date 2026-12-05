@@ -1,0 +1,37 @@
+name: Job scan
+
+on:
+  schedule:
+    # Every 30 minutes (GitHub may start scheduled runs a few minutes late).
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: job-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Scan job boards
+        run: python3 scan.py
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md data/jobs.json
+          if git diff --staged --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update job list $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git pull --rebase
+            git push
+          fi
