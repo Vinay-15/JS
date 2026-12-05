@@ -1,0 +1,81 @@
+{
+  "title": "AI Infra New-Grad Job Watch",
+  "timezone": "America/Denver",
+  "new_hours": 24,
+  "closed_days": 7,
+
+  "greenhouse": {
+    "togetherai": "Together AI",
+    "coreweave": "CoreWeave",
+    "databricks": "Databricks",
+    "scaleai": "Scale AI",
+    "anthropic": "Anthropic",
+    "nuancelabs": "Nuance Labs",
+    "sambanovasystems": "SambaNova",
+    "tenstorrent": "Tenstorrent",
+    "lightmatter": "Lightmatter",
+    "nuro": "Nuro",
+    "newsbreak": "NewsBreak",
+    "figureai": "Figure AI",
+    "snorkelai": "Snorkel AI",
+    "samsara": "Samsara"
+  },
+
+  "ashby": {
+    "fireworks": "Fireworks AI",
+    "baseten": "Baseten",
+    "modal": "Modal",
+    "anyscale": "Anyscale",
+    "cerebras": "Cerebras",
+    "thinkingmachines": "Thinking Machines Lab",
+    "PrimeIntellect": "Prime Intellect",
+    "openai": "OpenAI",
+    "perplexity": "Perplexity",
+    "litellm": "LiteLLM",
+    "lambda": "Lambda",
+    "crusoe": "Crusoe",
+    "etched": "Etched",
+    "cohere": "Cohere",
+    "runpod": "RunPod",
+    "cognition": "Cognition",
+    "d-matrix": "d-Matrix",
+    "inferact": "Inferact",
+    "radixark": "RadixArk",
+    "tensorwave": "TensorWave",
+    "sfcompute": "SF Compute",
+    "liquid-ai": "Liquid AI",
+    "physicalintelligence": "Physical Intelligence",
+    "character": "Character.AI",
+    "poolside": "Poolside",
+    "brainco": "Brain Co."
+  },
+
+  "lever": {
+    "zoox": "Zoox"
+  },
+
+  "workday": [
+    {"company": "NVIDIA", "host": "nvidia.wd5.myworkdayjobs.com", "tenant": "nvidia", "site": "NVIDIAExternalCareerSite",
+     "queries": ["new college grad", "university graduate", "early career"]},
+    {"company": "Intel", "host": "intel.wd1.myworkdayjobs.com", "tenant": "intel", "site": "External",
+     "queries": ["new grad", "college graduate"]}
+  ],
+
+  "amazon_queries": ["early career 2027 software", "new grad software development engineer", "university graduate machine learning", "SDE I"],
+
+  "lists": {
+    "simplify_json": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json",
+    "markdown": [
+      {"name": "speedyapply SWE", "url": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/NEW_GRAD_USA.md"},
+      {"name": "speedyapply AI", "url": "https://raw.githubusercontent.com/speedyapply/2027-AI-College-Jobs/main/NEW_GRAD_USA.md"},
+      {"name": "vanshb03", "url": "https://raw.githubusercontent.com/vanshb03/New-Grad-2027/dev/README.md"}
+    ],
+    "max_age_days": 21
+  },
+
+  "priority_companies": ["nvidia", "amazon", "aws", "fireworks", "together", "baseten", "modal", "anyscale", "coreweave", "lambda", "databricks", "cerebras", "groq", "sambanova", "crusoe", "softbank", "meta", "google", "microsoft", "openai", "anthropic", "scale ai", "cursor", "anysphere", "nebius", "perplexity", "xai", "snowflake", "apple", "oracle", "amd", "intel", "tenstorrent", "etched", "d-matrix", "inferact", "radixark", "prime intellect", "thinking machines"],
+
+  "skip_companies": ["bytedance", "tiktok",
+                     "booz allen", "caci", "lockheed", "leidos", "saic", "rtx", "raytheon", "northrop", "general dynamics",
+                     "l3harris", "johns hopkins applied", "visionist", "red alpha", "intelliforce", "wyetech"]
+}
