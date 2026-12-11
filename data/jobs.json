@@ -61,7 +61,7 @@
    "infra": true,
    "level": "New grad (list)",
    "location": "San Francisco, CA",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-18",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
@@ -194,7 +194,7 @@
    "infra": false,
    "level": "New grad",
    "location": "Seattle, WA",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-19",
    "source": "speedyapply SWE",
    "sponsorship": "List doesn't say",
@@ -305,7 +305,7 @@
    "infra": false,
    "level": "New grad",
    "location": "Seattle, WA",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-18",
    "source": "speedyapply AI",
    "sponsorship": "List doesn't say",
@@ -348,8 +348,8 @@
    "posted": "2026-12-04",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
-   "title": "Software Development Engineer - AWS Neuron Graph Compiler",
-   "url": "https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler"
+   "title": "Software Development Engineer, AWS Neuron Graph Compiler",
+   "url": "https://go.vansh.nyc/1SG?s=A"
   },
   "amzn:10624863": {
    "company": "Amazon",
@@ -411,12 +411,12 @@
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": false,
    "level": "New grad (list)",
-   "location": "United States",
-   "posted": "2026-11-19",
+   "location": "Redmond, WA",
+   "posted": "2026-12-02",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
    "title": "Software Engineer",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557075456"
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217"
   },
   "apply.careers.microsoft.com/careers/job/1970393557078459": {
    "company": "Microsoft",
@@ -455,7 +455,7 @@
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
    "title": "Associate Machine Learning Engineer",
-   "url": "https://apply.workable.com/coldquanta/j/F1497F18F3/apply"
+   "url": "https://apply.workable.com/coldquanta/j/F1497F18F3/"
   },
   "apply.workable.com/dsn/j/3dcc791fce": {
    "company": "Diversified Services Network",
@@ -464,7 +464,7 @@
    "infra": true,
    "level": "New grad (list)",
    "location": "Chillicothe, IL",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-03",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
@@ -619,6 +619,19 @@
    "sponsorship": "List doesn't say",
    "title": "Application Software Engineer 1",
    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351466"
+  },
+  "fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/390863": {
+   "company": "Mayo Clinic",
+   "ct": "mayo|ai associate engineer ml",
+   "first_seen": "2026-12-11T02:52:45+00:00",
+   "infra": true,
+   "level": "New grad (list)",
+   "location": "Rochester, MN",
+   "posted": "2026-12-10",
+   "source": "SimplifyJobs New-Grad-Positions",
+   "sponsorship": "List doesn't say",
+   "title": "Associate AI/ML Engineer",
+   "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/390863"
   },
   "finastra.wd3.myworkdayjobs.com/finc/job/atlanta/associate-ai-engineer_req1226_0038595": {
    "company": "Finastra",
@@ -949,7 +962,7 @@
    "infra": true,
    "level": "New grad (list)",
    "location": "Seattle, WA",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-01",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated; export control: check 'U.S. person' wording",
@@ -1169,6 +1182,19 @@
    "title": "AR/VR Software Engineer - Spatial System UI - Vision Products Software",
    "url": "https://jobs.apple.com/en-us/details/200696147"
   },
+  "jobs.apple.com/en-us/details/200698930": {
+   "company": "Apple",
+   "ct": "apple|applications ar engineer media products software spatial vision visionos vr",
+   "first_seen": "2026-12-11T02:52:45+00:00",
+   "infra": false,
+   "level": "New grad (list)",
+   "location": "Sunnyvale, CA",
+   "posted": "2026-12-10",
+   "source": "SimplifyJobs New-Grad-Positions",
+   "sponsorship": "List doesn't say",
+   "title": "AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software",
+   "url": "https://jobs.apple.com/en-us/details/200698930"
+  },
   "jobs.dayforcehcm.com/en-us/gesmv/candidateportal/jobs/19765": {
    "company": "Goodwill Easterseals Miami Valley",
    "ct": "goodwill|accelerator career developer opportunity",
@@ -1269,7 +1295,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "Menlo Park, CA",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-18",
    "source": "speedyapply SWE",
    "sponsorship": "List doesn't say",
@@ -1813,8 +1839,8 @@
    "infra": false,
    "level": "New grad",
    "location": "3 Locations",
-   "misses": 2,
-   "posted": "2026-11-08+",
+   "misses": 0,
+   "posted": "2026-11-10+",
    "source": "Workday · NVIDIA",
    "sponsorship": "Not read",
    "title": "Developer Technology Engineer - New College Graduate 2027",
@@ -1839,7 +1865,7 @@
    "first_seen": "2026-12-06T09:27:40+00:00",
    "infra": true,
    "level": "New grad (list)",
-   "location": "US, CA, Santa Clara; US, Remote",
+   "location": "2 Locations",
    "posted": "2026-11-25",
    "source": "Workday · NVIDIA",
    "sponsorship": "Not stated",
@@ -1970,7 +1996,7 @@
    "infra": true,
    "level": "New grad (list)",
    "location": "Seattle, WA",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-01",
    "source": "speedyapply AI",
    "sponsorship": "List doesn't say",
@@ -1984,7 +2010,7 @@
    "infra": true,
    "level": "New grad (list)",
    "location": "Springfield, MA +2",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-08",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
@@ -2032,8 +2058,10 @@
   }
  },
  "meta": {
-  "errors": [],
+  "errors": [
+   "Workday · Intel"
+  ],
   "initialized_at": "2026-12-05T10:52:26+00:00",
-  "last_write": "2026-12-10T09:29:44+00:00"
+  "last_write": "2026-12-11T02:52:45+00:00"
  }
 }
