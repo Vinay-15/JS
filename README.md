@@ -1,6 +1,6 @@
 # AI Infra New-Grad Job Watch
 
-**Last updated:** 2026-12-11 12:22 MST · **134 open roles** · **7 new in the last 24 hours** · 46 of 48 sources read
+**Last updated:** 2026-12-12 03:17 MST · **138 open roles** · **9 new in the last 24 hours** · 46 of 48 sources read
 
 US new-grad and early-career roles in AI/ML infrastructure, checked every 30 minutes. Roles that say they can't sponsor, need US citizenship or a security clearance, are internships, or ask for 3+ years are left out. 🆕 marks roles first seen in the last 24 hours; ⭐ marks infra titles.
 
@@ -8,13 +8,17 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 
 | Seen | Company | Role | Location | Posted | Level | Sponsorship | Link |
 |---|---|---|---|---|---|---|---|
+| Dec 12 03:17 | **Oracle** | 🆕 ⭐ Software Engineer - Core Infrastructure | Nashville, TN | 2026-12-11 | New grad (list) | List doesn't say | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352948) |
+| Dec 12 03:17 | **Trinzic** | 🆕 ⭐ Entry-Level Research Engineer - AI/ML Assurance | Mountain View, CA | 2026-12-10 | New grad | List doesn't say | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Research-Engineer---AI-ML-Assurance_R3002210) |
+| Dec 12 03:17 | **Trinzic** | 🆕 ⭐ Entry Level Software Engineer - Flight Software and Computer Vision | Mountain View, CA | 2026-12-10 | New grad | List doesn't say | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1) |
+| Dec 12 03:17 | **Amazon** | 🆕 Systems Development Engineer, Early Career – 2027 (US) | Seattle, Washington, USA | 2026-12-11 | New grad | Not stated | [Apply](https://www.amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us) |
 | Dec 11 12:22 | **42dot** | 🆕 ⭐ Machine Learning Engineer - Autonomy | San Francisco, CA | 2026-12-11 | New grad (list) | Not stated | [Apply](https://jobs.ashbyhq.com/42dot/a3788235-4a51-492c-abfd-23b89d6dd411) |
-| Dec 11 12:22 | **NXP Semiconductors** | 🆕 ⭐ Entry Level HPC/Linux DevOps Engineer | Austin, TX | 2026-12-10 | New grad | List doesn't say | [Apply](https://nxp.wd116.myworkdayjobs.com/en-US/careers/job/Austin-Oakhill-Office/Entry-Level-HPC-Linux-DevOps-Engineer_R-10068433) |
 | Dec 11 12:22 | **NXP Semiconductors** | 🆕 ⭐ HPC/Linux DevOps Engineer | Austin, TX | 2026-12-10 | New grad (list) | List doesn't say | [Apply](https://go.vansh.nyc/1XN?s=A) |
-| Dec 11 12:22 | **Citi** | 🆕 ⭐ Forward Deployed AI Engineer - Mortgage - Officer | New York City, NY | 2026-12-10 | New grad (list) | List doesn't say | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Forward-Deployed-AI-Engineer--Mortgage--Officer_261013843-1) |
+| Dec 11 12:22 | **NXP Semiconductors** | 🆕 ⭐ Entry Level HPC/Linux DevOps Engineer | Austin, TX | 2026-12-10 | New grad | List doesn't say | [Apply](https://nxp.wd116.myworkdayjobs.com/en-US/careers/job/Austin-Oakhill-Office/Entry-Level-HPC-Linux-DevOps-Engineer_R-10068433) |
 | Dec 11 12:22 | **Citi** | 🆕 ⭐ Forward Deployed AI Engineer - Credit - Officer | New York City, NY | 2026-12-10 | New grad (list) | List doesn't say | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Forward-Deployed-AI-Engineer--Credit--Officer_261013844) |
-| Dec 10 19:52 | **Mayo Clinic** | 🆕 ⭐ Associate AI/ML Engineer | Rochester, MN | 2026-12-10 | New grad (list) | List doesn't say | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/390863) |
-| Dec 10 19:52 | **Apple** | 🆕 AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software | Sunnyvale, CA | 2026-12-10 | New grad (list) | List doesn't say | [Apply](https://jobs.apple.com/en-us/details/200698930) |
+| Dec 11 12:22 | **Citi** | 🆕 ⭐ Forward Deployed AI Engineer - Mortgage - Officer | New York City, NY | 2026-12-10 | New grad (list) | List doesn't say | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Forward-Deployed-AI-Engineer--Mortgage--Officer_261013843-1) |
+| Dec 10 19:52 | **Mayo Clinic** | ⭐ Associate AI/ML Engineer | Rochester, MN | 2026-12-10 | New grad (list) | List doesn't say | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/390863) |
+| Dec 10 19:52 | **Apple** | AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software | Sunnyvale, CA | 2026-12-10 | New grad (list) | List doesn't say | [Apply](https://jobs.apple.com/en-us/details/200698930) |
 | Dec 10 02:29 | **Parasail** | ⭐ New Grad 2027: Forward Deploy Engineer, Model Inference | San Mateo, CA | 2026-12-10 | New grad | List doesn't say | [Apply](https://go.vansh.nyc/1WE?s=A) |
 | Dec 10 02:29 | **Persona AI** | ⭐ Engineer I - Software Infrastructure | Houston, TX | 2026-12-09 | New grad | Not stated | [Apply](https://jobs.ashbyhq.com/persona.ai/6dfbf2fb-1154-445b-8fde-258f513be83a) |
 | Dec 10 02:29 | **NVIDIA** | ⭐ Deep Learning Computer Architect - New College Grad 2027 | US, CA, Santa Clara; US, WA, Redmond | 2026-12-09 | New grad | Not stated | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Computer-Architect---New-College-Grad-2027_JR2030918) |
@@ -76,7 +80,7 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Dec 05 18:13 | **Amazon** | Amazon Dedicated Cloud Engineer - Pyxis | Arlington, VA | 2026-12-05 | New grad (list) | List doesn't say | [Apply](https://www.amazon.jobs/jobs/10621291/apply) |
 | Dec 05 18:13 | **Microsoft** | Cloud Network Engineer - CTJ - Poly | Annapolis Junction, MD +1 | 2026-11-24 | New grad (list) | List doesn't say | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557078459) |
 | Dec 05 03:52 | **Bitdeer** | ⭐ AI & Cloud Infra Software Engineer - Fresh Grad | Austin, TX +2 | 2026-12-10 | New grad | List doesn't say | [Apply](https://bitdeer.breezy.hr/p/611f14be34db-ai-cloud-infra-software-engineer-fresh-grad) |
-| Dec 05 03:52 | **NewsBreak** | ⭐ Data Infra Engineer, New Grad | Mountain View, California, United States | 2026-12-08 | New grad | Not stated | [Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4735078006) |
+| Dec 05 03:52 | **NewsBreak** | ⭐ Data Infra Engineer, New Grad | Mountain View, California, United States | 2026-12-08 | New grad | Not stated | [Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4735080006) |
 | Dec 05 03:52 | **Amazon** | ⭐ Software Development Engineer, AWS Neuron Graph Compiler | Cupertino, CA | 2026-12-04 | New grad (list) | List doesn't say | [Apply](https://go.vansh.nyc/1SG?s=A) |
 | Dec 05 03:52 | **SpaceX** | ⭐ Site Reliability Engineer - Kubernetes | Bastrop, TX | 2026-12-03 | New grad (list) | Not stated; export control: check 'U.S. person' wording | [Apply](https://boards.greenhouse.io/spacex/jobs/8969912002?gh_jid=8969912002) |
 | Dec 05 03:52 | **PayPal** | ⭐ Machine Learning Engineer - Machine Learning Engineering | San Jose, CA | 2026-12-03 | New grad (list) | List doesn't say | [Apply](https://paypal.eightfold.ai/careers/job/274923791064) |
@@ -181,23 +185,23 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 |---|---|---|---|
 | Workday · Intel | 0 | 0 | HTTPError: HTTP Error 429: Too Many Requests |
 | Workday · NVIDIA | 0 | 0 | HTTPError: HTTP Error 429: Too Many Requests |
-| Amazon Jobs | 63 | 4 | OK |
+| Amazon Jobs | 66 | 5 | OK |
 | Ashby · Anyscale | 24 | 0 | OK |
 | Ashby · Baseten | 112 | 0 | OK |
 | Ashby · Brain Co. | 40 | 1 | OK |
-| Ashby · Cerebras | 112 | 1 | OK |
+| Ashby · Cerebras | 113 | 1 | OK |
 | Ashby · Character.AI | 13 | 0 | OK |
-| Ashby · Cognition | 136 | 0 | OK |
+| Ashby · Cognition | 147 | 0 | OK |
 | Ashby · Cohere | 114 | 0 | OK |
-| Ashby · Crusoe | 270 | 0 | OK |
+| Ashby · Crusoe | 263 | 0 | OK |
 | Ashby · Etched | 122 | 2 | OK |
 | Ashby · Fireworks AI | 103 | 0 | OK |
-| Ashby · Inferact | 35 | 0 | OK |
+| Ashby · Inferact | 36 | 0 | OK |
 | Ashby · Lambda | 116 | 0 | OK |
 | Ashby · Liquid AI | 23 | 0 | OK |
 | Ashby · LiteLLM | 19 | 0 | OK |
 | Ashby · Modal | 63 | 0 | OK |
-| Ashby · OpenAI | 904 | 0 | OK |
+| Ashby · OpenAI | 905 | 0 | OK |
 | Ashby · Perplexity | 146 | 2 | OK |
 | Ashby · Physical Intelligence | 43 | 0 | OK |
 | Ashby · Poolside | 4 | 0 | OK |
@@ -205,28 +209,28 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Ashby · RadixArk | 1 | 0 | OK |
 | Ashby · RunPod | 19 | 0 | OK |
 | Ashby · SF Compute | 14 | 0 | OK |
-| Ashby · TensorWave | 42 | 0 | OK |
+| Ashby · TensorWave | 43 | 0 | OK |
 | Ashby · Thinking Machines Lab | 59 | 0 | OK |
 | Ashby · d-Matrix | 40 | 0 | OK |
-| Greenhouse · Anthropic | 709 | 0 | OK |
-| Greenhouse · CoreWeave | 328 | 0 | OK |
-| Greenhouse · Databricks | 809 | 1 | OK |
-| Greenhouse · Figure AI | 111 | 0 | OK |
+| Greenhouse · Anthropic | 718 | 0 | OK |
+| Greenhouse · CoreWeave | 331 | 0 | OK |
+| Greenhouse · Databricks | 802 | 1 | OK |
+| Greenhouse · Figure AI | 112 | 0 | OK |
 | Greenhouse · Lightmatter | 85 | 0 | OK |
-| Greenhouse · NewsBreak | 40 | 5 | OK |
+| Greenhouse · NewsBreak | 42 | 5 | OK |
 | Greenhouse · Nuance Labs | 6 | 1 | OK |
-| Greenhouse · Nuro | 91 | 1 | OK |
-| Greenhouse · SambaNova | 98 | 6 | OK |
+| Greenhouse · Nuro | 90 | 1 | OK |
+| Greenhouse · SambaNova | 97 | 6 | OK |
 | Greenhouse · Samsara | 314 | 0 | OK |
 | Greenhouse · Scale AI | 162 | 3 | OK |
-| Greenhouse · Snorkel AI | 39 | 0 | OK |
-| Greenhouse · Tenstorrent | 139 | 0 | OK |
-| Greenhouse · Together AI | 84 | 1 | OK |
-| Lever · Zoox | 235 | 0 | OK |
+| Greenhouse · Snorkel AI | 40 | 0 | OK |
+| Greenhouse · Tenstorrent | 140 | 0 | OK |
+| Greenhouse · Together AI | 83 | 1 | OK |
+| Lever · Zoox | 238 | 0 | OK |
 | SimplifyJobs New-Grad-Positions | 40 | 34 | OK |
-| speedyapply AI | 22 | 22 | OK |
-| speedyapply SWE | 22 | 21 | OK |
-| vanshb03 | 26 | 26 | OK |
+| speedyapply AI | 21 | 21 | OK |
+| speedyapply SWE | 20 | 19 | OK |
+| vanshb03 | 22 | 22 | OK |
 
 </details>
 
