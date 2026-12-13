@@ -1,6 +1,6 @@
 # AI Infra New-Grad Job Watch
 
-**Last updated:** 2026-12-12 19:16 MST · **127 open roles** · **4 new in the last 24 hours** · 46 of 48 sources read
+**Last updated:** 2026-12-13 09:38 MST · **120 open roles** · **2 new in the last 24 hours** · 46 of 48 sources read
 
 US new-grad and early-career roles in AI/ML infrastructure, checked every 30 minutes. Roles that say they can't sponsor, need US citizenship or a security clearance, are internships, or ask for 3+ years are left out. 🆕 marks roles first seen in the last 24 hours; ⭐ marks infra titles.
 
@@ -8,10 +8,12 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 
 | Seen | Company | Role | Location | Posted | Level | Sponsorship | Link |
 |---|---|---|---|---|---|---|---|
-| Dec 12 03:17 | **Oracle** | 🆕 ⭐ Software Engineer - Core Infrastructure | Nashville, TN | 2026-12-11 | New grad (list) | List doesn't say | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352948) |
-| Dec 12 03:17 | **Trinzic** | 🆕 ⭐ Entry Level Software Engineer - Flight Software and Computer Vision | Mountain View, CA | 2026-12-10 | New grad | List doesn't say | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1) |
-| Dec 12 03:17 | **Trinzic** | 🆕 ⭐ Entry-Level Research Engineer - AI/ML Assurance | Mountain View, CA | 2026-12-10 | New grad | List doesn't say | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Research-Engineer---AI-ML-Assurance_R3002210) |
-| Dec 12 03:17 | **Amazon** | 🆕 Systems Development Engineer, Early Career – 2027 (US) | Seattle, Washington, USA | 2026-12-11 | New grad | Not stated | [Apply](https://www.amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us) |
+| Dec 13 09:38 | **Pfizer** | 🆕 ⭐ Translational AI Engineer | Massachusetts, USA | 2026-12-11 | New grad (list) | List doesn't say | [Apply](https://pfizer.wd1.myworkdayjobs.com/en-US/pfizercareers/job/United-States---Massachusetts---Cambridge/Translational-AI-Engineer_4962398-1) |
+| Dec 13 09:38 | **Apple** | 🆕 Software Developer - AI Development Workflows | Sunnyvale, CA | 2026-12-12 | New grad (list) | List doesn't say | [Apply](https://jobs.apple.com/en-us/details/200699328-3956) |
+| Dec 12 03:17 | **Oracle** | ⭐ Software Engineer - Core Infrastructure | Nashville, TN | 2026-12-11 | New grad (list) | List doesn't say | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352948) |
+| Dec 12 03:17 | **Trinzic** | ⭐ Entry Level Software Engineer - Flight Software and Computer Vision | Mountain View, CA | 2026-12-10 | New grad | List doesn't say | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1) |
+| Dec 12 03:17 | **Trinzic** | ⭐ Entry-Level Research Engineer - AI/ML Assurance | Mountain View, CA | 2026-12-10 | New grad | List doesn't say | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Research-Engineer---AI-ML-Assurance_R3002210) |
+| Dec 12 03:17 | **Amazon** | Systems Development Engineer, Early Career – 2027 (US) | Seattle, Washington, USA | 2026-12-11 | New grad | Not stated | [Apply](https://www.amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us) |
 | Dec 11 12:22 | **42dot** | ⭐ Machine Learning Engineer - Autonomy | San Francisco, CA | 2026-12-11 | New grad (list) | Not stated | [Apply](https://jobs.ashbyhq.com/42dot/a3788235-4a51-492c-abfd-23b89d6dd411) |
 | Dec 11 12:22 | **NXP Semiconductors** | ⭐ HPC/Linux DevOps Engineer | Austin, TX | 2026-12-10 | New grad (list) | List doesn't say | [Apply](https://go.vansh.nyc/1XN?s=A) |
 | Dec 11 12:22 | **NXP Semiconductors** | ⭐ Entry Level HPC/Linux DevOps Engineer | Austin, TX | 2026-12-10 | New grad | List doesn't say | [Apply](https://nxp.wd116.myworkdayjobs.com/en-US/careers/job/Austin-Oakhill-Office/Entry-Level-HPC-Linux-DevOps-Engineer_R-10068433) |
@@ -20,10 +22,9 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Dec 10 19:52 | **Mayo Clinic** | ⭐ Associate AI/ML Engineer | Rochester, MN | 2026-12-10 | New grad (list) | List doesn't say | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/390863) |
 | Dec 10 19:52 | **Apple** | AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software | Sunnyvale, CA | 2026-12-10 | New grad (list) | List doesn't say | [Apply](https://jobs.apple.com/en-us/details/200698930) |
 | Dec 10 02:29 | **Parasail** | ⭐ New Grad 2027: Forward Deploy Engineer, Model Inference | San Mateo, CA | 2026-12-10 | New grad | List doesn't say | [Apply](https://go.vansh.nyc/1WE?s=A) |
-| Dec 10 02:29 | **Persona AI** | ⭐ Engineer I - Software Infrastructure | Houston, TX | 2026-12-09 | New grad | Not stated | [Apply](https://jobs.ashbyhq.com/persona.ai/6dfbf2fb-1154-445b-8fde-258f513be83a) |
+| Dec 10 02:29 | **INDUS Technology** | ⭐ Software Defined Networking Associate Engineer | Newport, RI | 2026-12-10 | New grad (list) | List doesn't say | [Apply](https://careers-industechnology.icims.com/jobs/2542/software-defined-networking-associate-engineer/job) |
 | Dec 10 02:29 | **NVIDIA** | ⭐ Deep Learning Computer Architect - New College Grad 2027 | US, CA, Santa Clara; US, WA, Redmond | 2026-12-09 | New grad | Not stated | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Computer-Architect---New-College-Grad-2027_JR2030918) |
 | Dec 10 02:29 | **Intel** | ⭐ Advanced Packaging Quality and Reliability Engineer | US, New Mexico, Albuquerque | 2026-12-09 | New grad (list) | Not stated | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/Advanced-Packaging-Quality-and-Reliability-Engineer_JR0289133-1) |
-| Dec 10 02:29 | **INDUS Technology** | ⭐ Software Defined Networking Associate Engineer | Newport, RI | 2026-12-09 | New grad (list) | List doesn't say | [Apply](https://careers-industechnology.icims.com/jobs/2542/software-defined-networking-associate-engineer/job) |
 | Dec 10 02:29 | **Elanco** | ⭐ Graduate Engineer – AI Enablement & Platform Engineering | Indianapolis, IN | 2026-12-08 | New grad | List doesn't say | [Apply](https://elanco.wd5.myworkdayjobs.com/en-US/External_Career/job/Indianapolis-IN/Analyst-Business-Support-IT_R0028231-1) |
 | Dec 10 02:29 | **Oracle** | Application Software Engineer 1 | United States | 2026-12-09 | New grad | List doesn't say | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351466) |
 | Dec 10 02:29 | **Intel** | Software Application Development Engineer | Hillsboro, OR | 2026-12-09 | New grad (list) | List doesn't say | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Software-Application-Development-Engineer_JR0289887) |
@@ -34,12 +35,11 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Dec 08 22:38 | **Sopra Steria I2S** | ⭐ AI Platform Engineer - m/w/d | Bundesweit, DE | 2026-12-08 | New grad (list) | List doesn't say | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000165788269-ai-platform-engineer-m-w-d-?oga=true) |
 | Dec 08 22:38 | **Sopra Steria I2S** | ⭐ Junior Agentic AI Engineer - m/w/d | Bundesweit, DE | 2026-12-08 | New grad | List doesn't say | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000165790043--junior-agentic-ai-engineer-m-w-d-?oga=true) |
 | Dec 08 22:38 | **Little Caesars Enterprises** | ⭐ Applied AI Engineer I | Detroit, MI | 2026-12-08 | New grad | List doesn't say | [Apply](https://ilitch.wd5.myworkdayjobs.com/en-US/lc/job/Detroit-MI/Applied-AI-Engineer-I_R9639) |
-| Dec 08 22:38 | **KeHE** | ⭐ Associate Administrator - AI Platforms | Naperville, IL | 2026-12-02 | New grad (list) | List doesn't say | [Apply](https://careers-kehe.icims.com/jobs/36477/associate-administrator%2c-ai-platforms/job) |
+| Dec 08 22:38 | **KeHE** | ⭐ Associate Administrator - AI Platforms | Naperville, IL | 2026-12-03 | New grad (list) | List doesn't say | [Apply](https://careers-kehe.icims.com/jobs/36477/associate-administrator%2c-ai-platforms/job) |
 | Dec 08 22:38 | **Intel** | AI Frameworks Engineer | Folsom, CA +1 | 2026-12-07 | New grad (list) | List doesn't say | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-California-Folsom/AI-Frameworks-Engineer_JR0289178) |
 | Dec 08 13:49 | **Finastra** | ⭐ Associate AI Engineer | Atlanta, GA | 2026-12-07 | New grad (list) | List doesn't say | [Apply](https://finastra.wd3.myworkdayjobs.com/FINC/job/Atlanta/Associate-AI-Engineer_REQ1226_0038595) |
 | Dec 08 01:09 | **Machina Cognita Technologies** | ⭐ Junior Machine Learning Engineer | Carlsbad, CA | 2026-12-08 | New grad | Not stated | [Apply](https://jobs.ashbyhq.com/machinacognita/d1eb1bee-f888-4af2-8933-e4425ee6556d) |
 | Dec 08 01:09 | **ResMed** | ⭐ Machine Learning Engineer | San Diego, CA | 2026-12-07 | New grad (list) | List doesn't say | [Apply](https://resmed.wd3.myworkdayjobs.com/en-US/resmed_external_careers/job/San-Diego-CA-United-States/Machine-Learning-Engineer_JR_054695-1) |
-| Dec 08 01:09 | **Oracle** | ⭐ Spring 2027 Start - Undergrad Software Engineer - Oracle Cloud Infrastructure - OCI - Nashville - TN | Nashville, TN | 2026-11-20 | New grad | List doesn't say | [Apply](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/350824) |
 | Dec 08 01:09 | **Apple** | Home Energy Software Engineer | Cupertino, CA | 2026-12-07 | New grad (list) | List doesn't say | [Apply](https://jobs.apple.com/en-us/details/200693245) |
 | Dec 07 15:45 | **Microsoft** | Software Engineering - CoreAI | Redmond, WA | 2026-12-05 | New grad (list) | List doesn't say | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114914) |
 | Dec 07 01:57 | **Vals AI** | ⭐ Platform Engineer | San Francisco, CA | 2026-12-07 | New grad (list) | List doesn't say | [Apply](https://go.vansh.nyc/1TR?s=A) |
@@ -73,10 +73,11 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Dec 06 02:27 | **NVIDIA** | ⭐ GPU System and Scheduling Architect – New College Grad 2026 | US, CA, Santa Clara | 2026-11-25 | New grad | Not stated | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/GPU-System-and-Scheduling-Architect---New-College-Grad-2026_JR2028824) |
 | Dec 06 02:27 | **NVIDIA** | Architecture Energy Modeling Engineer - New College Grad 2026 | US, CA, Santa Clara | 2026-11-25 | New grad | Not stated | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Architecture-Energy-Modeling-Engineer---New-College-Grad-2026_JR2023398) |
 | Dec 06 02:27 | **NVIDIA** | Applied Systems Engineering Rotation Engineer - New College Graduate 2026 | US, CA, Santa Clara | 2026-11-25 | New grad | Not stated | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Systems-Engineering-Rotation-Engineer---New-College-Graduate-2026_JR2024713) |
+| Dec 05 18:13 | **Goodwill Easterseals Miami Valley** | ⭐ Career Developer - Opportunity Accelerator | Dayton, OH | 2026-12-05 | New grad (list) | List doesn't say | [Apply](https://jobs.dayforcehcm.com/en-US/gesmv/candidateportal/jobs/19765) |
 | Dec 05 18:13 | **Home Depot** | ⭐ Software Engineer - Backend & Distributed Systems - REMOTE | Remote - Georgia, USA | 2026-12-04 | New grad (list) | List doesn't say | [Apply](https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer--Backend---Distributed-Systems--REMOTE-_Req197061) |
-| Dec 05 18:13 | **Goodwill Easterseals Miami Valley** | ⭐ Career Developer - Opportunity Accelerator | Dayton, OH | 2026-12-04 | New grad (list) | List doesn't say | [Apply](https://jobs.dayforcehcm.com/en-US/gesmv/candidateportal/jobs/19765) |
 | Dec 05 18:13 | **Amazon** | Amazon Dedicated Cloud Engineer - Pyxis | Arlington, VA | 2026-12-05 | New grad (list) | List doesn't say | [Apply](https://www.amazon.jobs/jobs/10621291/apply) |
 | Dec 05 03:52 | **Bitdeer** | ⭐ AI & Cloud Infra Software Engineer - Fresh Grad | Austin, TX +2 | 2026-12-10 | New grad | List doesn't say | [Apply](https://bitdeer.breezy.hr/p/611f14be34db-ai-cloud-infra-software-engineer-fresh-grad) |
+| Dec 05 03:52 | **Rivian** | ⭐ New Grad 2027: AI Platform, Autonomy | Palo Alto, CA | 2026-12-09 | New grad | List doesn't say | [Apply](https://go.vansh.nyc/1VO?s=A) |
 | Dec 05 03:52 | **NewsBreak** | ⭐ Data Infra Engineer, New Grad | Mountain View, California, United States | 2026-12-08 | New grad | Not stated | [Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4735080006) |
 | Dec 05 03:52 | **Amazon** | ⭐ Software Development Engineer, AWS Neuron Graph Compiler | Cupertino, CA | 2026-12-04 | New grad (list) | List doesn't say | [Apply](https://go.vansh.nyc/1SG?s=A) |
 | Dec 05 03:52 | **SpaceX** | ⭐ Site Reliability Engineer - Kubernetes | Bastrop, TX | 2026-12-03 | New grad (list) | Not stated; export control: check 'U.S. person' wording | [Apply](https://boards.greenhouse.io/spacex/jobs/8969912002?gh_jid=8969912002) |
@@ -100,13 +101,6 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Dec 05 03:52 | **CrowdStrike** | ⭐ Network Development Engineer - IT Cloud & Infrastructure | Remote - USA | 2026-11-25 | New grad (list) | List doesn't say | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Remote-CA/Network-Development-Engineer--IT-Cloud---Infrastructure_R30810) |
 | Dec 05 03:52 | **Dell Technologies** | ⭐ Forward Deployed AI Engineer - Technical Program Management - AI Delivery and Enablement | Hopkinton, MA | 2026-11-24 | New grad (list) | List doesn't say | [Apply](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/299999) |
 | Dec 05 03:52 | **Vertex Service Partners** | ⭐ Junior AI Engineer | Charlotte, NC | 2026-11-21 | New grad | Not stated | [Apply](https://job-boards.greenhouse.io/vertexservicepartners/jobs/4517555009) |
-| Dec 05 03:52 | **Rivian** | ⭐ Early Career - AI Platform - Autonomy | Palo Alto, CA | 2026-11-21 | New grad | List doesn't say | [Apply](https://us-careers-rivian.icims.com/jobs/37688/job) |
-| Dec 05 03:52 | **Toyota** | ⭐ AI/ML Platform Engineer | Plano, TX | 2026-11-20 | New grad (list) | List doesn't say | [Apply](https://toyota.wd503.myworkdayjobs.com/en-US/tmna/job/Plano-North/AI-ML-Platform-Engineer_10337203) |
-| Dec 05 03:52 | **RosaicLabs** | ⭐ CPU Architecture & Performance Engineer | Austin, TX; Santa Clara, CA | 2026-11-20 | New grad (list) | Not stated | [Apply](https://jobs.lever.co/rosaiclabs/bbf2eea2-aaea-4e70-8d03-d4f29ef41ffc/apply) |
-| Dec 05 03:52 | **Oracle** | ⭐ Software Engineer New Grad - Oracle Cloud Infrastructure | Nashville, TN | 2026-11-20 | New grad | List doesn't say | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350824) |
-| Dec 05 03:52 | **OPOWER** | ⭐ New Grad 2027: Software Engineer, Oracle Cloud Infrastructure (OCI) | Nashville, TN | 2026-11-20 | New grad | List doesn't say | [Apply](https://go.vansh.nyc/1EQ?s=A) |
-| Dec 05 03:52 | **Micron Technology** | ⭐ AI Innovation Research Engineer (Master's) | San Jose, CA | 2026-11-20 | New grad (list) | List doesn't say | [Apply](https://go.vansh.nyc/1E1?s=A) |
-| Dec 05 03:52 | **E Ink** | ⭐ Research Engineer | Billerica, MA | 2026-11-20 | New grad (list) | List doesn't say | [Apply](https://recruiting.ultipro.com/EIN1000EINK/JobBoard/a41773f4-adab-4192-88a9-8bc27fbad529/OpportunityDetail?opportunityId=ef5f69d2-4e60-4dc8-8611-5fa0b1821171) |
 | Dec 05 03:52 | **SambaNova** | ⭐ Machine Learning Engineer - New Grad | Austin, Texas, United States; San Jose, California, Unite… | 2026-11-03 | New grad | Not stated | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6240725004) |
 | Dec 05 03:52 | **Together AI** | ⭐ (Senior/Junior AI Inference Reliability Engineer, Compute Infra | San Francisco | 2026-10-27 | New grad | Not stated | [Apply](https://job-boards.greenhouse.io/togetherai/jobs/5268939007) |
 | Dec 05 03:52 | **SambaNova** | ⭐ Compiler Engineer - New Grad | Austin, Texas, United States; San Jose, California, Unite… | 2026-10-27 | New grad | Not stated | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224835004) |
@@ -130,7 +124,6 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Dec 05 03:52 | **Apple** | New Grad 2027: Engineer Evolve Services Rotation Program | Cupertino, CA New York, NY Seattle, WA | 2026-11-23 | New grad | List doesn't say | [Apply](https://go.vansh.nyc/1Kc?s=A) |
 | Dec 05 03:52 | **Amazon** | Network Deployment Engineer - Amazon Dedicated Cloud - NIDD | Broomfield, CO | 2026-11-21 | New grad (list) | List doesn't say | [Apply](https://www.amazon.jobs/jobs/10610384/apply) |
 | Dec 05 03:52 | **Amazon** | Software Development Engineer - VirtSat Team | Redmond, WA | 2026-11-21 | New grad (list) | List doesn't say | [Apply](https://www.amazon.jobs/jobs/10612974/apply) |
-| Dec 05 03:52 | **Apple** | Engineer New Grad - Evolve - An Apple Services Rotation Program | Seattle, WA; NYC; Cupertino, CA | 2026-11-20 | New grad | List doesn't say | [Apply](https://jobs.apple.com/en-us/details/200695965) |
 | Dec 05 03:52 | **Amazon** | Software Development Engineer (Database) Early Career- 2027 (US) | Seattle, Washington, USA | 2026-10-30 | New grad | Not stated | [Apply](https://www.amazon.jobs/en/jobs/10593902/software-development-engineer-database-early-career-2027-us) |
 | Dec 05 03:52 | **Amazon** | Software Development Engineer I, Annapurna Labs, Early Career - 2027 | Cupertino, California, USA | 2026-09-24 | New grad | Not stated | [Apply](https://www.amazon.jobs/en/jobs/10558915/software-development-engineer-i-annapurna-labs-early-career-2027) |
 | Dec 05 03:52 | **Scale AI** | Software Engineer, Public Sector - New Grad | San Francisco, CA | 2026-09-23 | New grad | Not stated | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4736426005) |
@@ -140,6 +133,15 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 
 | Closed | Company | Role |
 |---|---|---|
+| Dec 13 | Persona AI | [Engineer I - Software Infrastructure](https://jobs.ashbyhq.com/persona.ai/6dfbf2fb-1154-445b-8fde-258f513be83a) |
+| Dec 13 | Oracle | [Spring 2027 Start - Undergrad Software Engineer - Oracle Cloud Infrastructure - OCI - Nashville - TN](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/350824) |
+| Dec 13 | Oracle | [Software Engineer New Grad - Oracle Cloud Infrastructure](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350824) |
+| Dec 13 | OPOWER | [New Grad 2027: Software Engineer, Oracle Cloud Infrastructure (OCI)](https://go.vansh.nyc/1EQ?s=A) |
+| Dec 13 | Apple | [Engineer New Grad - Evolve - An Apple Services Rotation Program](https://jobs.apple.com/en-us/details/200695965) |
+| Dec 13 | RosaicLabs | [CPU Architecture & Performance Engineer](https://jobs.lever.co/rosaiclabs/bbf2eea2-aaea-4e70-8d03-d4f29ef41ffc/apply) |
+| Dec 13 | E Ink | [Research Engineer](https://recruiting.ultipro.com/EIN1000EINK/JobBoard/a41773f4-adab-4192-88a9-8bc27fbad529/OpportunityDetail?opportunityId=ef5f69d2-4e60-4dc8-8611-5fa0b1821171) |
+| Dec 13 | Toyota | [AI/ML Platform Engineer](https://toyota.wd503.myworkdayjobs.com/en-US/tmna/job/Plano-North/AI-ML-Platform-Engineer_10337203) |
+| Dec 13 | Micron Technology | [AI Innovation Research Engineer (Master's)](https://go.vansh.nyc/1E1?s=A) |
 | Dec 12 | Persona AI | [Machine Learning Engineer 1](https://jobs.ashbyhq.com/persona.ai/1835440e-bd08-4c06-a0f5-4865017c7376) |
 | Dec 12 | Amazon | [Amazon Dedicated Cloud Engineer - Region Reliability Engineering](https://www.amazon.jobs/jobs/10608155/apply) |
 | Dec 12 | Amazon | [Software Engineer I](https://www.amazon.jobs/jobs/10608848/apply) |
@@ -221,15 +223,15 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Greenhouse · Nuance Labs | 6 | 1 | OK |
 | Greenhouse · Nuro | 90 | 1 | OK |
 | Greenhouse · SambaNova | 97 | 6 | OK |
-| Greenhouse · Samsara | 313 | 0 | OK |
+| Greenhouse · Samsara | 315 | 0 | OK |
 | Greenhouse · Scale AI | 162 | 3 | OK |
 | Greenhouse · Snorkel AI | 40 | 0 | OK |
 | Greenhouse · Tenstorrent | 140 | 0 | OK |
 | Greenhouse · Together AI | 83 | 1 | OK |
 | Lever · Zoox | 238 | 0 | OK |
 | SimplifyJobs New-Grad-Positions | 39 | 33 | OK |
-| speedyapply AI | 21 | 21 | OK |
-| speedyapply SWE | 20 | 19 | OK |
+| speedyapply AI | 18 | 18 | OK |
+| speedyapply SWE | 18 | 17 | OK |
 | vanshb03 | 22 | 22 | OK |
 
 </details>
