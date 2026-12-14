@@ -272,7 +272,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "Broomfield, CO",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-21",
    "source": "speedyapply SWE",
    "sponsorship": "List doesn't say",
@@ -294,21 +294,6 @@
    "title": "Data Engineer - Central InfraOps Analytics Team",
    "url": "https://www.amazon.jobs/jobs/10610630/apply"
   },
-  "amzn:10611635": {
-   "closed_at": "2026-12-06T18:12:13+00:00",
-   "company": "Amazon",
-   "ct": "amazon|data development engineer software",
-   "first_seen": "2026-12-05T10:52:26+00:00",
-   "infra": false,
-   "level": "New grad (list)",
-   "location": "Newark, NJ",
-   "misses": 3,
-   "posted": "2026-11-14",
-   "source": "speedyapply SWE",
-   "sponsorship": "List doesn't say",
-   "title": "Software Development Engineer - Data",
-   "url": "https://www.amazon.jobs/jobs/10611635/apply"
-  },
   "amzn:10612974": {
    "company": "Amazon",
    "ct": "amazon|development engineer software team virtsat",
@@ -316,7 +301,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "Redmond, WA",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-21",
    "source": "speedyapply SWE",
    "sponsorship": "List doesn't say",
@@ -517,21 +502,6 @@
    "title": "1122378 Generative AI Engineer",
    "url": "https://apply.workable.com/dsn/j/3DCC791FCE/"
   },
-  "apply.workable.com/raydar/j/74ea03e9e8/": {
-   "closed_at": "2026-12-06T18:12:13+00:00",
-   "company": "Raydar",
-   "ct": "raydar|engineer learning machine",
-   "first_seen": "2026-12-05T10:52:26+00:00",
-   "infra": true,
-   "level": "New grad (list)",
-   "location": "San Francisco, CA",
-   "misses": 3,
-   "posted": "2026-11-14",
-   "source": "speedyapply AI",
-   "sponsorship": "List doesn't say",
-   "title": "Machine Learning Engineer",
-   "url": "https://apply.workable.com/raydar/j/74EA03E9E8/"
-  },
   "bitdeer.breezy.hr/p/611f14be34db-ai-cloud-infra-software-engineer-fresh-grad": {
    "company": "Bitdeer",
    "ct": "bitdeer|ai cloud engineer fresh grad infra software",
@@ -570,21 +540,6 @@
    "sponsorship": "List doesn't say",
    "title": "Associate Administrator - AI Platforms",
    "url": "https://careers-kehe.icims.com/jobs/36477/associate-administrator%2c-ai-platforms/job"
-  },
-  "careers-keysight.icims.com/jobs/56742/job": {
-   "closed_at": "2026-12-06T18:12:13+00:00",
-   "company": "Keysight Technologies",
-   "ct": "keysight|engineer learning machine optimization rl",
-   "first_seen": "2026-12-05T10:52:26+00:00",
-   "infra": true,
-   "level": "New grad (list)",
-   "location": "Santa Rosa, CA",
-   "misses": 3,
-   "posted": "2026-11-24",
-   "source": "speedyapply AI",
-   "sponsorship": "List doesn't say",
-   "title": "Machine Learning Engineer - RL & Optimization",
-   "url": "https://careers-keysight.icims.com/jobs/56742/job"
   },
   "careers.capgemini.com/job/new-york,-ny-junior-data-&-ai-engineer-ny-10001/1462693533/": {
    "closed_at": "2026-12-08T20:49:32+00:00",
@@ -755,7 +710,7 @@
    "infra": true,
    "level": "New grad",
    "location": "Charlotte, NC",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-21",
    "source": "speedyapply AI",
    "sponsorship": "Not stated",
@@ -1082,7 +1037,7 @@
    "infra": true,
    "level": "New grad (list)",
    "location": "Bastrop, TX",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-03",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated; export control: check 'U.S. person' wording",
@@ -1522,7 +1477,7 @@
    "infra": true,
    "level": "New grad (list)",
    "location": "San Diego, CA",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-07",
    "source": "speedyapply AI",
    "sponsorship": "List doesn't say",
@@ -1818,7 +1773,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "Folsom, CA +1",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-07",
    "source": "speedyapply AI",
    "sponsorship": "List doesn't say",
@@ -2260,6 +2215,6 @@
    "Workday · NVIDIA"
   ],
   "initialized_at": "2026-12-05T10:52:26+00:00",
-  "last_write": "2026-12-13T16:38:23+00:00"
+  "last_write": "2026-12-14T07:01:41+00:00"
  }
 }

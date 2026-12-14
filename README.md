@@ -1,6 +1,6 @@
 # AI Infra New-Grad Job Watch
 
-**Last updated:** 2026-12-13 09:38 MST · **120 open roles** · **2 new in the last 24 hours** · 46 of 48 sources read
+**Last updated:** 2026-12-14 00:01 MST · **120 open roles** · **2 new in the last 24 hours** · 46 of 48 sources read
 
 US new-grad and early-career roles in AI/ML infrastructure, checked every 30 minutes. Roles that say they can't sponsor, need US citizenship or a security clearance, are internships, or ask for 3+ years are left out. 🆕 marks roles first seen in the last 24 hours; ⭐ marks infra titles.
 
@@ -175,9 +175,6 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Dec 08 | Bitdeer | [New Grad 2027: AI Engineering](https://go.vansh.nyc/1D9?s=A) |
 | Dec 08 | Capgemini | [Junior Data & AI Engineer](https://careers.capgemini.com/job/New-York,-NY-Junior-Data-&-AI-Engineer-NY-10001/1462693533/?ats=successfactors) |
 | Dec 07 | Microsoft | [Software Engineer-Securing AI](https://apply.careers.microsoft.com/careers/job/1970393557073425) |
-| Dec 06 | Amazon | [Software Development Engineer - Data](https://www.amazon.jobs/jobs/10611635/apply) |
-| Dec 06 | Raydar | [Machine Learning Engineer](https://apply.workable.com/raydar/j/74EA03E9E8/) |
-| Dec 06 | Keysight Technologies | [Machine Learning Engineer - RL & Optimization](https://careers-keysight.icims.com/jobs/56742/job) |
 
 ## Sources
 
@@ -194,17 +191,17 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Ashby · Cerebras | 113 | 1 | OK |
 | Ashby · Character.AI | 13 | 0 | OK |
 | Ashby · Cognition | 147 | 0 | OK |
-| Ashby · Cohere | 117 | 0 | OK |
+| Ashby · Cohere | 118 | 0 | OK |
 | Ashby · Crusoe | 263 | 0 | OK |
-| Ashby · Etched | 122 | 2 | OK |
+| Ashby · Etched | 121 | 2 | OK |
 | Ashby · Fireworks AI | 103 | 0 | OK |
 | Ashby · Inferact | 36 | 0 | OK |
 | Ashby · Lambda | 116 | 0 | OK |
 | Ashby · Liquid AI | 23 | 0 | OK |
 | Ashby · LiteLLM | 19 | 0 | OK |
 | Ashby · Modal | 63 | 0 | OK |
-| Ashby · OpenAI | 904 | 0 | OK |
-| Ashby · Perplexity | 146 | 2 | OK |
+| Ashby · OpenAI | 903 | 0 | OK |
+| Ashby · Perplexity | 147 | 2 | OK |
 | Ashby · Physical Intelligence | 43 | 0 | OK |
 | Ashby · Poolside | 4 | 0 | OK |
 | Ashby · Prime Intellect | 33 | 0 | OK |
@@ -214,16 +211,16 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Ashby · TensorWave | 43 | 0 | OK |
 | Ashby · Thinking Machines Lab | 59 | 0 | OK |
 | Ashby · d-Matrix | 40 | 0 | OK |
-| Greenhouse · Anthropic | 718 | 0 | OK |
-| Greenhouse · CoreWeave | 330 | 0 | OK |
-| Greenhouse · Databricks | 802 | 1 | OK |
+| Greenhouse · Anthropic | 721 | 0 | OK |
+| Greenhouse · CoreWeave | 329 | 0 | OK |
+| Greenhouse · Databricks | 801 | 1 | OK |
 | Greenhouse · Figure AI | 112 | 0 | OK |
 | Greenhouse · Lightmatter | 86 | 0 | OK |
-| Greenhouse · NewsBreak | 42 | 5 | OK |
+| Greenhouse · NewsBreak | 43 | 5 | OK |
 | Greenhouse · Nuance Labs | 6 | 1 | OK |
 | Greenhouse · Nuro | 90 | 1 | OK |
-| Greenhouse · SambaNova | 97 | 6 | OK |
-| Greenhouse · Samsara | 315 | 0 | OK |
+| Greenhouse · SambaNova | 96 | 6 | OK |
+| Greenhouse · Samsara | 317 | 0 | OK |
 | Greenhouse · Scale AI | 162 | 3 | OK |
 | Greenhouse · Snorkel AI | 40 | 0 | OK |
 | Greenhouse · Tenstorrent | 140 | 0 | OK |
