@@ -266,13 +266,14 @@
    "url": "https://www.amazon.jobs/jobs/10608848/apply"
   },
   "amzn:10610384": {
+   "closed_at": "2026-12-15T03:30:55+00:00",
    "company": "Amazon",
    "ct": "amazon|amazon cloud dedicated deployment engineer network nidd",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": false,
    "level": "New grad (list)",
    "location": "Broomfield, CO",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-11-21",
    "source": "speedyapply SWE",
    "sponsorship": "List doesn't say",
@@ -295,13 +296,14 @@
    "url": "https://www.amazon.jobs/jobs/10610630/apply"
   },
   "amzn:10612974": {
+   "closed_at": "2026-12-15T03:30:55+00:00",
    "company": "Amazon",
    "ct": "amazon|development engineer software team virtsat",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": false,
    "level": "New grad (list)",
    "location": "Redmond, WA",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-11-21",
    "source": "speedyapply SWE",
    "sponsorship": "List doesn't say",
@@ -415,21 +417,6 @@
    "sponsorship": "List doesn't say",
    "title": "Backend LLM Engineer",
    "url": "https://app.dover.io/apply/job/33874c7d-3ffb-415c-a200-46f7ac246bd1/"
-  },
-  "apply.careers.microsoft.com/careers/job/1970393557073425": {
-   "closed_at": "2026-12-07T08:57:08+00:00",
-   "company": "Microsoft",
-   "ct": "microsoft|ai engineer securing software",
-   "first_seen": "2026-12-05T10:52:26+00:00",
-   "infra": false,
-   "level": "New grad (list)",
-   "location": "Redmond, WA",
-   "misses": 3,
-   "posted": "2026-11-23",
-   "source": "SimplifyJobs New-Grad-Positions",
-   "sponsorship": "List doesn't say",
-   "title": "Software Engineer-Securing AI",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073425"
   },
   "apply.careers.microsoft.com/careers/job/1970393557075456": {
    "company": "Microsoft",
@@ -677,6 +664,19 @@
    "title": "Associate AI/ML Engineer",
    "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/390863"
   },
+  "fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/86124": {
+   "company": "eClerx",
+   "ct": "eclerx|ai engineer",
+   "first_seen": "2026-12-15T03:30:55+00:00",
+   "infra": true,
+   "level": "New grad (list)",
+   "location": "NYC",
+   "posted": "2026-12-14",
+   "source": "SimplifyJobs New-Grad-Positions",
+   "sponsorship": "List doesn't say",
+   "title": "AI Engineer",
+   "url": "https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86124"
+  },
   "finastra.wd3.myworkdayjobs.com/finc/job/atlanta/associate-ai-engineer_req1226_0038595": {
    "company": "Finastra",
    "ct": "finastra|ai associate engineer",
@@ -704,13 +704,14 @@
    "url": "https://job-boards.greenhouse.io/nuancelabs/jobs/4283935009"
   },
   "gh:4517555009": {
+   "closed_at": "2026-12-15T03:30:55+00:00",
    "company": "Vertex Service Partners",
    "ct": "vertex|ai engineer junior",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
    "location": "Charlotte, NC",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-11-21",
    "source": "speedyapply AI",
    "sponsorship": "Not stated",
@@ -765,11 +766,11 @@
    "infra": true,
    "level": "New grad",
    "location": "Mountain View, California, United States",
-   "posted": "2026-12-08",
+   "posted": "2026-12-01",
    "source": "Greenhouse · NewsBreak",
    "sponsorship": "Not stated",
    "title": "Data Infra Engineer, New Grad",
-   "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4735080006"
+   "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4728809006"
   },
   "gh:4730836005": {
    "company": "Scale AI",
@@ -777,12 +778,12 @@
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": false,
    "level": "New grad",
-   "location": "San Francisco, CA",
-   "posted": "2026-09-04",
+   "location": "Doha, Qatar ",
+   "posted": "2026-09-14",
    "source": "Greenhouse · Scale AI",
    "sponsorship": "Not stated",
    "title": "Software Engineer - New Grad",
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005"
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730851005"
   },
   "gh:4732095006": {
    "closed_at": "2026-12-10T09:29:44+00:00",
@@ -996,11 +997,11 @@
    "infra": true,
    "level": "Early career (in text)",
    "location": "United States",
-   "posted": "2026-05-13",
+   "posted": "2026-12-14",
    "source": "Greenhouse · Databricks",
    "sponsorship": "Not stated",
    "title": "AI Engineer – Forward Deployed Engineering (AI FDE)",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8546367002"
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002"
   },
   "gh:8955830002": {
    "closed_at": "2026-12-11T19:22:14+00:00",
@@ -1031,13 +1032,14 @@
    "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002"
   },
   "gh:8969912002": {
+   "closed_at": "2026-12-15T03:30:55+00:00",
    "company": "SpaceX",
    "ct": "spacex|engineer kubernetes reliability site",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad (list)",
    "location": "Bastrop, TX",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-12-03",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated; export control: check 'U.S. person' wording",
@@ -1094,6 +1096,7 @@
    "infra": false,
    "level": "New grad",
    "location": "Cupertino, CA New York, NY Seattle, WA",
+   "misses": 1,
    "posted": "2026-11-23",
    "source": "vanshb03",
    "sponsorship": "List doesn't say",
@@ -1177,6 +1180,32 @@
    "sponsorship": "List doesn't say",
    "title": "HPC/Linux DevOps Engineer",
    "url": "https://go.vansh.nyc/1XN?s=A"
+  },
+  "go.vansh.nyc/1zd": {
+   "company": "Forgerock",
+   "ct": "forgerock|engineer i reliability site",
+   "first_seen": "2026-12-15T03:30:55+00:00",
+   "infra": true,
+   "level": "New grad",
+   "location": "Melbourne, FL",
+   "posted": "2026-12-14",
+   "source": "vanshb03",
+   "sponsorship": "List doesn't say",
+   "title": "Site Reliability Engineer I",
+   "url": "https://go.vansh.nyc/1ZD?s=A"
+  },
+  "google.com/about/careers/applications/jobs/results/93417524359504582": {
+   "company": "Google",
+   "ct": "google|engineer polaris research",
+   "first_seen": "2026-12-15T03:30:55+00:00",
+   "infra": true,
+   "level": "New grad (list)",
+   "location": "Mountain View, CA",
+   "posted": "2026-12-14",
+   "source": "SimplifyJobs New-Grad-Positions",
+   "sponsorship": "List doesn't say",
+   "title": "Research Engineer - Polaris",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/93417524359504582"
   },
   "homedepot.wd5.myworkdayjobs.com/en-us/careerdepot/job/georgia---virtual---ga01/software-engineer--backend---distributed-systems--remote-_req197061": {
    "company": "Home Depot",
@@ -1455,6 +1484,19 @@
    "title": "Machine Learning Compiler Engineer - Machine Learning Engineering",
    "url": "https://qualcomm.eightfold.ai/careers/job/446722177119"
   },
+  "recruiting.paylocity.com/recruiting/jobs/details/4697285": {
+   "company": "TOGA Technology",
+   "ct": "toga|ai engineer junior",
+   "first_seen": "2026-12-15T03:30:55+00:00",
+   "infra": true,
+   "level": "New grad",
+   "location": "Naperville, IL",
+   "posted": "2026-11-30",
+   "source": "SimplifyJobs New-Grad-Positions",
+   "sponsorship": "List doesn't say",
+   "title": "Junior AI Engineer",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697285"
+  },
   "recruiting.ultipro.com/ein1000eink/jobboard/a41773f4-adab-4192-88a9-8bc27fbad529/opportunitydetail": {
    "closed_at": "2026-12-13T16:38:23+00:00",
    "company": "E Ink",
@@ -1471,13 +1513,14 @@
    "url": "https://recruiting.ultipro.com/EIN1000EINK/JobBoard/a41773f4-adab-4192-88a9-8bc27fbad529/OpportunityDetail?opportunityId=ef5f69d2-4e60-4dc8-8611-5fa0b1821171"
   },
   "resmed.wd3.myworkdayjobs.com/en-us/resmed_external_careers/job/san-diego-ca-united-states/machine-learning-engineer_jr_054695-1": {
+   "closed_at": "2026-12-15T03:30:55+00:00",
    "company": "ResMed",
    "ct": "resmed|engineer learning machine",
    "first_seen": "2026-12-08T08:09:00+00:00",
    "infra": true,
    "level": "New grad (list)",
    "location": "San Diego, CA",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-12-07",
    "source": "speedyapply AI",
    "sponsorship": "List doesn't say",
@@ -1566,6 +1609,19 @@
    "title": "WPM Integration Engineer",
    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/WPM-Integration-Engineer_JR0286802-1"
   },
+  "wd:jr0287416": {
+   "company": "Intel",
+   "ct": "intel|development engineer software system",
+   "first_seen": "2026-12-15T03:30:55+00:00",
+   "infra": true,
+   "level": "New grad (list)",
+   "location": "US, Oregon, Hillsboro; US, Arizona, Phoenix",
+   "posted": "2026-12-14",
+   "source": "Workday · Intel",
+   "sponsorship": "Not stated",
+   "title": "System Software Development Engineer",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/System-Software-Development-Engineer_JR0287416"
+  },
   "wd:jr0287496": {
    "company": "Intel",
    "ct": "intel|engineer ethernet integration system",
@@ -1573,9 +1629,9 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "US, Oregon, Hillsboro",
-   "posted": "2026-11-10+",
+   "posted": "2026-10-12",
    "source": "Workday · Intel",
-   "sponsorship": "Not read",
+   "sponsorship": "Not stated",
    "title": "Ethernet System Integration Engineer",
    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Ethernet-System-Integration-Engineer_JR0287496"
   },
@@ -1600,7 +1656,7 @@
    "level": "New grad (list)",
    "location": "US, Ohio, New Albany",
    "misses": 0,
-   "posted": "2026-11-10+",
+   "posted": "2026-11-14+",
    "source": "Workday · Intel",
    "sponsorship": "Not read",
    "title": "Project Controls Engineer (PCE)",
@@ -1613,7 +1669,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "US, Oregon, Hillsboro",
-   "posted": "2026-11-10+",
+   "posted": "2026-10-16",
    "source": "Workday · Intel",
    "sponsorship": "Not stated",
    "title": "Intel Foundry Module Development Engineer – Advanced Wet Etch and Cleans",
@@ -1639,6 +1695,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "US, New Mexico, Albuquerque",
+   "misses": 1,
    "posted": "2026-11-24",
    "source": "Workday · Intel",
    "sponsorship": "Not stated",
@@ -1652,7 +1709,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "US, Oregon, Hillsboro",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-16",
    "source": "Workday · Intel",
    "sponsorship": "Not read",
@@ -1678,7 +1735,7 @@
    "first_seen": "2026-12-06T18:12:13+00:00",
    "infra": false,
    "level": "New grad (list)",
-   "location": "4 Locations",
+   "location": "US, Oregon, Hillsboro; US, New Mexico, Albuquerque; US, Texas, Austin; US, Arizona, Phoenix",
    "posted": "2026-11-23",
    "source": "Workday · Intel",
    "sponsorship": "Not stated",
@@ -1692,7 +1749,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "US, New Mexico, Albuquerque",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-05",
    "source": "Workday · Intel",
    "sponsorship": "Not stated",
@@ -1712,6 +1769,19 @@
    "title": "WPM NM C4 Electroplating Module Engineer",
    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/WPM-NM-C4-Electroplating-Module-Engineer_JR0288660"
   },
+  "wd:jr0288678": {
+   "company": "Intel",
+   "ct": "intel|engineer equipment process",
+   "first_seen": "2026-12-15T03:30:55+00:00",
+   "infra": false,
+   "level": "New grad (list)",
+   "location": "Malaysia, Kulim",
+   "posted": "2026-12-14",
+   "source": "Workday · Intel",
+   "sponsorship": "Not read",
+   "title": "Process and Equipment Engineer",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Kulim/Process-and-Equipment-Engineer_JR0288678"
+  },
   "wd:jr0288679": {
    "company": "Intel",
    "ct": "intel|development engineer equipment module packaging",
@@ -1719,7 +1789,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "US, Arizona, Phoenix",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-16",
    "source": "Workday · Intel",
    "sponsorship": "Not read",
@@ -1733,7 +1803,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "Malaysia, Penang",
-   "posted": "2026-11-05",
+   "posted": "2026-11-14+",
    "source": "Workday · Intel",
    "sponsorship": "Not stated",
    "title": "Product Development Engineer",
@@ -1746,7 +1816,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "2 Locations",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-07+",
    "source": "Workday · Intel",
    "sponsorship": "Not read",
@@ -1767,13 +1837,14 @@
    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/Advanced-Packaging-Quality-and-Reliability-Engineer_JR0289133-1"
   },
   "wd:jr0289178": {
+   "closed_at": "2026-12-15T03:30:55+00:00",
    "company": "Intel",
    "ct": "intel|ai engineer frameworks",
    "first_seen": "2026-12-09T05:38:28+00:00",
    "infra": false,
    "level": "New grad (list)",
    "location": "Folsom, CA +1",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-12-07",
    "source": "speedyapply AI",
    "sponsorship": "List doesn't say",
@@ -1800,6 +1871,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "Malaysia, Penang",
+   "misses": 1,
    "posted": "2026-11-17",
    "source": "Workday · Intel",
    "sponsorship": "Not read",
@@ -1813,7 +1885,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "US, Arizona, Phoenix",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-19",
    "source": "Workday · Intel",
    "sponsorship": "Not stated",
@@ -1827,7 +1899,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "US, Arizona, Phoenix",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-20",
    "source": "Workday · Intel",
    "sponsorship": "Not read",
@@ -1867,7 +1939,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "US, Oregon, Hillsboro",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-04",
    "source": "Workday · Intel",
    "sponsorship": "Not read",
@@ -1899,6 +1971,19 @@
    "sponsorship": "List doesn't say",
    "title": "Software Application Development Engineer",
    "url": "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Software-Application-Development-Engineer_JR0289887"
+  },
+  "wd:jr0289942": {
+   "company": "Intel",
+   "ct": "intel|automation engineer software",
+   "first_seen": "2026-12-15T03:30:55+00:00",
+   "infra": false,
+   "level": "New grad (list)",
+   "location": "Scotland, Livingston",
+   "posted": "2026-12-14",
+   "source": "Workday · Intel",
+   "sponsorship": "Not read",
+   "title": "Automation Software Engineer",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Scotland-Livingston/Automation-Software-Engineer_JR0289942"
   },
   "wd:jr101096": {
    "company": "Groundswell",
@@ -1934,12 +2019,12 @@
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
-   "location": "Santa Clara, CA",
+   "location": "US, CA, Santa Clara",
    "posted": "2026-12-02",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
    "title": "Backend Compiler Engineer - New College Grad 2026",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242"
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242"
   },
   "wd:jr2023398": {
    "company": "NVIDIA",
@@ -1962,7 +2047,7 @@
    "level": "New grad",
    "location": "3 Locations",
    "misses": 0,
-   "posted": "2026-11-10+",
+   "posted": "2026-11-14+",
    "source": "Workday · NVIDIA",
    "sponsorship": "Not read",
    "title": "Developer Technology Engineer - New College Graduate 2027",
@@ -1987,7 +2072,7 @@
    "first_seen": "2026-12-06T09:27:40+00:00",
    "infra": true,
    "level": "New grad (list)",
-   "location": "2 Locations",
+   "location": "US, CA, Santa Clara; US, Remote",
    "posted": "2026-11-25",
    "source": "Workday · NVIDIA",
    "sponsorship": "Not stated",
@@ -2000,12 +2085,12 @@
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
-   "location": "Santa Clara, CA",
+   "location": "US, CA, Santa Clara",
    "posted": "2026-11-25",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
-   "title": "Software Engineer - DL Kernel Libraries - New College Grad 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Software-Engineer--DL-Kernel-Libraries---New-College-Grad-2027_JR2027337"
+   "title": "Software Engineer, DL Kernel Libraries - New College Grad 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--DL-Kernel-Libraries---New-College-Grad-2027_JR2027337"
   },
   "wd:jr2028824": {
    "company": "NVIDIA",
@@ -2039,12 +2124,12 @@
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
-   "location": "Remote in USA; United States",
-   "posted": "2026-11-29",
+   "location": "US, CA, Santa Clara; US, Remote",
+   "posted": "2026-11-30",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "Not stated",
-   "title": "Deep Learning Software Engineer New Grad - Inference and Model Optimization",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928"
+   "title": "Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928"
   },
   "wd:jr2030999": {
    "company": "NVIDIA",
@@ -2052,12 +2137,12 @@
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
-   "location": "Santa Clara, CA",
-   "posted": "2026-12-03",
+   "location": "US, CA, Santa Clara",
+   "posted": "2026-12-08",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "Not stated",
-   "title": "Developer Technology Engineer - Compute Compression and Data Processing - New College Grad 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--Compute-Compression-and-Data-Processing---New-College-Grad-2027_JR2030999"
+   "title": "Developer Technology Compute Engineer, Compression and Data Processing– New College Grad 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--Compute-Compression-and-Data-Processing---New-College-Grad-2027_JR2030999"
   },
   "wd:r0028231": {
    "company": "Elanco",
@@ -2210,11 +2295,8 @@
   }
  },
  "meta": {
-  "errors": [
-   "Workday · Intel",
-   "Workday · NVIDIA"
-  ],
+  "errors": [],
   "initialized_at": "2026-12-05T10:52:26+00:00",
-  "last_write": "2026-12-14T07:01:41+00:00"
+  "last_write": "2026-12-15T03:30:55+00:00"
  }
 }
