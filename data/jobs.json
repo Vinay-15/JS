@@ -280,21 +280,6 @@
    "title": "Network Deployment Engineer - Amazon Dedicated Cloud - NIDD",
    "url": "https://www.amazon.jobs/jobs/10610384/apply"
   },
-  "amzn:10610630": {
-   "closed_at": "2026-12-09T05:38:28+00:00",
-   "company": "Amazon",
-   "ct": "amazon|analytics central data engineer infraops team",
-   "first_seen": "2026-12-05T10:52:26+00:00",
-   "infra": true,
-   "level": "New grad (list)",
-   "location": "Seattle, WA",
-   "misses": 3,
-   "posted": "2026-11-17",
-   "source": "speedyapply AI",
-   "sponsorship": "List doesn't say",
-   "title": "Data Engineer - Central InfraOps Analytics Team",
-   "url": "https://www.amazon.jobs/jobs/10610630/apply"
-  },
   "amzn:10612974": {
    "closed_at": "2026-12-15T03:30:55+00:00",
    "company": "Amazon",
@@ -615,6 +600,7 @@
    "infra": false,
    "level": "New grad",
    "location": "Kansas City, MO",
+   "misses": 1,
    "posted": "2026-11-24",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
@@ -777,11 +763,11 @@
    "infra": true,
    "level": "New grad",
    "location": "Mountain View, California, United States",
-   "posted": "2026-12-08",
+   "posted": "2026-12-01",
    "source": "Greenhouse · NewsBreak",
    "sponsorship": "Not stated",
    "title": "Data Infra Engineer, New Grad",
-   "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4735078006"
+   "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4728809006"
   },
   "gh:4730836005": {
    "company": "Scale AI",
@@ -789,12 +775,12 @@
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": false,
    "level": "New grad",
-   "location": "Doha, Qatar ",
-   "posted": "2026-09-14",
+   "location": "San Francisco, CA",
+   "posted": "2026-09-04",
    "source": "Greenhouse · Scale AI",
    "sponsorship": "Not stated",
    "title": "Software Engineer - New Grad",
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730851005"
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005"
   },
   "gh:4732095006": {
    "closed_at": "2026-12-10T09:29:44+00:00",
@@ -915,21 +901,6 @@
    "title": "Machine Learning Engineer - New Grad",
    "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6240725004"
   },
-  "gh:6916236": {
-   "closed_at": "2026-12-09T05:38:28+00:00",
-   "company": "Nuro",
-   "ct": "nuro|engineer infrastructure ml optimization software",
-   "first_seen": "2026-12-05T10:52:26+00:00",
-   "infra": true,
-   "level": "2+ yrs",
-   "location": "Mountain View, California (HQ)",
-   "misses": 3,
-   "posted": "2026-06-16",
-   "source": "Greenhouse · Nuro",
-   "sponsorship": "Not stated",
-   "title": "Software Engineer, ML Infrastructure, Optimization",
-   "url": "https://nuro.ai/careersitem?gh_jid=6916236"
-  },
   "gh:7638789": {
    "company": "Nuro",
    "ct": "nuro|engineer infrastructure offboard software",
@@ -942,36 +913,6 @@
    "sponsorship": "Not stated",
    "title": "Software Engineer, Offboard Infrastructure",
    "url": "https://nuro.ai/careersitem?gh_jid=7638789"
-  },
-  "gh:8122483": {
-   "closed_at": "2026-12-09T05:38:28+00:00",
-   "company": "Nuro",
-   "ct": "nuro|engineer infrastructure ml platform software",
-   "first_seen": "2026-12-05T10:52:26+00:00",
-   "infra": true,
-   "level": "1+ yrs",
-   "location": "Mountain View, California (HQ)",
-   "misses": 3,
-   "posted": "2026-08-11",
-   "source": "Greenhouse · Nuro",
-   "sponsorship": "Not stated",
-   "title": "Software Engineer, ML Infrastructure Platform",
-   "url": "https://nuro.ai/careersitem?gh_jid=8122483"
-  },
-  "gh:8122537": {
-   "closed_at": "2026-12-09T05:38:28+00:00",
-   "company": "Nuro",
-   "ct": "nuro|engineer inference ml platform software",
-   "first_seen": "2026-12-05T10:52:26+00:00",
-   "infra": true,
-   "level": "1+ yrs",
-   "location": "Mountain View, California (HQ)",
-   "misses": 3,
-   "posted": "2026-08-11",
-   "source": "Greenhouse · Nuro",
-   "sponsorship": "Not stated",
-   "title": "Software Engineer, ML Inference Platform",
-   "url": "https://nuro.ai/careersitem?gh_jid=8122537"
   },
   "gh:8201469003": {
    "closed_at": "2026-12-13T02:16:45+00:00",
@@ -1008,10 +949,10 @@
    "infra": true,
    "level": "New grad",
    "location": "San Mateo, CA",
-   "posted": "2026-12-15",
+   "posted": "2026-12-16",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
-   "title": "Machine Learning Engineer – Early Career",
+   "title": "2027 Machine Learning Engineer - Early Career",
    "url": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186"
   },
   "gh:8546367002": {
@@ -1070,21 +1011,6 @@
    "title": "Site Reliability Engineer - Kubernetes",
    "url": "https://boards.greenhouse.io/spacex/jobs/8969912002?gh_jid=8969912002"
   },
-  "go.vansh.nyc/1d9": {
-   "closed_at": "2026-12-09T05:38:28+00:00",
-   "company": "Bitdeer",
-   "ct": "bitdeer|ai engineering",
-   "first_seen": "2026-12-05T10:52:26+00:00",
-   "infra": true,
-   "level": "New grad",
-   "location": "San Jose, CA",
-   "misses": 3,
-   "posted": "2026-11-19",
-   "source": "vanshb03",
-   "sponsorship": "List doesn't say",
-   "title": "New Grad 2027: AI Engineering",
-   "url": "https://go.vansh.nyc/1D9?s=A"
-  },
   "go.vansh.nyc/1eq": {
    "closed_at": "2026-12-13T16:38:23+00:00",
    "company": "OPOWER",
@@ -1114,13 +1040,14 @@
    "url": "https://go.vansh.nyc/1K3?s=A"
   },
   "go.vansh.nyc/1kc": {
+   "closed_at": "2026-12-16T11:41:52+00:00",
    "company": "Apple",
    "ct": "apple|engineer evolve program rotation services",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": false,
    "level": "New grad",
    "location": "Cupertino, CA New York, NY Seattle, WA",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-11-23",
    "source": "vanshb03",
    "sponsorship": "List doesn't say",
@@ -1231,6 +1158,19 @@
    "title": "Infrastructure Software Engineer, Cloud Deployments",
    "url": "https://go.vansh.nyc/21g?s=A"
   },
+  "go.vansh.nyc/22r": {
+   "company": "Boise Cascade",
+   "ct": "boise|engineer i infrastructure",
+   "first_seen": "2026-12-16T11:41:52+00:00",
+   "infra": true,
+   "level": "New grad",
+   "location": "Boise, ID",
+   "posted": "2026-12-15",
+   "source": "vanshb03",
+   "sponsorship": "List doesn't say",
+   "title": "Infrastructure Engineer I",
+   "url": "https://go.vansh.nyc/22r?s=A"
+  },
   "google.com/about/careers/applications/jobs/results/93417524359504582": {
    "company": "Google",
    "ct": "google|engineer polaris research",
@@ -1251,6 +1191,7 @@
    "infra": true,
    "level": "New grad (list)",
    "location": "Remote - Georgia, USA",
+   "misses": 1,
    "posted": "2026-12-04",
    "source": "speedyapply SWE",
    "sponsorship": "List doesn't say",
@@ -1279,11 +1220,11 @@
    "level": "New grad (list)",
    "location": "Hopkinton, MA",
    "misses": 0,
-   "posted": "2026-11-24",
+   "posted": "2026-11-25",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
    "title": "Forward Deployed AI Engineer - Technical Program Management - AI Delivery and Enablement",
-   "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/299999"
+   "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/300003"
   },
   "jobs.apple.com/en-us/details/200693245": {
    "company": "Apple",
@@ -2089,6 +2030,19 @@
    "title": "AI Innovation Research Engineer (Master's)",
    "url": "https://go.vansh.nyc/1E1?s=A"
   },
+  "wd:jr2017083": {
+   "company": "NVIDIA",
+   "ct": "nvidia|engineer software systems",
+   "first_seen": "2026-12-16T11:41:52+00:00",
+   "infra": true,
+   "level": "New grad",
+   "location": "Hillsboro, OR",
+   "posted": "2026-12-15",
+   "source": "speedyapply SWE",
+   "sponsorship": "List doesn't say",
+   "title": "Systems Software Engineer - New College Grad 2026",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083"
+  },
   "wd:jr2021242": {
    "company": "NVIDIA",
    "ct": "nvidia|backend compiler engineer",
@@ -2376,6 +2330,6 @@
    "Workday · NVIDIA"
   ],
   "initialized_at": "2026-12-05T10:52:26+00:00",
-  "last_write": "2026-12-15T23:46:50+00:00"
+  "last_write": "2026-12-16T11:41:52+00:00"
  }
 }
