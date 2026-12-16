@@ -28,21 +28,6 @@
    "title": "Machine Learning Engineer 1",
    "url": "https://jobs.ashbyhq.com/persona.ai/1835440e-bd08-4c06-a0f5-4865017c7376"
   },
-  "ab:4f6be73e-9a1d-4ec6-8b0e-b2af0b4becfb": {
-   "closed_at": "2026-12-09T20:43:05+00:00",
-   "company": "OpenAI",
-   "ct": "openai|2 engineer modeling performance",
-   "first_seen": "2026-12-05T10:52:26+00:00",
-   "infra": true,
-   "level": "1+ yrs",
-   "location": "San Francisco; Seattle (United States)",
-   "misses": 3,
-   "posted": "2026-04-20",
-   "source": "Ashby · OpenAI",
-   "sponsorship": "Not stated",
-   "title": "Performance Modeling Engineer ~2",
-   "url": "https://jobs.ashbyhq.com/openai/4f6be73e-9a1d-4ec6-8b0e-b2af0b4becfb"
-  },
   "ab:5a4cec8b-5688-497c-a5ec-884f75d09511": {
    "company": "Perplexity",
    "ct": "perplexity|member staff technical",
@@ -147,7 +132,7 @@
    "infra": true,
    "level": "New grad (list)",
    "location": "San Francisco, CA +1",
-   "posted": "2026-12-02",
+   "posted": "2026-12-01",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
    "title": "System Software Engineer",
@@ -330,7 +315,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "Arlington, VA",
-   "posted": "2026-12-05",
+   "posted": "2026-12-04",
    "source": "speedyapply SWE",
    "sponsorship": "List doesn't say",
    "title": "Amazon Dedicated Cloud Engineer - Pyxis",
@@ -346,8 +331,8 @@
    "posted": "2026-12-04",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
-   "title": "Software Development Engineer, AWS Neuron Graph Compiler",
-   "url": "https://go.vansh.nyc/1SG?s=A"
+   "title": "Software Development Engineer - AWS Neuron Graph Compiler",
+   "url": "https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler"
   },
   "amzn:10624863": {
    "company": "Amazon",
@@ -438,7 +423,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "Redmond, WA",
-   "posted": "2026-12-05",
+   "posted": "2026-12-04",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
    "title": "Software Engineering - CoreAI",
@@ -474,6 +459,19 @@
    "title": "1122378 Generative AI Engineer",
    "url": "https://apply.workable.com/dsn/j/3DCC791FCE/"
   },
+  "apply.workable.com/neurohire-dot-a-i/j/05c3f4ef3f": {
+   "company": "neurohire.ai",
+   "ct": "neurohire|ai engineer ml",
+   "first_seen": "2026-12-16T20:59:34+00:00",
+   "infra": true,
+   "level": "New grad (list)",
+   "location": "Remote in USA",
+   "posted": "2026-12-16",
+   "source": "SimplifyJobs New-Grad-Positions",
+   "sponsorship": "List doesn't say",
+   "title": "AI & ML Engineer",
+   "url": "https://apply.workable.com/neurohire-dot-a-i/j/05C3F4EF3F/apply"
+  },
   "bitdeer.breezy.hr/p/611f14be34db-ai-cloud-infra-software-engineer-fresh-grad": {
    "company": "Bitdeer",
    "ct": "bitdeer|ai cloud engineer fresh grad infra software",
@@ -481,7 +479,7 @@
    "infra": true,
    "level": "New grad",
    "location": "Austin, TX +2",
-   "posted": "2026-12-10",
+   "posted": "2026-12-09",
    "source": "speedyapply SWE",
    "sponsorship": "List doesn't say",
    "title": "AI & Cloud Infra Software Engineer - Fresh Grad",
@@ -600,7 +598,7 @@
    "infra": false,
    "level": "New grad",
    "location": "Kansas City, MO",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-24",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
@@ -741,21 +739,6 @@
    "title": "Applied AI Engineer, Advertising Agents (New Grad)",
    "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4700278006"
   },
-  "gh:4728462006": {
-   "closed_at": "2026-12-09T20:43:05+00:00",
-   "company": "Figure AI",
-   "ct": "figure|all engineer levels pcba reliability",
-   "first_seen": "2026-12-05T10:52:26+00:00",
-   "infra": true,
-   "level": "2+ yrs",
-   "location": "San Jose, CA",
-   "misses": 3,
-   "posted": "2026-11-09",
-   "source": "Greenhouse · Figure AI",
-   "sponsorship": "Not stated",
-   "title": "PCBA Reliability Engineer - All Levels",
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4728462006"
-  },
   "gh:4728809006": {
    "company": "NewsBreak",
    "ct": "newsbreak|data engineer infra",
@@ -763,11 +746,11 @@
    "infra": true,
    "level": "New grad",
    "location": "Mountain View, California, United States",
-   "posted": "2026-12-01",
+   "posted": "2026-12-08",
    "source": "Greenhouse · NewsBreak",
    "sponsorship": "Not stated",
    "title": "Data Infra Engineer, New Grad",
-   "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4728809006"
+   "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4735080006"
   },
   "gh:4730836005": {
    "company": "Scale AI",
@@ -990,7 +973,7 @@
    "infra": true,
    "level": "New grad",
    "location": "Santa Clara, CA",
-   "posted": "2026-11-26",
+   "posted": "2026-11-25",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
    "title": "Software Engineer - Computing Platform - New Graduate",
@@ -1191,7 +1174,7 @@
    "infra": true,
    "level": "New grad (list)",
    "location": "Remote - Georgia, USA",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-04",
    "source": "speedyapply SWE",
    "sponsorship": "List doesn't say",
@@ -1256,19 +1239,19 @@
    "url": "https://jobs.apple.com/en-us/details/200695965"
   },
   "jobs.apple.com/en-us/details/200696147": {
-   "closed_at": "2026-12-13T02:16:45+00:00",
+   "closed_at": null,
    "company": "Apple",
    "ct": "apple|ar engineer products software spatial system ui vision vr",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": false,
    "level": "New grad (list)",
-   "location": "Sunnyvale, CA; Boulder, CO",
-   "misses": 3,
-   "posted": "2026-11-20",
+   "location": "Sunnyvale, CA",
+   "misses": 0,
+   "posted": "2026-12-16",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
    "title": "AR/VR Software Engineer - Spatial System UI - Vision Products Software",
-   "url": "https://jobs.apple.com/en-us/details/200696147"
+   "url": "https://jobs.apple.com/en-us/details/200696147-3956"
   },
   "jobs.apple.com/en-us/details/200698930": {
    "company": "Apple",
@@ -1581,6 +1564,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "Phoenix, AZ +1",
+   "misses": 1,
    "posted": "2026-12-14",
    "source": "speedyapply SWE",
    "sponsorship": "List doesn't say",
@@ -2181,6 +2165,7 @@
    "infra": true,
    "level": "New grad",
    "location": "Indianapolis, IN",
+   "misses": 1,
    "posted": "2026-12-08",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
@@ -2330,6 +2315,6 @@
    "Workday · NVIDIA"
   ],
   "initialized_at": "2026-12-05T10:52:26+00:00",
-  "last_write": "2026-12-16T11:41:52+00:00"
+  "last_write": "2026-12-16T20:59:34+00:00"
  }
 }
