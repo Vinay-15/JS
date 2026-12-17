@@ -84,21 +84,6 @@
    "title": "Internal Acceleration, Engineer (Production)",
    "url": "https://jobs.ashbyhq.com/Etched/778a762d-4a30-4a8b-aad9-ee18855ce75c"
   },
-  "ab:85731463-f580-48dc-870b-5ba305a22fe4": {
-   "closed_at": "2026-12-10T09:29:44+00:00",
-   "company": "Etched",
-   "ct": "etched|acceleration engineer internal research",
-   "first_seen": "2026-12-05T10:52:26+00:00",
-   "infra": true,
-   "level": "1+ yrs",
-   "location": "San Jose (United States)",
-   "misses": 3,
-   "posted": "2026-10-15",
-   "source": "Ashby · Etched",
-   "sponsorship": "Not stated",
-   "title": "Internal Acceleration, Research Engineer (Production)",
-   "url": "https://jobs.ashbyhq.com/Etched/85731463-f580-48dc-870b-5ba305a22fe4"
-  },
   "ab:9c7da4b8-446b-4bf2-8d07-23241590bf2e": {
    "company": "Cerebras",
    "ct": "cerebras|engineer kernel",
@@ -219,21 +204,6 @@
    "sponsorship": "List doesn't say",
    "title": "Amazon Dedicated Cloud Engineer - Region Reliability Engineering",
    "url": "https://www.amazon.jobs/jobs/10608155/apply"
-  },
-  "amzn:10608536": {
-   "closed_at": "2026-12-10T09:29:44+00:00",
-   "company": "Amazon",
-   "ct": "amazon|amazon development engineer fuse mbd software test",
-   "first_seen": "2026-12-05T10:52:26+00:00",
-   "infra": false,
-   "level": "New grad (list)",
-   "location": "Seattle, WA",
-   "misses": 3,
-   "posted": "2026-11-17",
-   "source": "speedyapply SWE",
-   "sponsorship": "List doesn't say",
-   "title": "Software Development Engineer - Test - Amazon Fuse and MBD",
-   "url": "https://www.amazon.jobs/jobs/10608536/apply"
   },
   "amzn:10608848": {
    "closed_at": "2026-12-13T02:16:45+00:00",
@@ -747,11 +717,11 @@
    "infra": true,
    "level": "New grad",
    "location": "Mountain View, California, United States",
-   "posted": "2026-12-08",
+   "posted": "2026-12-01",
    "source": "Greenhouse · NewsBreak",
    "sponsorship": "Not stated",
    "title": "Data Infra Engineer, New Grad",
-   "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4735080006"
+   "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4728809006"
   },
   "gh:4730836005": {
    "company": "Scale AI",
@@ -759,27 +729,12 @@
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": false,
    "level": "New grad",
-   "location": "San Francisco, CA",
-   "posted": "2026-09-04",
+   "location": "Doha, Qatar ",
+   "posted": "2026-09-14",
    "source": "Greenhouse · Scale AI",
    "sponsorship": "Not stated",
    "title": "Software Engineer - New Grad",
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005"
-  },
-  "gh:4732095006": {
-   "closed_at": "2026-12-10T09:29:44+00:00",
-   "company": "CoreWeave",
-   "ct": "coreweave|engineer infrastructure metaldev software",
-   "first_seen": "2026-12-05T10:52:26+00:00",
-   "infra": true,
-   "level": "2+ yrs",
-   "location": "New York, NY / Sunnyvale, CA / Bellevue, WA",
-   "misses": 3,
-   "posted": "2026-12-02",
-   "source": "Greenhouse · CoreWeave",
-   "sponsorship": "Not stated; export control: check 'U.S. person' wording",
-   "title": "Software Engineer, MetalDev Infrastructure",
-   "url": "https://coreweave.com/careers/job?4732095006&board=coreweave&gh_jid=4732095006"
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730851005"
   },
   "gh:4736426005": {
    "company": "Scale AI",
@@ -1210,14 +1165,14 @@
    "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-2"
   },
   "iawmqy.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/careers/job/299999": {
-   "closed_at": null,
+   "closed_at": "2026-12-17T15:21:05+00:00",
    "company": "Dell Technologies",
    "ct": "dell|ai delivery deployed enablement engineer forward management program technical",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad (list)",
    "location": "Hopkinton, MA",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-11-25",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
@@ -1225,13 +1180,14 @@
    "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/300003"
   },
   "jobs.apple.com/en-us/details/200693245": {
+   "closed_at": "2026-12-17T15:21:05+00:00",
    "company": "Apple",
    "ct": "apple|energy engineer home software",
    "first_seen": "2026-12-08T08:09:00+00:00",
    "infra": false,
    "level": "New grad (list)",
    "location": "Cupertino, CA",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-12-07",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
@@ -1321,21 +1277,6 @@
    "sponsorship": "Not stated",
    "title": "CPU Architecture & Performance Engineer",
    "url": "https://jobs.lever.co/rosaiclabs/bbf2eea2-aaea-4e70-8d03-d4f29ef41ffc/apply"
-  },
-  "jobs.smartrecruiters.com/nbcuniversal3/744000165333053-deep-learning-engineer": {
-   "closed_at": "2026-12-10T09:29:44+00:00",
-   "company": "NBCUniversal",
-   "ct": "nbcuniversal|deep engineer learning",
-   "first_seen": "2026-12-06T01:13:17+00:00",
-   "infra": true,
-   "level": "New grad (list)",
-   "location": "New York City, NY",
-   "misses": 3,
-   "posted": "2026-12-05",
-   "source": "speedyapply AI",
-   "sponsorship": "List doesn't say",
-   "title": "Deep Learning Engineer",
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000165333053-deep-learning-engineer?oga=true"
   },
   "jobs.smartrecruiters.com/soprasteria1/744000165788269-ai-platform-engineer-m-w-d-": {
    "company": "Sopra Steria I2S",
@@ -1470,21 +1411,6 @@
    "sponsorship": "List doesn't say",
    "title": "Associate AI Engineer",
    "url": "https://phigroup.wd12.myworkdayjobs.com/en-US/phiaviationcareers/job/Lafayette-LA/Associate-AI-Engineer_REQ002559"
-  },
-  "qualcomm.eightfold.ai/careers/job/446722177119": {
-   "closed_at": "2026-12-10T09:29:44+00:00",
-   "company": "Qualcomm",
-   "ct": "qualcomm|compiler engineer engineering learning machine",
-   "first_seen": "2026-12-05T10:52:26+00:00",
-   "infra": true,
-   "level": "New grad (list)",
-   "location": "Austin, TX; Raleigh, NC; NYC; San Diego, CA",
-   "misses": 3,
-   "posted": "2026-11-17",
-   "source": "SimplifyJobs New-Grad-Positions",
-   "sponsorship": "List doesn't say",
-   "title": "Machine Learning Compiler Engineer - Machine Learning Engineering",
-   "url": "https://qualcomm.eightfold.ai/careers/job/446722177119"
   },
   "recruiting.paylocity.com/recruiting/jobs/details/4697285": {
    "company": "TOGA Technology",
@@ -2081,12 +2007,12 @@
    "first_seen": "2026-12-16T11:41:52+00:00",
    "infra": true,
    "level": "New grad",
-   "location": "US, OR, Hillsboro",
-   "posted": "2026-12-15",
+   "location": "Hillsboro, OR",
+   "posted": "2026-12-16",
    "source": "speedyapply SWE",
    "sponsorship": "List doesn't say",
    "title": "Systems Software Engineer - New College Grad 2026",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083"
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083"
   },
   "wd:jr2021242": {
    "company": "NVIDIA",
@@ -2094,12 +2020,12 @@
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
-   "location": "US, CA, Santa Clara",
-   "posted": "2026-12-02",
+   "location": "Santa Clara, CA",
+   "posted": "2026-12-03",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
    "title": "Backend Compiler Engineer - New College Grad 2026",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242"
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242"
   },
   "wd:jr2023398": {
    "company": "NVIDIA",
@@ -2160,12 +2086,12 @@
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
-   "location": "US, CA, Santa Clara",
-   "posted": "2026-11-25",
+   "location": "Santa Clara, CA",
+   "posted": "2026-11-26",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
-   "title": "Software Engineer, DL Kernel Libraries - New College Grad 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--DL-Kernel-Libraries---New-College-Grad-2027_JR2027337"
+   "title": "Software Engineer - DL Kernel Libraries - New College Grad 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Software-Engineer--DL-Kernel-Libraries---New-College-Grad-2027_JR2027337"
   },
   "wd:jr2028824": {
    "company": "NVIDIA",
@@ -2199,12 +2125,12 @@
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
-   "location": "2 Locations",
-   "posted": "2026-11-30",
+   "location": "Remote in USA; United States",
+   "posted": "2026-11-29",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "Not stated",
-   "title": "Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928"
+   "title": "Deep Learning Software Engineer New Grad - Inference and Model Optimization",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928"
   },
   "wd:jr2030999": {
    "company": "NVIDIA",
@@ -2212,12 +2138,12 @@
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
-   "location": "US, CA, Santa Clara",
-   "posted": "2026-12-08",
+   "location": "Santa Clara, CA",
+   "posted": "2026-12-04",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "Not stated",
-   "title": "Developer Technology Compute Engineer, Compression and Data Processing– New College Grad 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--Compute-Compression-and-Data-Processing---New-College-Grad-2027_JR2030999"
+   "title": "Developer Technology Engineer - Compute Compression and Data Processing - New College Grad 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--Compute-Compression-and-Data-Processing---New-College-Grad-2027_JR2030999"
   },
   "wd:r0028231": {
    "closed_at": "2026-12-17T08:20:47+00:00",
@@ -2372,8 +2298,11 @@
   }
  },
  "meta": {
-  "errors": [],
+  "errors": [
+   "Workday · Intel",
+   "Workday · NVIDIA"
+  ],
   "initialized_at": "2026-12-05T10:52:26+00:00",
-  "last_write": "2026-12-17T08:20:47+00:00"
+  "last_write": "2026-12-17T15:21:05+00:00"
  }
 }
