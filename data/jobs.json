@@ -562,13 +562,14 @@
    "url": "https://careers.amd.com/jobs/107445?icims=1&lang=en-us"
   },
   "careers.capgemini.com/job/new-york,-ny-junior-data-&-ai-engineer-ny-10001/1462693533/": {
+   "closed_at": "2026-12-18T15:56:39+00:00",
    "company": "Capgemini",
    "ct": "capgemini|ai data engineer junior",
    "first_seen": "2026-12-17T23:34:30+00:00",
    "infra": true,
    "level": "New grad",
    "location": "NYC",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-12-02",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
@@ -1049,13 +1050,14 @@
    "url": "https://go.vansh.nyc/1EQ?s=A"
   },
   "go.vansh.nyc/1k3": {
+   "closed_at": "2026-12-18T15:56:39+00:00",
    "company": "Scout AI",
    "ct": "scout|agent ai engineer harnessing ml",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
    "location": "Sunnyvale, CA",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-11-26",
    "source": "vanshb03",
    "sponsorship": "List doesn't say",
@@ -1162,6 +1164,7 @@
    "infra": true,
    "level": "New grad",
    "location": "Melbourne, FL",
+   "misses": 1,
    "posted": "2026-12-14",
    "source": "vanshb03",
    "sponsorship": "List doesn't say",
@@ -2288,7 +2291,7 @@
    "infra": true,
    "level": "New grad",
    "location": "US, CA, Santa Clara",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-25",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
@@ -2509,6 +2512,6 @@
    "Workday · NVIDIA"
   ],
   "initialized_at": "2026-12-05T10:52:26+00:00",
-  "last_write": "2026-12-18T09:26:55+00:00"
+  "last_write": "2026-12-18T15:56:39+00:00"
  }
 }
