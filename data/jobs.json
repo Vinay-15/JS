@@ -515,14 +515,14 @@
    "url": "https://careers.amd.com/jobs/107445?icims=1&lang=en-us"
   },
   "careers.capgemini.com/job/new-york,-ny-junior-data-&-ai-engineer-ny-10001/1462693533/": {
-   "closed_at": "2026-12-18T15:56:39+00:00",
+   "closed_at": null,
    "company": "Capgemini",
    "ct": "capgemini|ai data engineer junior",
    "first_seen": "2026-12-17T23:34:30+00:00",
    "infra": true,
    "level": "New grad",
    "location": "NYC",
-   "misses": 3,
+   "misses": 0,
    "posted": "2026-12-02",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
@@ -964,7 +964,7 @@
    "infra": true,
    "level": "New grad",
    "location": "Santa Clara, CA",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-27",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
@@ -1110,13 +1110,14 @@
    "url": "https://go.vansh.nyc/1XN?s=A"
   },
   "go.vansh.nyc/1zd": {
+   "closed_at": "2026-12-18T23:52:28+00:00",
    "company": "Forgerock",
    "ct": "forgerock|engineer i reliability site",
    "first_seen": "2026-12-15T03:30:55+00:00",
    "infra": true,
    "level": "New grad",
    "location": "Melbourne, FL",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-12-14",
    "source": "vanshb03",
    "sponsorship": "List doesn't say",
@@ -1430,7 +1431,7 @@
    "infra": true,
    "level": "New grad",
    "location": "Austin, TX",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-11",
    "source": "speedyapply SWE",
    "sponsorship": "List doesn't say",
@@ -2378,7 +2379,7 @@
    "infra": true,
    "level": "New grad",
    "location": "Mountain View, CA",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-10",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
@@ -2392,7 +2393,7 @@
    "infra": true,
    "level": "New grad",
    "location": "Mountain View, CA",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-10",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
@@ -2449,6 +2450,6 @@
    "Workday · NVIDIA"
   ],
   "initialized_at": "2026-12-05T10:52:26+00:00",
-  "last_write": "2026-12-18T20:28:36+00:00"
+  "last_write": "2026-12-18T23:52:28+00:00"
  }
 }
