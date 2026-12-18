@@ -28,6 +28,19 @@
    "title": "Machine Learning Engineer 1",
    "url": "https://jobs.ashbyhq.com/persona.ai/1835440e-bd08-4c06-a0f5-4865017c7376"
   },
+  "ab:22f06817-02e4-4e0a-b824-9ac9f6f47265": {
+   "company": "Goaly",
+   "ct": "goaly|ai engineer infra",
+   "first_seen": "2026-12-18T02:43:16+00:00",
+   "infra": true,
+   "level": "New grad",
+   "location": "Palo Alto, CA",
+   "posted": "2026-12-16",
+   "source": "SimplifyJobs New-Grad-Positions",
+   "sponsorship": "Not stated",
+   "title": "AI Infra Engineer New Grad",
+   "url": "https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265"
+  },
   "ab:5a4cec8b-5688-497c-a5ec-884f75d09511": {
    "company": "Perplexity",
    "ct": "perplexity|member staff technical",
@@ -137,13 +150,14 @@
    "url": "https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0"
   },
   "ab:d1eb1bee-f888-4af2-8933-e4425ee6556d": {
+   "closed_at": "2026-12-18T02:43:16+00:00",
    "company": "Machina Cognita Technologies",
    "ct": "machina|engineer junior learning machine",
    "first_seen": "2026-12-08T08:09:00+00:00",
    "infra": true,
    "level": "New grad",
    "location": "Carlsbad, CA",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-12-08",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "Not stated",
@@ -541,6 +555,7 @@
    "infra": true,
    "level": "New grad",
    "location": "NYC",
+   "misses": 1,
    "posted": "2026-12-02",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
@@ -774,7 +789,7 @@
    "source": "Greenhouse · NewsBreak",
    "sponsorship": "Not stated",
    "title": "Data Infra Engineer, New Grad",
-   "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4735080006"
+   "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4735078006"
   },
   "gh:4730836005": {
    "company": "Scale AI",
@@ -782,12 +797,12 @@
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": false,
    "level": "New grad",
-   "location": "Doha, Qatar ",
-   "posted": "2026-09-14",
+   "location": "San Francisco, CA",
+   "posted": "2026-09-04",
    "source": "Greenhouse · Scale AI",
    "sponsorship": "Not stated",
    "title": "Software Engineer - New Grad",
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730851005"
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005"
   },
   "gh:4736426005": {
    "company": "Scale AI",
@@ -796,7 +811,7 @@
    "infra": false,
    "level": "New grad",
    "location": "San Francisco, CA",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-09-23",
    "source": "Greenhouse · Scale AI",
    "sponsorship": "Not stated",
@@ -1026,6 +1041,7 @@
    "infra": true,
    "level": "New grad",
    "location": "Sunnyvale, CA",
+   "misses": 1,
    "posted": "2026-11-26",
    "source": "vanshb03",
    "sponsorship": "List doesn't say",
@@ -1613,7 +1629,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "US, Arizona, Phoenix",
-   "posted": "2026-11-17+",
+   "posted": "2026-08-24",
    "source": "Workday · Intel",
    "sponsorship": "Not stated",
    "title": "Module Engineer",
@@ -1631,6 +1647,19 @@
    "sponsorship": "Not stated",
    "title": "WPM Integration Engineer",
    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/WPM-Integration-Engineer_JR0286802-1"
+  },
+  "wd:jr0287015": {
+   "company": "Intel",
+   "ct": "intel|engineer f11x films module nmsi technologist thin",
+   "first_seen": "2026-12-18T02:43:16+00:00",
+   "infra": false,
+   "level": "New grad (list)",
+   "location": "US, New Mexico, Albuquerque",
+   "posted": "2026-12-08",
+   "source": "Workday · Intel",
+   "sponsorship": "Not read",
+   "title": "NMSI F11X Thin Films Module Engineer-Technologist",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/NMSI-F11X-Thin-Films-Module-Engineer-Technologist_JR0287015"
   },
   "wd:jr0287416": {
    "company": "Intel",
@@ -1665,7 +1694,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "US, Arizona, Phoenix",
-   "posted": "2026-11-17+",
+   "posted": "2026-10-14",
    "source": "Workday · Intel",
    "sponsorship": "Not stated",
    "title": "Ocotillo Technology Fabrication Vacuum Systems Group (VSG) Experienced Module Engineer",
@@ -1678,7 +1707,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "US, Ohio, New Albany",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-14+",
    "source": "Workday · Intel",
    "sponsorship": "Not read",
@@ -1718,8 +1747,8 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "US, New Mexico, Albuquerque",
-   "misses": 2,
-   "posted": "2026-11-24",
+   "misses": 0,
+   "posted": "2026-12-17",
    "source": "Workday · Intel",
    "sponsorship": "Not stated",
    "title": "Sort Probe Card Module Engineer",
@@ -1758,7 +1787,7 @@
    "first_seen": "2026-12-06T18:12:13+00:00",
    "infra": false,
    "level": "New grad (list)",
-   "location": "4 Locations",
+   "location": "US, Oregon, Hillsboro; US, New Mexico, Albuquerque; US, Texas, Austin; US, Arizona, Phoenix",
    "posted": "2026-11-23",
    "source": "Workday · Intel",
    "sponsorship": "Not stated",
@@ -1787,7 +1816,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "US, New Mexico, Albuquerque",
-   "posted": "2026-11-10",
+   "posted": "2026-11-17+",
    "source": "Workday · Intel",
    "sponsorship": "Not stated",
    "title": "WPM NM C4 Electroplating Module Engineer",
@@ -1800,7 +1829,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "Malaysia, Kulim",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-14",
    "source": "Workday · Intel",
    "sponsorship": "Not read",
@@ -1829,7 +1858,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "Malaysia, Penang",
-   "posted": "2026-11-17+",
+   "posted": "2026-11-05",
    "source": "Workday · Intel",
    "sponsorship": "Not stated",
    "title": "Product Development Engineer",
@@ -1948,6 +1977,19 @@
    "title": "Intel Foundry Process TD Frame CellSet Engineer",
    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Intel-Foundry-Process-TD-Frame-CellSet-Engineer_JR0289470"
   },
+  "wd:jr0289599": {
+   "company": "Intel",
+   "ct": "intel|engineer module tcm",
+   "first_seen": "2026-12-18T02:43:16+00:00",
+   "infra": false,
+   "level": "New grad (list)",
+   "location": "US, Arizona, Phoenix",
+   "posted": "2026-12-03",
+   "source": "Workday · Intel",
+   "sponsorship": "Not read",
+   "title": "TCM Module Engineer",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/TCM-Module-Engineer_JR0289599"
+  },
   "wd:jr0289630": {
    "company": "Intel",
    "ct": "intel|analysis engineer failure package",
@@ -1961,6 +2003,19 @@
    "title": "Package Failure Analysis Engineer",
    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Kulim/Package-Failure-Analysis-Engineer_JR0289630"
   },
+  "wd:jr0289727": {
+   "company": "Intel",
+   "ct": "intel|engineer fpga prototyping",
+   "first_seen": "2026-12-18T02:43:16+00:00",
+   "infra": false,
+   "level": "New grad (list)",
+   "location": "Malaysia, Penang",
+   "posted": "2026-12-03",
+   "source": "Workday · Intel",
+   "sponsorship": "Not read",
+   "title": "FPGA Prototyping Engineer",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Penang/FPGA-Prototyping-Engineer_JR0289727"
+  },
   "wd:jr0289752": {
    "company": "Intel",
    "ct": "intel|chemical contract delivery engineer planar systems wpm",
@@ -1968,7 +2023,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "US, Oregon, Hillsboro",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-12-04",
    "source": "Workday · Intel",
    "sponsorship": "Not read",
@@ -1984,9 +2039,22 @@
    "location": "US, Oregon, Hillsboro",
    "posted": "2026-12-07",
    "source": "Workday · Intel",
-   "sponsorship": "Not read",
+   "sponsorship": "Not stated",
    "title": "Fab Material Metrology Lab Engineer",
    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Fab-Material-Metrology-Lab-Engineer_JR0289865"
+  },
+  "wd:jr0289883": {
+   "company": "Intel",
+   "ct": "intel|engineer materials media transport",
+   "first_seen": "2026-12-18T02:43:16+00:00",
+   "infra": false,
+   "level": "New grad (list)",
+   "location": "US, Arizona, Phoenix",
+   "posted": "2026-12-07",
+   "source": "Workday · Intel",
+   "sponsorship": "Not read",
+   "title": "Transport Media and Materials Engineer",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Transport-Media-and-Materials-Engineer_JR0289883"
   },
   "wd:jr0289887": {
    "company": "Intel",
@@ -1994,12 +2062,25 @@
    "first_seen": "2026-12-10T09:29:44+00:00",
    "infra": false,
    "level": "New grad (list)",
-   "location": "Hillsboro, OR",
-   "posted": "2026-12-09",
+   "location": "US, Arizona, Phoenix",
+   "posted": "2026-11-17+",
    "source": "speedyapply SWE",
    "sponsorship": "List doesn't say",
    "title": "Software Application Development Engineer",
-   "url": "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Software-Application-Development-Engineer_JR0289887"
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Software-Application-Development-Engineer-Grade_JR0283627"
+  },
+  "wd:jr0289933": {
+   "company": "Intel",
+   "ct": "intel|defect engineer equipment fabrication metrology ocotillo technology",
+   "first_seen": "2026-12-18T02:43:16+00:00",
+   "infra": false,
+   "level": "New grad (list)",
+   "location": "US, Arizona, Phoenix",
+   "posted": "2026-12-14",
+   "source": "Workday · Intel",
+   "sponsorship": "Not read",
+   "title": "Ocotillo Technology Fabrication Defect Metrology Equipment Engineer",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Ocotillo-Technology-Fabrication-Defect-Metrology-Equipment-Engineer_JR0289933"
   },
   "wd:jr0289942": {
    "company": "Intel",
@@ -2014,6 +2095,19 @@
    "title": "Automation Software Engineer",
    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Scotland-Livingston/Automation-Software-Engineer_JR0289942"
   },
+  "wd:jr0289953": {
+   "company": "Intel",
+   "ct": "intel|engineer module sort wafer",
+   "first_seen": "2026-12-18T02:43:16+00:00",
+   "infra": false,
+   "level": "New grad (list)",
+   "location": "US, New Mexico, Albuquerque",
+   "posted": "2026-12-10",
+   "source": "Workday · Intel",
+   "sponsorship": "Not read",
+   "title": "Wafer Sort Module Engineer",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/Wafer-Sort-Module-Engineer_JR0289953"
+  },
   "wd:jr0289971": {
    "company": "Intel",
    "ct": "intel|engineer equipment install tool",
@@ -2023,7 +2117,7 @@
    "location": "US, Oregon, Hillsboro",
    "posted": "2026-12-15",
    "source": "Workday · Intel",
-   "sponsorship": "Not read",
+   "sponsorship": "Not stated",
    "title": "Tool Equipment Install Engineer",
    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Tool-Equipment-Install-Engineer_JR0289971-1"
   },
@@ -2033,7 +2127,7 @@
    "first_seen": "2026-12-17T08:20:47+00:00",
    "infra": false,
    "level": "New grad (list)",
-   "location": "US, Arizona, Phoenix; US, New Mexico, Albuquerque; US, Oregon, Hillsboro",
+   "location": "3 Locations",
    "posted": "2026-12-16",
    "source": "Workday · Intel",
    "sponsorship": "Not stated",
@@ -2080,6 +2174,19 @@
    "sponsorship": "List doesn't say",
    "title": "AI Engineer New Grad",
    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/AI-Engineer_JR108949"
+  },
+  "wd:jr2014130": {
+   "company": "NVIDIA",
+   "ct": "nvidia|ai developer engineer technology",
+   "first_seen": "2026-12-18T02:43:16+00:00",
+   "infra": false,
+   "level": "New grad",
+   "location": "6 Locations",
+   "posted": "2026-12-17",
+   "source": "Workday · NVIDIA",
+   "sponsorship": "Not read",
+   "title": "Developer Technology Engineer, AI - New College Grad 2026",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1"
   },
   "wd:jr2017083": {
    "company": "NVIDIA",
@@ -2255,13 +2362,14 @@
    "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer_R0139483"
   },
   "wd:r143498": {
+   "closed_at": "2026-12-18T02:43:16+00:00",
    "company": "Northeastern University",
    "ct": "northeastern|agentic ai engineer ml performance physical systems",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad (list)",
    "location": "Boston, MA",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-11-26",
    "source": "speedyapply AI",
    "sponsorship": "List doesn't say",
@@ -2338,13 +2446,14 @@
    "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Research-Engineer---AI-ML-Assurance_R3002210"
   },
   "wd:r30810": {
+   "closed_at": "2026-12-18T02:43:16+00:00",
    "company": "CrowdStrike",
    "ct": "crowdstrike|cloud development engineer infrastructure it network",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad (list)",
    "location": "Remote - USA",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-11-26",
    "source": "speedyapply SWE",
    "sponsorship": "List doesn't say",
@@ -2381,10 +2490,8 @@
   }
  },
  "meta": {
-  "errors": [
-   "Workday · Intel"
-  ],
+  "errors": [],
   "initialized_at": "2026-12-05T10:52:26+00:00",
-  "last_write": "2026-12-17T23:34:30+00:00"
+  "last_write": "2026-12-18T02:43:16+00:00"
  }
 }
