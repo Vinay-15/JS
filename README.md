@@ -1,6 +1,6 @@
 # AI Infra New-Grad Job Watch
 
-**Last updated:** 2026-12-19 03:41 MST · **135 open roles** · **6 new in the last 24 hours** · 46 of 48 sources read
+**Last updated:** 2026-12-19 08:51 MST · **135 open roles** · **6 new in the last 24 hours** · 46 of 48 sources read
 
 US new-grad and early-career roles in AI/ML infrastructure, checked every 30 minutes. Roles that say they can't sponsor, need US citizenship or a security clearance, are internships, or ask for 3+ years are left out. 🆕 marks roles first seen in the last 24 hours; ⭐ marks infra titles.
 
@@ -220,7 +220,7 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Ashby · Liquid AI | 23 | 0 | OK |
 | Ashby · LiteLLM | 18 | 0 | OK |
 | Ashby · Modal | 70 | 0 | OK |
-| Ashby · OpenAI | 908 | 0 | OK |
+| Ashby · OpenAI | 907 | 0 | OK |
 | Ashby · Perplexity | 152 | 2 | OK |
 | Ashby · Physical Intelligence | 40 | 0 | OK |
 | Ashby · Poolside | 4 | 0 | OK |
@@ -240,7 +240,7 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Greenhouse · Nuance Labs | 6 | 1 | OK |
 | Greenhouse · Nuro | 92 | 2 | OK |
 | Greenhouse · SambaNova | 97 | 6 | OK |
-| Greenhouse · Samsara | 312 | 0 | OK |
+| Greenhouse · Samsara | 314 | 0 | OK |
 | Greenhouse · Scale AI | 152 | 2 | OK |
 | Greenhouse · Snorkel AI | 42 | 0 | OK |
 | Greenhouse · Tenstorrent | 141 | 0 | OK |
