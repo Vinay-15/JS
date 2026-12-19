@@ -365,6 +365,19 @@
    "title": "Software Engineer I - Creator Monetization",
    "url": "https://www.amazon.jobs/jobs/10629030/apply"
   },
+  "amzn:10633785": {
+   "company": "Amazon",
+   "ct": "amazon|development engineer knowledge product software store",
+   "first_seen": "2026-12-19T04:58:40+00:00",
+   "infra": false,
+   "level": "New grad",
+   "location": "Seattle, WA",
+   "posted": "2026-12-18",
+   "source": "SimplifyJobs New-Grad-Positions",
+   "sponsorship": "List doesn't say",
+   "title": "Software Development Engineer New Grad - Product Knowledge Store",
+   "url": "https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store"
+  },
   "app.dover.io/apply/job/33874c7d-3ffb-415c-a200-46f7ac246bd1/": {
    "closed_at": "2026-12-13T02:16:45+00:00",
    "company": "LiteLLM",
@@ -958,13 +971,14 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002"
   },
   "gh:8962912002": {
+   "closed_at": "2026-12-19T04:58:40+00:00",
    "company": "XPENG",
    "ct": "xpeng|computing engineer platform software",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
    "location": "Santa Clara, CA",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-11-27",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
@@ -1316,6 +1330,19 @@
    "title": "Software Developer - AI Development Workflows",
    "url": "https://jobs.apple.com/en-us/details/200699328-3956"
   },
+  "jobs.apple.com/en-us/details/200700499": {
+   "company": "Apple",
+   "ct": "apple|engineer software systems",
+   "first_seen": "2026-12-19T04:58:40+00:00",
+   "infra": true,
+   "level": "New grad (list)",
+   "location": "San Diego, CA",
+   "posted": "2026-12-18",
+   "source": "SimplifyJobs New-Grad-Positions",
+   "sponsorship": "List doesn't say",
+   "title": "Systems Software Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200700499"
+  },
   "jobs.dayforcehcm.com/en-us/gesmv/candidateportal/jobs/19765": {
    "company": "Goodwill Easterseals Miami Valley",
    "ct": "goodwill|accelerator career developer opportunity",
@@ -1425,13 +1452,14 @@
    "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-Deep-Learning-and-Image-Processing-Engineer_2638582"
   },
   "nxp.wd116.myworkdayjobs.com/en-us/careers/job/austin-oakhill-office/entry-level-hpc-linux-devops-engineer_r-10068433": {
+   "closed_at": "2026-12-19T04:58:40+00:00",
    "company": "NXP Semiconductors",
    "ct": "nxp|devops engineer entry hpc level linux",
    "first_seen": "2026-12-11T19:22:14+00:00",
    "infra": true,
    "level": "New grad",
    "location": "Austin, TX",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-12-11",
    "source": "speedyapply SWE",
    "sponsorship": "List doesn't say",
@@ -2163,10 +2191,10 @@
    "first_seen": "2026-12-18T02:43:16+00:00",
    "infra": false,
    "level": "New grad",
-   "location": "6 Locations",
+   "location": "US, CA, Santa Clara; US, TX, Austin; US, NC, Durham; US, CO, Boulder; US, WA, Redmond; US, UT, Salt Lake City",
    "posted": "2026-12-17",
    "source": "Workday · NVIDIA",
-   "sponsorship": "Not read",
+   "sponsorship": "Not stated",
    "title": "Developer Technology Engineer, AI - New College Grad 2026",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1"
   },
@@ -2176,12 +2204,12 @@
    "first_seen": "2026-12-16T11:41:52+00:00",
    "infra": true,
    "level": "New grad",
-   "location": "Hillsboro, OR",
+   "location": "US, OR, Hillsboro",
    "posted": "2026-12-15",
    "source": "speedyapply SWE",
-   "sponsorship": "List doesn't say",
+   "sponsorship": "Not stated",
    "title": "Systems Software Engineer - New College Grad 2026",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083"
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083"
   },
   "wd:jr2021242": {
    "company": "NVIDIA",
@@ -2189,12 +2217,12 @@
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
-   "location": "Santa Clara, CA",
+   "location": "US, CA, Santa Clara",
    "posted": "2026-12-02",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
    "title": "Backend Compiler Engineer - New College Grad 2026",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242"
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242"
   },
   "wd:jr2023398": {
    "company": "NVIDIA",
@@ -2217,7 +2245,7 @@
    "level": "New grad",
    "location": "3 Locations",
    "misses": 0,
-   "posted": "2026-11-17+",
+   "posted": "2026-11-18+",
    "source": "Workday · NVIDIA",
    "sponsorship": "Not read",
    "title": "Developer Technology Engineer - New College Graduate 2027",
@@ -2250,14 +2278,14 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Compute-Engineer---NVIS_JR2025216"
   },
   "wd:jr2027337": {
-   "closed_at": "2026-12-18T20:28:36+00:00",
+   "closed_at": null,
    "company": "NVIDIA",
    "ct": "nvidia|dl engineer kernel libraries software",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
    "location": "US, CA, Santa Clara",
-   "misses": 3,
+   "misses": 0,
    "posted": "2026-11-25",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
@@ -2283,7 +2311,7 @@
    "first_seen": "2026-12-10T09:29:44+00:00",
    "infra": true,
    "level": "New grad",
-   "location": "2 Locations",
+   "location": "US, CA, Santa Clara; US, WA, Redmond",
    "posted": "2026-12-09",
    "source": "Workday · NVIDIA",
    "sponsorship": "Not stated",
@@ -2296,12 +2324,12 @@
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
-   "location": "Remote in USA; United States",
-   "posted": "2026-11-29",
+   "location": "2 Locations",
+   "posted": "2026-11-30",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "Not stated",
-   "title": "Deep Learning Software Engineer New Grad - Inference and Model Optimization",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928"
+   "title": "Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928"
   },
   "wd:jr2030999": {
    "company": "NVIDIA",
@@ -2309,12 +2337,12 @@
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
-   "location": "Santa Clara, CA",
-   "posted": "2026-12-03",
+   "location": "US, CA, Santa Clara",
+   "posted": "2026-12-08",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "Not stated",
-   "title": "Developer Technology Engineer - Compute Compression and Data Processing - New College Grad 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--Compute-Compression-and-Data-Processing---New-College-Grad-2027_JR2030999"
+   "title": "Developer Technology Compute Engineer, Compression and Data Processing– New College Grad 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--Compute-Compression-and-Data-Processing---New-College-Grad-2027_JR2030999"
   },
   "wd:r0028231": {
    "closed_at": "2026-12-17T08:20:47+00:00",
@@ -2373,13 +2401,14 @@
    "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575"
   },
   "wd:r3002155": {
+   "closed_at": "2026-12-19T04:58:40+00:00",
    "company": "Trinzic",
    "ct": "trinzic|computer engineer entry flight level software vision",
    "first_seen": "2026-12-12T10:17:41+00:00",
    "infra": true,
    "level": "New grad",
    "location": "Mountain View, CA",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-12-10",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
@@ -2387,13 +2416,14 @@
    "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1"
   },
   "wd:r3002210": {
+   "closed_at": "2026-12-19T04:58:40+00:00",
    "company": "Trinzic",
    "ct": "trinzic|ai assurance engineer entry level ml research",
    "first_seen": "2026-12-12T10:17:41+00:00",
    "infra": true,
    "level": "New grad",
    "location": "Mountain View, CA",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-12-10",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
@@ -2446,10 +2476,9 @@
  },
  "meta": {
   "errors": [
-   "Workday · Intel",
-   "Workday · NVIDIA"
+   "Workday · Intel"
   ],
   "initialized_at": "2026-12-05T10:52:26+00:00",
-  "last_write": "2026-12-18T23:52:28+00:00"
+  "last_write": "2026-12-19T04:58:40+00:00"
  }
 }
