@@ -424,7 +424,7 @@
    "infra": false,
    "level": "New grad",
    "location": "San Francisco, CA",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-16",
    "source": "speedyapply SWE",
    "sponsorship": "List doesn't say",
@@ -2468,7 +2468,7 @@
    "first_seen": "2026-12-10T09:29:44+00:00",
    "infra": true,
    "level": "New grad",
-   "location": "US, CA, Santa Clara; US, WA, Redmond",
+   "location": "2 Locations",
    "posted": "2026-12-09",
    "source": "Workday · NVIDIA",
    "sponsorship": "Not stated",
@@ -2636,6 +2636,6 @@
    "Workday · Intel"
   ],
   "initialized_at": "2026-12-05T10:52:26+00:00",
-  "last_write": "2026-12-19T19:46:31+00:00"
+  "last_write": "2026-12-19T22:58:00+00:00"
  }
 }
