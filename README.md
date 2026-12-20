@@ -1,6 +1,6 @@
 # AI Infra New-Grad Job Watch
 
-**Last updated:** 2026-12-20 00:58 MST · **147 open roles** · **14 new in the last 24 hours** · 46 of 48 sources read
+**Last updated:** 2026-12-20 07:25 MST · **146 open roles** · **14 new in the last 24 hours** · 46 of 48 sources read
 
 US new-grad and early-career roles in AI/ML infrastructure, checked every 30 minutes. Roles that say they can't sponsor, need US citizenship or a security clearance, are internships, or ask for 3+ years are left out. 🆕 marks roles first seen in the last 24 hours; ⭐ marks infra titles.
 
@@ -143,7 +143,6 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Dec 05 03:52 | **Etched** | ⭐ Internal Acceleration, Engineer (Production) | San Jose (United States) | 2026-10-15 | 1+ yrs | Not stated | [Apply](https://jobs.ashbyhq.com/Etched/778a762d-4a30-4a8b-aad9-ee18855ce75c) |
 | Dec 05 03:52 | **Perplexity** | ⭐ Member of Technical Staff (New Grad) | San Francisco (United States) | 2026-09-28 | New grad | Not stated | [Apply](https://jobs.ashbyhq.com/Perplexity/5a4cec8b-5688-497c-a5ec-884f75d09511) |
 | Dec 05 03:52 | **Perplexity** | ⭐ Member of Technical Staff, AI Products (Early Career - Industry) | San Francisco (United States) | 2026-09-23 | New grad | Not stated | [Apply](https://jobs.ashbyhq.com/Perplexity/daa9120e-94ff-46e0-b4bd-4d2d290cb409) |
-| Dec 05 03:52 | **NewsBreak** | ⭐ Applied AI Engineer, Advertising Agents (New Grad) | Mountain View, California, United States | 2026-07-27 | New grad | Not stated | [Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4700278006) |
 | Dec 05 03:52 | **Cerebras** | ⭐ Kernel Engineer | Sunnyvale, CA (United States) | 2026-07-23 | Early career (in text) | Not stated | [Apply](https://jobs.ashbyhq.com/cerebras/9c7da4b8-446b-4bf2-8d07-23241590bf2e) |
 | Dec 05 03:52 | **Nuance Labs** | ⭐ Member of Technical Staff — Model Optimization and Inference (New Grad) | Seattle, Washington | 2026-06-11 | New grad | Says it sponsors | [Apply](https://job-boards.greenhouse.io/nuancelabs/jobs/4283935009) |
 | Dec 05 03:52 | **Nuro** | ⭐ Software Engineer, Offboard Infrastructure | Mountain View, California (HQ) | 2026-02-19 | 2+ yrs | Not stated | [Apply](https://nuro.ai/careersitem?gh_jid=7638789) |
@@ -160,6 +159,7 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 
 | Closed | Company | Role |
 |---|---|---|
+| Dec 20 | NewsBreak | [Applied AI Engineer, Advertising Agents (New Grad)](https://job-boards.greenhouse.io/newsbreak/jobs/4700278006) |
 | Dec 19 | Amazon | [Software Engineer I - Creator Monetization](https://www.amazon.jobs/jobs/10629030/apply) |
 | Dec 19 | Intel | [Project Controls Engineer (PCE)](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Ohio-New-Albany/Project-Controls-Engineer--PCE-_JR0288017) |
 | Dec 19 | Intel | [Process and Equipment Engineer](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Kulim/Process-and-Equipment-Engineer_JR0288678) |
@@ -224,7 +224,7 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Ashby · Liquid AI | 23 | 0 | OK |
 | Ashby · LiteLLM | 18 | 0 | OK |
 | Ashby · Modal | 70 | 0 | OK |
-| Ashby · OpenAI | 906 | 0 | OK |
+| Ashby · OpenAI | 904 | 0 | OK |
 | Ashby · Perplexity | 152 | 2 | OK |
 | Ashby · Physical Intelligence | 40 | 0 | OK |
 | Ashby · Poolside | 4 | 0 | OK |
@@ -235,9 +235,9 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Ashby · TensorWave | 48 | 0 | OK |
 | Ashby · Thinking Machines Lab | 53 | 0 | OK |
 | Ashby · d-Matrix | 38 | 0 | OK |
-| Greenhouse · Anthropic | 727 | 0 | OK |
+| Greenhouse · Anthropic | 725 | 0 | OK |
 | Greenhouse · CoreWeave | 329 | 0 | OK |
-| Greenhouse · Databricks | 745 | 1 | OK |
+| Greenhouse · Databricks | 744 | 1 | OK |
 | Greenhouse · Figure AI | 116 | 0 | OK |
 | Greenhouse · Lightmatter | 83 | 0 | OK |
 | Greenhouse · NewsBreak | 36 | 2 | OK |
@@ -250,10 +250,10 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Greenhouse · Tenstorrent | 141 | 0 | OK |
 | Greenhouse · Together AI | 81 | 1 | OK |
 | Lever · Zoox | 253 | 0 | OK |
-| SimplifyJobs New-Grad-Positions | 48 | 45 | OK |
+| SimplifyJobs New-Grad-Positions | 47 | 44 | OK |
 | speedyapply AI | 25 | 24 | OK |
 | speedyapply SWE | 30 | 28 | OK |
-| vanshb03 | 30 | 30 | OK |
+| vanshb03 | 29 | 29 | OK |
 
 </details>
 

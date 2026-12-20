@@ -801,13 +801,14 @@
    "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4615879006"
   },
   "gh:4700278006": {
+   "closed_at": "2026-12-20T14:25:04+00:00",
    "company": "NewsBreak",
    "ct": "newsbreak|advertising agents ai applied engineer",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
    "location": "Mountain View, California, United States",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-07-27",
    "source": "Greenhouse · NewsBreak",
    "sponsorship": "Not stated",
@@ -2341,7 +2342,7 @@
    "infra": true,
    "level": "New grad",
    "location": "US, CA, Santa Clara",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-25",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
@@ -2521,6 +2522,6 @@
    "Workday · NVIDIA"
   ],
   "initialized_at": "2026-12-05T10:52:26+00:00",
-  "last_write": "2026-12-20T07:58:10+00:00"
+  "last_write": "2026-12-20T14:25:04+00:00"
  }
 }
