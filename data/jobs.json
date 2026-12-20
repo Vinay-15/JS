@@ -1996,12 +1996,12 @@
    "first_seen": "2026-12-10T09:29:44+00:00",
    "infra": false,
    "level": "New grad (list)",
-   "location": "US, Arizona, Phoenix",
-   "posted": "2026-11-20+",
+   "location": "Hillsboro, OR",
+   "posted": "2026-12-09",
    "source": "speedyapply SWE",
    "sponsorship": "List doesn't say",
    "title": "Software Application Development Engineer",
-   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Software-Application-Development-Engineer-Grade_JR0283627"
+   "url": "https://go.vansh.nyc/1Wm?s=A"
   },
   "wd:jr0289933": {
    "company": "Intel",
@@ -2140,12 +2140,12 @@
    "first_seen": "2026-12-16T11:41:52+00:00",
    "infra": true,
    "level": "New grad",
-   "location": "US, OR, Hillsboro",
+   "location": "Hillsboro, OR",
    "posted": "2026-12-15",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
    "title": "Systems Software Engineer - New College Grad 2026",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083"
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083"
   },
   "wd:jr2021242": {
    "company": "NVIDIA",
@@ -2153,12 +2153,12 @@
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
-   "location": "US, CA, Santa Clara",
+   "location": "Santa Clara, CA",
    "posted": "2026-12-02",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
    "title": "Backend Compiler Engineer - New College Grad 2026",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242"
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242"
   },
   "wd:jr2023398": {
    "company": "NVIDIA",
@@ -2221,7 +2221,7 @@
    "infra": true,
    "level": "New grad",
    "location": "US, CA, Santa Clara",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-25",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
@@ -2260,12 +2260,12 @@
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
-   "location": "US, CA, Santa Clara; US, Remote",
-   "posted": "2026-11-30",
+   "location": "Remote in USA; United States",
+   "posted": "2026-11-29",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "Not stated",
-   "title": "Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928"
+   "title": "Deep Learning Software Engineer New Grad - Inference and Model Optimization",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928"
   },
   "wd:jr2030999": {
    "company": "NVIDIA",
@@ -2273,12 +2273,12 @@
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
-   "location": "US, CA, Santa Clara",
-   "posted": "2026-12-08",
+   "location": "Santa Clara, CA",
+   "posted": "2026-12-03",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "Not stated",
-   "title": "Developer Technology Compute Engineer, Compression and Data Processing– New College Grad 2027",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--Compute-Compression-and-Data-Processing---New-College-Grad-2027_JR2030999"
+   "title": "Developer Technology Engineer - Compute Compression and Data Processing - New College Grad 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--Compute-Compression-and-Data-Processing---New-College-Grad-2027_JR2030999"
   },
   "wd:r0028231": {
    "closed_at": "2026-12-17T08:20:47+00:00",
@@ -2396,8 +2396,11 @@
   }
  },
  "meta": {
-  "errors": [],
+  "errors": [
+   "Workday · Intel",
+   "Workday · NVIDIA"
+  ],
   "initialized_at": "2026-12-05T10:52:26+00:00",
-  "last_write": "2026-12-20T18:47:58+00:00"
+  "last_write": "2026-12-20T22:17:45+00:00"
  }
 }
