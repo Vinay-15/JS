@@ -582,6 +582,19 @@
    "title": "Junior Data & AI Engineer",
    "url": "https://careers.capgemini.com/job/New-York,-NY-Junior-Data-&-AI-Engineer-NY-10001/1462693533/?ats=successfactors"
   },
+  "careers.tranetechnologies.com/global/en/job/jr-7594": {
+   "company": "Trane Technologies",
+   "ct": "trane|accelerated ai analytics development program",
+   "first_seen": "2026-12-21T17:51:16+00:00",
+   "infra": true,
+   "level": "New grad (list)",
+   "location": "Davidson, NC",
+   "posted": "2026-12-21",
+   "source": "SimplifyJobs New-Grad-Positions",
+   "sponsorship": "List doesn't say",
+   "title": "Accelerated Development Program - AI & Analytics",
+   "url": "https://careers.tranetechnologies.com/global/en/job/JR-7594"
+  },
   "citi.wd5.myworkdayjobs.com/en-us/2/job/new-york-new-york-united-states/forward-deployed-ai-engineer--credit--officer_261013844": {
    "company": "Citi",
    "ct": "citi|ai credit deployed engineer forward officer",
@@ -2274,13 +2287,14 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Computer-Architect---New-College-Grad-2027_JR2030918"
   },
   "wd:jr2030928": {
+   "closed_at": "2026-12-21T17:51:16+00:00",
    "company": "NVIDIA",
    "ct": "nvidia|deep engineer inference learning model optimization software",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
    "location": "Remote in USA; United States",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-11-29",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "Not stated",
@@ -2421,6 +2435,6 @@
    "Workday · NVIDIA"
   ],
   "initialized_at": "2026-12-05T10:52:26+00:00",
-  "last_write": "2026-12-21T07:50:50+00:00"
+  "last_write": "2026-12-21T17:51:16+00:00"
  }
 }

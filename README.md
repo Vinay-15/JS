@@ -1,6 +1,6 @@
 # AI Infra New-Grad Job Watch
 
-**Last updated:** 2026-12-21 00:50 MST · **143 open roles** · **2 new in the last 24 hours** · 46 of 48 sources read
+**Last updated:** 2026-12-21 10:51 MST · **143 open roles** · **3 new in the last 24 hours** · 46 of 48 sources read
 
 US new-grad and early-career roles in AI/ML infrastructure, checked every 30 minutes. Roles that say they can't sponsor, need US citizenship or a security clearance, are internships, or ask for 3+ years are left out. 🆕 marks roles first seen in the last 24 hours; ⭐ marks infra titles.
 
@@ -8,6 +8,7 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 
 | Seen | Company | Role | Location | Posted | Level | Sponsorship | Link |
 |---|---|---|---|---|---|---|---|
+| Dec 21 10:51 | **Trane Technologies** | 🆕 ⭐ Accelerated Development Program - AI & Analytics | Davidson, NC | 2026-12-21 | New grad (list) | List doesn't say | [Apply](https://careers.tranetechnologies.com/global/en/job/JR-7594) |
 | Dec 20 18:31 | **Actively AI** | 🆕 ⭐ Applied Research Engineer New Grad | NYC | 2026-12-20 | New grad | List doesn't say | [Apply](http://www.actively.ai/careers?gh_jid=5516477008) |
 | Dec 20 11:47 | **Teradyne** | 🆕 ⭐ Software Engineer, Compute Test | Agoura Hills, CA | 2026-12-19 | New grad (list) | List doesn't say | [Apply](https://go.vansh.nyc/26q?s=A) |
 | Dec 19 18:50 | **Intel** | Process Integration Defect Development Engineer | 2 Locations | 2026-12-18 | New grad (list) | Not stated | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/Process-Integration-Defect-Development-Engineer_JR0290168-1) |
@@ -129,7 +130,6 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Dec 05 03:52 | **Coco Robotics** | ⭐ System Software Engineer | San Francisco, CA +1 | 2026-12-02 | New grad (list) | Not stated | [Apply](https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64) |
 | Dec 05 03:52 | **PHI Group** | ⭐ Associate AI Engineer | Lafayette, LA | 2026-12-01 | New grad (list) | List doesn't say | [Apply](https://phigroup.wd12.myworkdayjobs.com/en-US/phiaviationcareers/job/Lafayette-LA/Associate-AI-Engineer_REQ002559) |
 | Dec 05 03:52 | **Eide Bailly** | ⭐ AI Engineer | Fargo, ND +4 | 2026-12-01 | New grad (list) | List doesn't say | [Apply](https://eb-eidebailly.icims.com/jobs/10092/ai-engineer/job) |
-| Dec 05 03:52 | **NVIDIA** | ⭐ Deep Learning Software Engineer New Grad - Inference and Model Optimization | Remote in USA; United States | 2026-11-29 | New grad | Not stated | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928) |
 | Dec 05 03:52 | **SambaNova** | ⭐ Machine Learning Engineer - New Grad | Austin, Texas, United States; San Jose, California, Unite… | 2026-11-03 | New grad | Not stated | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6240725004) |
 | Dec 05 03:52 | **Together AI** | ⭐ (Senior/Junior AI Inference Reliability Engineer, Compute Infra | San Francisco | 2026-10-27 | New grad | Not stated | [Apply](https://job-boards.greenhouse.io/togetherai/jobs/5268939007) |
 | Dec 05 03:52 | **SambaNova** | ⭐ Compiler Engineer - New Grad | Austin, Texas, United States; San Jose, California, Unite… | 2026-10-27 | New grad | Not stated | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224835004) |
@@ -156,6 +156,7 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 
 | Closed | Company | Role |
 |---|---|---|
+| Dec 21 | NVIDIA | [Deep Learning Software Engineer New Grad - Inference and Model Optimization](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928) |
 | Dec 21 | NVIDIA | [Software Engineer, DL Kernel Libraries - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--DL-Kernel-Libraries---New-College-Grad-2027_JR2027337) |
 | Dec 20 | Intel | [C4/FBE Metro Module Engineer in WPM Organization](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/C4-FBE-Metro-Module-Engineer-in-WPM-Organization_JR0286111-1) |
 | Dec 20 | Intel | [NMSI F11X Thin Films Module Engineer-Technologist](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/NMSI-F11X-Thin-Films-Module-Engineer-Technologist_JR0287015) |
@@ -205,11 +206,11 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Ashby · Anyscale | 21 | 0 | OK |
 | Ashby · Baseten | 111 | 0 | OK |
 | Ashby · Brain Co. | 38 | 1 | OK |
-| Ashby · Cerebras | 109 | 1 | OK |
+| Ashby · Cerebras | 110 | 1 | OK |
 | Ashby · Character.AI | 0 | 0 | OK |
 | Ashby · Cognition | 181 | 0 | OK |
-| Ashby · Cohere | 135 | 0 | OK |
-| Ashby · Crusoe | 245 | 0 | OK |
+| Ashby · Cohere | 138 | 0 | OK |
+| Ashby · Crusoe | 242 | 0 | OK |
 | Ashby · Etched | 128 | 3 | OK |
 | Ashby · Fireworks AI | 102 | 0 | OK |
 | Ashby · Inferact | 38 | 0 | OK |
@@ -217,10 +218,10 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Ashby · Liquid AI | 23 | 0 | OK |
 | Ashby · LiteLLM | 18 | 0 | OK |
 | Ashby · Modal | 70 | 0 | OK |
-| Ashby · OpenAI | 907 | 0 | OK |
-| Ashby · Perplexity | 152 | 2 | OK |
+| Ashby · OpenAI | 897 | 0 | OK |
+| Ashby · Perplexity | 151 | 2 | OK |
 | Ashby · Physical Intelligence | 40 | 0 | OK |
-| Ashby · Poolside | 4 | 0 | OK |
+| Ashby · Poolside | 3 | 0 | OK |
 | Ashby · Prime Intellect | 33 | 0 | OK |
 | Ashby · RadixArk | 3 | 0 | OK |
 | Ashby · RunPod | 17 | 0 | OK |
@@ -228,22 +229,22 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Ashby · TensorWave | 48 | 0 | OK |
 | Ashby · Thinking Machines Lab | 53 | 0 | OK |
 | Ashby · d-Matrix | 38 | 0 | OK |
-| Greenhouse · Anthropic | 723 | 0 | OK |
-| Greenhouse · CoreWeave | 330 | 0 | OK |
-| Greenhouse · Databricks | 745 | 1 | OK |
+| Greenhouse · Anthropic | 720 | 0 | OK |
+| Greenhouse · CoreWeave | 332 | 0 | OK |
+| Greenhouse · Databricks | 733 | 1 | OK |
 | Greenhouse · Figure AI | 116 | 0 | OK |
 | Greenhouse · Lightmatter | 83 | 0 | OK |
 | Greenhouse · NewsBreak | 36 | 2 | OK |
 | Greenhouse · Nuance Labs | 6 | 1 | OK |
-| Greenhouse · Nuro | 92 | 2 | OK |
+| Greenhouse · Nuro | 93 | 2 | OK |
 | Greenhouse · SambaNova | 97 | 6 | OK |
-| Greenhouse · Samsara | 308 | 0 | OK |
-| Greenhouse · Scale AI | 152 | 2 | OK |
+| Greenhouse · Samsara | 314 | 0 | OK |
+| Greenhouse · Scale AI | 151 | 2 | OK |
 | Greenhouse · Snorkel AI | 42 | 0 | OK |
 | Greenhouse · Tenstorrent | 140 | 0 | OK |
-| Greenhouse · Together AI | 80 | 1 | OK |
-| Lever · Zoox | 253 | 0 | OK |
-| SimplifyJobs New-Grad-Positions | 46 | 43 | OK |
+| Greenhouse · Together AI | 81 | 1 | OK |
+| Lever · Zoox | 254 | 0 | OK |
+| SimplifyJobs New-Grad-Positions | 47 | 44 | OK |
 | speedyapply AI | 25 | 24 | OK |
 | speedyapply SWE | 30 | 28 | OK |
 | vanshb03 | 31 | 31 | OK |
