@@ -1,6 +1,6 @@
 # AI Infra New-Grad Job Watch
 
-**Last updated:** 2026-12-22 13:48 MST · **148 open roles** · **7 new in the last 24 hours** · 46 of 48 sources read
+**Last updated:** 2026-12-22 18:17 MST · **149 open roles** · **8 new in the last 24 hours** · 46 of 48 sources read
 
 US new-grad and early-career roles in AI/ML infrastructure, checked every 30 minutes. Roles that say they can't sponsor, need US citizenship or a security clearance, are internships, or ask for 3+ years are left out. 🆕 marks roles first seen in the last 24 hours; ⭐ marks infra titles.
 
@@ -8,6 +8,7 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 
 | Seen | Company | Role | Location | Posted | Level | Sponsorship | Link |
 |---|---|---|---|---|---|---|---|
+| Dec 22 18:17 | **Amazon** | 🆕 Software Development Engineer, AWS Data Services, Early Career - 2027 (US) | Seattle, Washington, USA | 2026-12-22 | New grad | Not stated | [Apply](https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) |
 | Dec 22 13:48 | **SQLI** | 🆕 ⭐ Cloud Enginnering/ SRE Kubernetes | Rabat Ou Casablanca, MA | 2026-12-21 | New grad (list) | List doesn't say | [Apply](https://jobs.smartrecruiters.com/SQLI1/744000168122136-cloud-enginnering-sre-kubernetes?oga=true) |
 | Dec 22 13:48 | **Scout AI** | 🆕 ⭐ Research Engineer - Simulation | Sunnyvale, CA | 2026-12-02 | New grad (list) | Not stated; export control: check 'U.S. person' wording | [Apply](https://jobs.ashbyhq.com/scout-ai/3000d62c-3ae4-4136-9da4-21034a56beac) |
 | Dec 22 13:48 | **Meta** | 🆕 Software Engineer - Machine Learning | Remote - Menlo Park, CA | 2026-12-19 | New grad (list) | List doesn't say | [Apply](https://www.metacareers.com/jobs/4613457905576736) |
@@ -204,15 +205,15 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 |---|---|---|---|
 | Workday · Intel | 0 | 0 | HTTPError: HTTP Error 429: Too Many Requests |
 | Workday · NVIDIA | 0 | 0 | HTTPError: HTTP Error 429: Too Many Requests |
-| Amazon Jobs | 66 | 5 | OK |
+| Amazon Jobs | 66 | 6 | OK |
 | Ashby · Anyscale | 21 | 0 | OK |
 | Ashby · Baseten | 115 | 0 | OK |
 | Ashby · Brain Co. | 38 | 1 | OK |
 | Ashby · Cerebras | 108 | 1 | OK |
 | Ashby · Character.AI | 0 | 0 | OK |
-| Ashby · Cognition | 185 | 0 | OK |
+| Ashby · Cognition | 188 | 0 | OK |
 | Ashby · Cohere | 138 | 0 | OK |
-| Ashby · Crusoe | 236 | 0 | OK |
+| Ashby · Crusoe | 238 | 0 | OK |
 | Ashby · Etched | 128 | 3 | OK |
 | Ashby · Fireworks AI | 99 | 0 | OK |
 | Ashby · Inferact | 38 | 0 | OK |
@@ -220,33 +221,33 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Ashby · Liquid AI | 22 | 0 | OK |
 | Ashby · LiteLLM | 18 | 0 | OK |
 | Ashby · Modal | 71 | 0 | OK |
-| Ashby · OpenAI | 893 | 0 | OK |
-| Ashby · Perplexity | 150 | 2 | OK |
+| Ashby · OpenAI | 891 | 0 | OK |
+| Ashby · Perplexity | 148 | 2 | OK |
 | Ashby · Physical Intelligence | 40 | 0 | OK |
 | Ashby · Poolside | 3 | 0 | OK |
 | Ashby · Prime Intellect | 33 | 0 | OK |
 | Ashby · RadixArk | 3 | 0 | OK |
-| Ashby · RunPod | 16 | 0 | OK |
+| Ashby · RunPod | 15 | 0 | OK |
 | Ashby · SF Compute | 15 | 0 | OK |
 | Ashby · TensorWave | 47 | 0 | OK |
-| Ashby · Thinking Machines Lab | 53 | 0 | OK |
+| Ashby · Thinking Machines Lab | 54 | 0 | OK |
 | Ashby · d-Matrix | 39 | 0 | OK |
-| Greenhouse · Anthropic | 732 | 0 | OK |
-| Greenhouse · CoreWeave | 334 | 0 | OK |
-| Greenhouse · Databricks | 731 | 1 | OK |
+| Greenhouse · Anthropic | 736 | 0 | OK |
+| Greenhouse · CoreWeave | 335 | 0 | OK |
+| Greenhouse · Databricks | 728 | 1 | OK |
 | Greenhouse · Figure AI | 116 | 0 | OK |
-| Greenhouse · Lightmatter | 80 | 0 | OK |
+| Greenhouse · Lightmatter | 79 | 0 | OK |
 | Greenhouse · NewsBreak | 35 | 1 | OK |
 | Greenhouse · Nuance Labs | 6 | 1 | OK |
-| Greenhouse · Nuro | 95 | 2 | OK |
+| Greenhouse · Nuro | 97 | 2 | OK |
 | Greenhouse · SambaNova | 98 | 6 | OK |
-| Greenhouse · Samsara | 315 | 0 | OK |
+| Greenhouse · Samsara | 314 | 0 | OK |
 | Greenhouse · Scale AI | 151 | 2 | OK |
-| Greenhouse · Snorkel AI | 41 | 0 | OK |
-| Greenhouse · Tenstorrent | 139 | 0 | OK |
+| Greenhouse · Snorkel AI | 40 | 0 | OK |
+| Greenhouse · Tenstorrent | 140 | 0 | OK |
 | Greenhouse · Together AI | 81 | 1 | OK |
-| Lever · Zoox | 258 | 0 | OK |
-| SimplifyJobs New-Grad-Positions | 44 | 43 | OK |
+| Lever · Zoox | 262 | 0 | OK |
+| SimplifyJobs New-Grad-Positions | 44 | 42 | OK |
 | speedyapply AI | 24 | 23 | OK |
 | speedyapply SWE | 33 | 31 | OK |
 | vanshb03 | 31 | 31 | OK |

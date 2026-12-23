@@ -448,6 +448,19 @@
    "title": "Software Development Engineer New Grad - Product Knowledge Store",
    "url": "https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store"
   },
+  "amzn:10636036": {
+   "company": "Amazon",
+   "ct": "amazon|aws data development engineer services software",
+   "first_seen": "2026-12-23T01:17:15+00:00",
+   "infra": false,
+   "level": "New grad",
+   "location": "Seattle, Washington, USA",
+   "posted": "2026-12-22",
+   "source": "Amazon Jobs",
+   "sponsorship": "Not stated",
+   "title": "Software Development Engineer, AWS Data Services, Early Career - 2027 (US)",
+   "url": "https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us"
+  },
   "apply.careers.microsoft.com/careers/job/1970393557075456": {
    "company": "Microsoft",
    "ct": "microsoft|engineer software",
@@ -626,7 +639,7 @@
    "infra": true,
    "level": "New grad (list)",
    "location": "Fargo, ND +4",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-01",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
@@ -1461,7 +1474,7 @@
    "infra": true,
    "level": "New grad (list)",
    "location": "Lafayette, LA",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-01",
    "source": "speedyapply AI",
    "sponsorship": "List doesn't say",
@@ -1516,7 +1529,7 @@
    "infra": true,
    "level": "New grad",
    "location": "Palo Alto, CA",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-09",
    "source": "speedyapply AI",
    "sponsorship": "List doesn't say",
@@ -2268,7 +2281,7 @@
    "infra": true,
    "level": "New grad",
    "location": "US, CA, Santa Clara",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-25",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
@@ -2309,7 +2322,7 @@
    "infra": true,
    "level": "New grad",
    "location": "2 Locations",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-30",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "Not stated",
@@ -2463,6 +2476,6 @@
    "Workday · NVIDIA"
   ],
   "initialized_at": "2026-12-05T10:52:26+00:00",
-  "last_write": "2026-12-22T20:48:31+00:00"
+  "last_write": "2026-12-23T01:17:15+00:00"
  }
 }
