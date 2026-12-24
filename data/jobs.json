@@ -27,13 +27,14 @@
    "url": "https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265"
   },
   "ab:3000d62c-3ae4-4136-9da4-21034a56beac": {
+   "closed_at": "2026-12-24T16:24:25+00:00",
    "company": "Scout AI",
    "ct": "scout|engineer research simulation",
    "first_seen": "2026-12-22T20:48:31+00:00",
    "infra": true,
    "level": "New grad (list)",
    "location": "Sunnyvale, CA",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-12-02",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "Not stated; export control: check 'U.S. person' wording",
@@ -529,6 +530,19 @@
    "title": "AI & ML Engineer",
    "url": "https://apply.workable.com/neurohire-dot-a-i/j/05C3F4EF3F/apply"
   },
+  "ats.rippling.com/lilac-solutions/jobs/818033be-b363-4a68-ba6a-701dba8b5c56": {
+   "company": "Lilac Solutions",
+   "ct": "lilac|ai applied engineer",
+   "first_seen": "2026-12-24T16:24:25+00:00",
+   "infra": true,
+   "level": "New grad (list)",
+   "location": "Berkeley, CA",
+   "posted": "2026-12-24",
+   "source": "SimplifyJobs New-Grad-Positions",
+   "sponsorship": "List doesn't say",
+   "title": "Applied AI Engineer",
+   "url": "https://ats.rippling.com/lilac-solutions/jobs/818033be-b363-4a68-ba6a-701dba8b5c56"
+  },
   "bitdeer.breezy.hr/p/611f14be34db-ai-cloud-infra-software-engineer-fresh-grad": {
    "company": "Bitdeer",
    "ct": "bitdeer|ai cloud engineer fresh grad infra software",
@@ -608,14 +622,14 @@
    "url": "https://careers.amd.com/jobs/107445?icims=1&lang=en-us"
   },
   "careers.capgemini.com/job/new-york,-ny-junior-data-&-ai-engineer-ny-10001/1462693533/": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T16:24:25+00:00",
    "company": "Capgemini",
    "ct": "capgemini|ai data engineer junior",
    "first_seen": "2026-12-17T23:34:30+00:00",
    "infra": true,
    "level": "New grad",
    "location": "NYC",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-12-02",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
@@ -831,12 +845,12 @@
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": false,
    "level": "New grad",
-   "location": "San Francisco, CA",
-   "posted": "2026-09-04",
+   "location": "Doha, Qatar ",
+   "posted": "2026-09-14",
    "source": "Greenhouse · Scale AI",
    "sponsorship": "Not stated",
    "title": "Software Engineer - New Grad",
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005"
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730851005"
   },
   "gh:4736426005": {
    "closed_at": "2026-12-18T09:26:55+00:00",
@@ -1079,13 +1093,14 @@
    "url": "https://go.vansh.nyc/1K3?s=A"
   },
   "go.vansh.nyc/1p8": {
+   "closed_at": "2026-12-24T16:24:25+00:00",
    "company": "Qualcomm",
    "ct": "qualcomm|engineer learning machine",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad (list)",
    "location": "San Diego, CA",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-12-02",
    "source": "vanshb03",
    "sponsorship": "List doesn't say",
@@ -1277,36 +1292,6 @@
    "sponsorship": "List doesn't say",
    "title": "Storage Systems/Software Engineer",
    "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-2"
-  },
-  "iawmqy.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/careers/job/299999": {
-   "closed_at": "2026-12-17T15:21:05+00:00",
-   "company": "Dell Technologies",
-   "ct": "dell|ai delivery deployed enablement engineer forward management program technical",
-   "first_seen": "2026-12-05T10:52:26+00:00",
-   "infra": true,
-   "level": "New grad (list)",
-   "location": "Hopkinton, MA",
-   "misses": 3,
-   "posted": "2026-11-25",
-   "source": "SimplifyJobs New-Grad-Positions",
-   "sponsorship": "List doesn't say",
-   "title": "Forward Deployed AI Engineer - Technical Program Management - AI Delivery and Enablement",
-   "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/300003"
-  },
-  "jobs.apple.com/en-us/details/200693245": {
-   "closed_at": "2026-12-17T15:21:05+00:00",
-   "company": "Apple",
-   "ct": "apple|energy engineer home software",
-   "first_seen": "2026-12-08T08:09:00+00:00",
-   "infra": false,
-   "level": "New grad (list)",
-   "location": "Cupertino, CA",
-   "misses": 3,
-   "posted": "2026-12-07",
-   "source": "SimplifyJobs New-Grad-Positions",
-   "sponsorship": "List doesn't say",
-   "title": "Home Energy Software Engineer",
-   "url": "https://jobs.apple.com/en-us/details/200693245"
   },
   "jobs.apple.com/en-us/details/200696147": {
    "closed_at": null,
@@ -2269,14 +2254,14 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Compute-Engineer---NVIS_JR2025216"
   },
   "wd:jr2027337": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T16:24:25+00:00",
    "company": "NVIDIA",
    "ct": "nvidia|dl engineer kernel libraries software",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
    "location": "US, CA, Santa Clara",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-11-25",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
@@ -2310,14 +2295,14 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Computer-Architect---New-College-Grad-2027_JR2030918"
   },
   "wd:jr2030928": {
-   "closed_at": null,
+   "closed_at": "2026-12-24T16:24:25+00:00",
    "company": "NVIDIA",
    "ct": "nvidia|deep engineer inference learning model optimization software",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
    "location": "US, CA, Santa Clara; US, Remote",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-11-30",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "Not stated",
@@ -2495,6 +2480,6 @@
    "Workday · NVIDIA"
   ],
   "initialized_at": "2026-12-05T10:52:26+00:00",
-  "last_write": "2026-12-24T08:44:58+00:00"
+  "last_write": "2026-12-24T16:24:25+00:00"
  }
 }
