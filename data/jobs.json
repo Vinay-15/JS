@@ -234,6 +234,7 @@
    "infra": true,
    "level": "New grad (list)",
    "location": "Cupertino, CA",
+   "misses": 1,
    "posted": "2026-12-04",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
@@ -482,12 +483,12 @@
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": false,
    "level": "New grad (list)",
-   "location": "Annapolis Junction, MD",
-   "posted": "2026-12-04",
+   "location": "Annapolis Junction, MD; Redmond, WA; Reston, VA",
+   "posted": "2026-12-08",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
    "title": "Software Engineer",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844"
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557113820"
   },
   "apply.careers.microsoft.com/careers/job/1970393557114914": {
    "company": "Microsoft",
@@ -669,7 +670,7 @@
    "infra": true,
    "level": "New grad (list)",
    "location": "New York City, NY",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-11",
    "source": "speedyapply AI",
    "sponsorship": "List doesn't say",
@@ -683,7 +684,7 @@
    "infra": true,
    "level": "New grad (list)",
    "location": "New York City, NY",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-11",
    "source": "speedyapply AI",
    "sponsorship": "List doesn't say",
@@ -860,12 +861,12 @@
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": false,
    "level": "New grad",
-   "location": "San Francisco, CA",
-   "posted": "2026-09-04",
+   "location": "Doha, Qatar ",
+   "posted": "2026-09-14",
    "source": "Greenhouse · Scale AI",
    "sponsorship": "Not stated",
    "title": "Software Engineer - New Grad",
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005"
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730851005"
   },
   "gh:5268939007": {
    "company": "Together AI",
@@ -1163,21 +1164,6 @@
    "title": "HPC/Linux DevOps Engineer",
    "url": "https://go.vansh.nyc/1XN?s=A"
   },
-  "go.vansh.nyc/1zd": {
-   "closed_at": "2026-12-18T23:52:28+00:00",
-   "company": "Forgerock",
-   "ct": "forgerock|engineer i reliability site",
-   "first_seen": "2026-12-15T03:30:55+00:00",
-   "infra": true,
-   "level": "New grad",
-   "location": "Melbourne, FL",
-   "misses": 3,
-   "posted": "2026-12-14",
-   "source": "vanshb03",
-   "sponsorship": "List doesn't say",
-   "title": "Site Reliability Engineer I",
-   "url": "https://go.vansh.nyc/1ZD?s=A"
-  },
   "go.vansh.nyc/21g": {
    "company": "Zaimler",
    "ct": "zaimler|cloud deployments engineer infrastructure software",
@@ -1369,7 +1355,7 @@
    "infra": true,
    "level": "New grad (list)",
    "location": "Bundesweit, DE",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-08",
    "source": "speedyapply AI",
    "sponsorship": "List doesn't say",
@@ -1383,7 +1369,7 @@
    "infra": true,
    "level": "New grad",
    "location": "Bundesweit, DE",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-08",
    "source": "speedyapply AI",
    "sponsorship": "List doesn't say",
@@ -2219,12 +2205,12 @@
    "first_seen": "2026-12-16T11:41:52+00:00",
    "infra": true,
    "level": "New grad",
-   "location": "US, OR, Hillsboro",
+   "location": "Hillsboro, OR",
    "posted": "2026-12-15",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
    "title": "Systems Software Engineer - New College Grad 2026",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083"
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083"
   },
   "wd:jr2021242": {
    "company": "NVIDIA",
@@ -2233,7 +2219,7 @@
    "infra": true,
    "level": "New grad",
    "location": "US, CA, Santa Clara",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-12-02",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
@@ -2302,7 +2288,7 @@
    "infra": true,
    "level": "New grad",
    "location": "US, CA, Santa Clara",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-25",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
@@ -2343,7 +2329,7 @@
    "infra": true,
    "level": "New grad",
    "location": "2 Locations",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-30",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "Not stated",
@@ -2357,6 +2343,7 @@
    "infra": true,
    "level": "New grad",
    "location": "US, CA, Santa Clara",
+   "misses": 1,
    "posted": "2026-12-08",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "Not stated",
@@ -2396,7 +2383,7 @@
    "infra": true,
    "level": "New grad (list)",
    "location": "San Jose, CA",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-04",
    "source": "speedyapply AI",
    "sponsorship": "List doesn't say",
@@ -2517,8 +2504,11 @@
   }
  },
  "meta": {
-  "errors": [],
+  "errors": [
+   "Workday · Intel",
+   "Workday · NVIDIA"
+  ],
   "initialized_at": "2026-12-05T10:52:26+00:00",
-  "last_write": "2026-12-25T21:33:50+00:00"
+  "last_write": "2026-12-26T01:44:11+00:00"
  }
 }
