@@ -228,13 +228,14 @@
    "url": "https://www.amazon.jobs/jobs/10621291/apply"
   },
   "amzn:10621439": {
+   "closed_at": "2026-12-26T15:15:08+00:00",
    "company": "Amazon",
    "ct": "amazon|aws compiler development engineer graph neuron software",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad (list)",
    "location": "Cupertino, CA",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-12-04",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
@@ -1182,13 +1183,13 @@
    "ct": "imanage|ai applied engineer",
    "first_seen": "2026-12-17T08:20:47+00:00",
    "infra": true,
-   "level": "New grad",
+   "level": "New grad (list)",
    "location": "Chicago, IL",
    "posted": "2026-12-15",
    "source": "vanshb03",
-   "sponsorship": "List doesn't say",
-   "title": "New Grad 2027: Applied AI Engineer",
-   "url": "https://go.vansh.nyc/23u?s=A"
+   "sponsorship": "Not stated",
+   "title": "Applied AI Engineer",
+   "url": "https://job-boards.greenhouse.io/imanage/jobs/4551677009"
   },
   "go.vansh.nyc/24p": {
    "company": "City of New York",
@@ -1321,6 +1322,19 @@
    "sponsorship": "List doesn't say",
    "title": "Career Developer - Opportunity Accelerator",
    "url": "https://jobs.dayforcehcm.com/en-US/gesmv/candidateportal/jobs/19765"
+  },
+  "jobs.hii-tsd.com/job/virginia-beach,-va-systems-engineer-i-navy-training-systems-31319-virg/1455053200/": {
+   "company": "Huntington Ingalls Industries",
+   "ct": "huntington|1 engineer navy systems training",
+   "first_seen": "2026-12-26T15:15:08+00:00",
+   "infra": true,
+   "level": "New grad",
+   "location": "Virginia Beach, VA",
+   "posted": "2026-12-26",
+   "source": "SimplifyJobs New-Grad-Positions",
+   "sponsorship": "List doesn't say",
+   "title": "Systems Engineer 1 - Navy Training Systems",
+   "url": "https://jobs.hii-tsd.com/job/Virginia-Beach,-VA-Systems-Engineer-I-Navy-Training-Systems-31319-Virg/1455053200/?ats=successfactors"
   },
   "jobs.scotiabank.com/job/dallas-associate-ai-engineer-tx-75219/609123917/": {
    "company": "Scotiabank",
@@ -1462,6 +1476,19 @@
    "title": "Associate AI Engineer",
    "url": "https://phigroup.wd12.myworkdayjobs.com/en-US/phiaviationcareers/job/Lafayette-LA/Associate-AI-Engineer_REQ002559"
   },
+  "recruiting.paylocity.com/recruiting/jobs/details/3912274": {
+   "company": "Aero Simulation",
+   "ct": "aero|computer engineer systems",
+   "first_seen": "2026-12-26T15:15:08+00:00",
+   "infra": true,
+   "level": "New grad (list)",
+   "location": "Tampa, FL",
+   "posted": "2026-12-14",
+   "source": "SimplifyJobs New-Grad-Positions",
+   "sponsorship": "List doesn't say",
+   "title": "Computer Systems Engineer",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3912274"
+  },
   "recruiting.paylocity.com/recruiting/jobs/details/4697285": {
    "closed_at": "2026-12-22T14:56:05+00:00",
    "company": "TOGA Technology",
@@ -1476,6 +1503,19 @@
    "sponsorship": "List doesn't say",
    "title": "Junior AI Engineer",
    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697285"
+  },
+  "recruiting.paylocity.com/recruiting/jobs/details/4722176": {
+   "company": "Aero Simulation",
+   "ct": "aero|computer engineer maritime systems",
+   "first_seen": "2026-12-26T15:15:08+00:00",
+   "infra": true,
+   "level": "New grad (list)",
+   "location": "Orlando, FL",
+   "posted": "2026-12-09",
+   "source": "SimplifyJobs New-Grad-Positions",
+   "sponsorship": "List doesn't say",
+   "title": "Computer Systems Engineer - Maritime",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722176"
   },
   "redhawktechnologies.applytojob.com/apply/uzb7hqfy5f/ai-engineer-entry-level": {
    "company": "Red Hawk Technologies",
@@ -2187,13 +2227,14 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083"
   },
   "wd:jr2021242": {
+   "closed_at": "2026-12-26T15:15:08+00:00",
    "company": "NVIDIA",
    "ct": "nvidia|backend compiler engineer",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
    "location": "US, CA, Santa Clara",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-12-02",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
@@ -2255,14 +2296,14 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Compute-Engineer---NVIS_JR2025216"
   },
   "wd:jr2027337": {
-   "closed_at": null,
+   "closed_at": "2026-12-26T15:15:08+00:00",
    "company": "NVIDIA",
    "ct": "nvidia|dl engineer kernel libraries software",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
    "location": "US, CA, Santa Clara",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-11-25",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
@@ -2296,14 +2337,14 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Computer-Architect---New-College-Grad-2027_JR2030918"
   },
   "wd:jr2030928": {
-   "closed_at": null,
+   "closed_at": "2026-12-26T15:15:08+00:00",
    "company": "NVIDIA",
    "ct": "nvidia|deep engineer inference learning model optimization software",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
    "location": "2 Locations",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-11-30",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "Not stated",
@@ -2311,13 +2352,14 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928"
   },
   "wd:jr2030999": {
+   "closed_at": "2026-12-26T15:15:08+00:00",
    "company": "NVIDIA",
    "ct": "nvidia|compression compute data developer engineer processing technology",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
    "location": "US, CA, Santa Clara",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-12-08",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "Not stated",
@@ -2454,6 +2496,6 @@
    "Workday · NVIDIA"
   ],
   "initialized_at": "2026-12-05T10:52:26+00:00",
-  "last_write": "2026-12-26T08:33:04+00:00"
+  "last_write": "2026-12-26T15:15:08+00:00"
  }
 }
