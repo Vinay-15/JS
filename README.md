@@ -1,6 +1,6 @@
 # AI Infra New-Grad Job Watch
 
-**Last updated:** 2026-12-26 16:36 MST · **149 open roles** · **4 new in the last 24 hours** · 47 of 48 sources read
+**Last updated:** 2026-12-26 19:51 MST · **149 open roles** · **5 new in the last 24 hours** · 47 of 48 sources read
 
 US new-grad and early-career roles in AI/ML infrastructure, checked every 30 minutes. Roles that say they can't sponsor, need US citizenship or a security clearance, are internships, or ask for 3+ years are left out. 🆕 marks roles first seen in the last 24 hours; ⭐ marks infra titles.
 
@@ -8,6 +8,7 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 
 | Seen | Company | Role | Location | Posted | Level | Sponsorship | Link |
 |---|---|---|---|---|---|---|---|
+| Dec 26 19:51 | **OpenBots** | 🆕 ⭐ Junior AI Engineer | Sunrise, FL | 2026-12-26 | New grad | List doesn't say | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&id=8a7887a8a1f5f44e01a2079a7ebc0454) |
 | Dec 26 12:40 | **TetraMem** | 🆕 ⭐ Software Engineer 1 - Compiler & Runtime | San Jose, CA | 2026-12-26 | New grad | List doesn't say | [Apply](https://tetramem.clearcompany.com/careers/jobs/2ac445de-b548-2ace-bb64-1a009f82507c/apply) |
 | Dec 26 08:15 | **Huntington Ingalls Industries** | 🆕 ⭐ Systems Engineer 1 - Navy Training Systems | Virginia Beach, VA | 2026-12-26 | New grad | List doesn't say | [Apply](https://jobs.hii-tsd.com/job/Virginia-Beach,-VA-Systems-Engineer-I-Navy-Training-Systems-31319-Virg/1455053200/?ats=successfactors) |
 | Dec 26 08:15 | **Aero Simulation** | 🆕 ⭐ Computer Systems Engineer | Tampa, FL | 2026-12-14 | New grad (list) | List doesn't say | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3912274) |
@@ -62,7 +63,7 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Dec 18 13:28 | **Nuro** | ⭐ Software Engineer, C++ Onboard Infrastructure | Mountain View, California (HQ) | 2026-06-10 | 2+ yrs | Not stated | [Apply](https://nuro.ai/careersitem?gh_jid=7998328) |
 | Dec 18 02:26 | **Etched** | ⭐ Accelerator Software Engineer, Diagnostics and Debug | San Jose; Taipei (United States) | 2026-12-18 | 1+ yrs | Not stated | [Apply](https://jobs.ashbyhq.com/Etched/b03b607d-88ef-4871-8496-98cfee9cef4b) |
 | Dec 17 19:43 | **Goaly** | ⭐ AI Infra Engineer New Grad | Palo Alto, CA | 2026-12-16 | New grad | Not stated | [Apply](https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265) |
-| Dec 17 19:43 | **NVIDIA** | Developer Technology Engineer, AI - New College Grad 2026 | 6 Locations | 2026-12-17 | New grad | Not stated | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
+| Dec 17 19:43 | **NVIDIA** | Developer Technology Engineer, AI - New College Grad 2026 | US, CA, Santa Clara; US, TX, Austin; US, NC, Durham; US, … | 2026-12-17 | New grad | Not stated | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
 | Dec 17 19:43 | **Intel** | Ocotillo Technology Fabrication Defect Metrology Equipment Engineer | US, Arizona, Phoenix | 2026-12-14 | New grad (list) | Not read | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Ocotillo-Technology-Fabrication-Defect-Metrology-Equipment-Engineer_JR0289933) |
 | Dec 17 19:43 | **Intel** | Wafer Sort Module Engineer | US, New Mexico, Albuquerque | 2026-12-10 | New grad (list) | Not read | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/Wafer-Sort-Module-Engineer_JR0289953) |
 | Dec 17 19:43 | **Intel** | Transport Media and Materials Engineer | US, Arizona, Phoenix | 2026-12-07 | New grad (list) | Not read | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Transport-Media-and-Materials-Engineer_JR0289883) |
@@ -128,9 +129,8 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Dec 06 11:12 | **Intel** | Module Engineer | US, Arizona, Phoenix | 2026-08-24 | New grad (list) | Not stated | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Module-Engineer_JR0286648-1) |
 | Dec 06 02:27 | **NVIDIA** | ⭐ AI Compute Engineer - NVIS | 2 Locations | 2026-11-26+ | New grad (list) | Not stated | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Compute-Engineer---NVIS_JR2025216) |
 | Dec 06 02:27 | **NVIDIA** | ⭐ GPU System and Scheduling Architect – New College Grad 2026 | US, CA, Santa Clara | 2026-11-26+ | New grad | Not stated | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/GPU-System-and-Scheduling-Architect---New-College-Grad-2026_JR2028824) |
-| Dec 06 02:27 | **NVIDIA** | Architecture Energy Modeling Engineer - New College Grad 2026 | US, CA, Santa Clara | 2026-11-26+ | New grad | Not stated | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Architecture-Energy-Modeling-Engineer---New-College-Grad-2026_JR2023398) |
 | Dec 06 02:27 | **NVIDIA** | Applied Systems Engineering Rotation Engineer - New College Graduate 2026 | US, CA, Santa Clara | 2026-11-26+ | New grad | Not stated | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Systems-Engineering-Rotation-Engineer---New-College-Graduate-2026_JR2024713) |
-| Dec 05 18:13 | **Goodwill Easterseals Miami Valley** | ⭐ Career Developer - Opportunity Accelerator | Dayton, OH | 2026-12-05 | New grad (list) | List doesn't say | [Apply](https://jobs.dayforcehcm.com/en-US/gesmv/candidateportal/jobs/19765) |
+| Dec 06 02:27 | **NVIDIA** | Architecture Energy Modeling Engineer - New College Grad 2026 | US, CA, Santa Clara | 2026-11-25 | New grad | Not stated | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Architecture-Energy-Modeling-Engineer---New-College-Grad-2026_JR2023398) |
 | Dec 05 18:13 | **Amazon** | Amazon Dedicated Cloud Engineer - Pyxis | Arlington, VA | 2026-12-05 | New grad (list) | List doesn't say | [Apply](https://www.amazon.jobs/jobs/10621291/apply) |
 | Dec 05 03:52 | **Databricks** | ⭐ AI Engineer – Forward Deployed Engineering (AI FDE) | United States | 2026-12-14 | Early career (in text) | Not stated | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002) |
 | Dec 05 03:52 | **Bitdeer** | ⭐ AI & Cloud Infra Software Engineer - Fresh Grad | Austin, TX +2 | 2026-12-09 | New grad | List doesn't say | [Apply](https://bitdeer.breezy.hr/p/611f14be34db-ai-cloud-infra-software-engineer-fresh-grad) |
@@ -156,12 +156,13 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Dec 05 03:52 | **Microsoft** | Software Engineer | Annapolis Junction, MD; Redmond, WA; Reston, VA | 2026-12-08 | New grad (list) | List doesn't say | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113820) |
 | Dec 05 03:52 | **Amazon** | Software Development Engineer (Database) Early Career- 2027 (US) | Seattle, Washington, USA | 2026-10-30 | New grad | Not stated | [Apply](https://www.amazon.jobs/en/jobs/10593902/software-development-engineer-database-early-career-2027-us) |
 | Dec 05 03:52 | **Amazon** | Software Development Engineer I, Annapurna Labs, Early Career - 2027 | Cupertino, California, USA | 2026-09-24 | New grad | Not stated | [Apply](https://www.amazon.jobs/en/jobs/10558915/software-development-engineer-i-annapurna-labs-early-career-2027) |
-| Dec 05 03:52 | **Scale AI** | Software Engineer - New Grad | Doha, Qatar | 2026-09-14 | New grad | Not stated | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4730851005) |
+| Dec 05 03:52 | **Scale AI** | Software Engineer - New Grad | San Francisco, CA | 2026-09-04 | New grad | Not stated | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4730836005) |
 
 ## Closed in the last 7 days
 
 | Closed | Company | Role |
 |---|---|---|
+| Dec 26 | Goodwill Easterseals Miami Valley | [Career Developer - Opportunity Accelerator](https://jobs.dayforcehcm.com/en-US/gesmv/candidateportal/jobs/19765) |
 | Dec 26 | Amazon | [Software Development Engineer - AWS Neuron Graph Compiler](https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler) |
 | Dec 26 | Citi | [Forward Deployed AI Engineer - Credit - Officer](https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Forward-Deployed-AI-Engineer--Credit--Officer_261013844) |
 | Dec 26 | Citi | [Forward Deployed AI Engineer - Mortgage - Officer](https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Forward-Deployed-AI-Engineer--Mortgage--Officer_261013843-1) |
@@ -196,8 +197,6 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Dec 20 | Intel | [NMSI F11X Thin Films Module Engineer-Technologist](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/NMSI-F11X-Thin-Films-Module-Engineer-Technologist_JR0287015) |
 | Dec 20 | Intel | [System Software Development Engineer](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/System-Software-Development-Engineer_JR0287416) |
 | Dec 20 | NewsBreak | [Applied AI Engineer, Advertising Agents (New Grad)](https://job-boards.greenhouse.io/newsbreak/jobs/4700278006) |
-| Dec 19 | Amazon | [Software Engineer I - Creator Monetization](https://www.amazon.jobs/jobs/10629030/apply) |
-| Dec 19 | Intel | [Process and Equipment Engineer](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Kulim/Process-and-Equipment-Engineer_JR0288678) |
 
 ## Sources
 
@@ -242,17 +241,17 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Greenhouse · Nuance Labs | 6 | 1 | OK |
 | Greenhouse · Nuro | 99 | 2 | OK |
 | Greenhouse · SambaNova | 98 | 6 | OK |
-| Greenhouse · Samsara | 313 | 0 | OK |
+| Greenhouse · Samsara | 312 | 0 | OK |
 | Greenhouse · Scale AI | 145 | 2 | OK |
 | Greenhouse · Snorkel AI | 40 | 0 | OK |
 | Greenhouse · Tenstorrent | 140 | 0 | OK |
 | Greenhouse · Together AI | 81 | 1 | OK |
-| Lever · Zoox | 265 | 0 | OK |
-| SimplifyJobs New-Grad-Positions | 51 | 44 | OK |
+| Lever · Zoox | 264 | 0 | OK |
+| SimplifyJobs New-Grad-Positions | 52 | 45 | OK |
 | Workday · NVIDIA | 12 | 12 | OK |
 | speedyapply AI | 17 | 16 | OK |
 | speedyapply SWE | 34 | 27 | OK |
-| vanshb03 | 29 | 29 | OK |
+| vanshb03 | 30 | 30 | OK |
 
 </details>
 

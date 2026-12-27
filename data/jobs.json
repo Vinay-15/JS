@@ -346,21 +346,6 @@
    "title": "Jr. Software Development Engineer - San Luis Obispo - CA - Jr. Developer Program",
    "url": "https://www.amazon.jobs/jobs/10628427/apply"
   },
-  "amzn:10629030": {
-   "closed_at": "2026-12-20T01:50:52+00:00",
-   "company": "Amazon",
-   "ct": "amazon|creator engineer i monetization software",
-   "first_seen": "2026-12-18T20:28:36+00:00",
-   "infra": false,
-   "level": "New grad",
-   "location": "San Francisco, CA",
-   "misses": 3,
-   "posted": "2026-12-16",
-   "source": "speedyapply SWE",
-   "sponsorship": "List doesn't say",
-   "title": "Software Engineer I - Creator Monetization",
-   "url": "https://www.amazon.jobs/jobs/10629030/apply"
-  },
   "amzn:10629546": {
    "company": "Amazon",
    "ct": "amazon|bellevue developer development engineer jr program seattle software wa",
@@ -864,12 +849,12 @@
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": false,
    "level": "New grad",
-   "location": "Doha, Qatar ",
-   "posted": "2026-09-14",
+   "location": "San Francisco, CA",
+   "posted": "2026-09-04",
    "source": "Greenhouse · Scale AI",
    "sponsorship": "Not stated",
    "title": "Software Engineer - New Grad",
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730851005"
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005"
   },
   "gh:5268939007": {
    "company": "Together AI",
@@ -1311,13 +1296,14 @@
    "url": "https://jobs.apple.com/en-us/details/200700499"
   },
   "jobs.dayforcehcm.com/en-us/gesmv/candidateportal/jobs/19765": {
+   "closed_at": "2026-12-27T02:51:52+00:00",
    "company": "Goodwill Easterseals Miami Valley",
    "ct": "goodwill|accelerator career developer opportunity",
    "first_seen": "2026-12-06T01:13:17+00:00",
    "infra": true,
    "level": "New grad (list)",
    "location": "Dayton, OH",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-12-05",
    "source": "speedyapply SWE",
    "sponsorship": "List doesn't say",
@@ -1517,6 +1503,19 @@
    "sponsorship": "List doesn't say",
    "title": "Computer Systems Engineer - Maritime",
    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722176"
+  },
+  "recruitingbypaycor.com/career/jobintroduction.action": {
+   "company": "OpenBots",
+   "ct": "openbots|ai engineer junior",
+   "first_seen": "2026-12-27T02:51:52+00:00",
+   "infra": true,
+   "level": "New grad",
+   "location": "Sunrise, FL",
+   "posted": "2026-12-26",
+   "source": "SimplifyJobs New-Grad-Positions",
+   "sponsorship": "List doesn't say",
+   "title": "Junior AI Engineer",
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&id=8a7887a8a1f5f44e01a2079a7ebc0454"
   },
   "redhawktechnologies.applytojob.com/apply/uzb7hqfy5f/ai-engineer-entry-level": {
    "company": "Red Hawk Technologies",
@@ -1777,21 +1776,6 @@
    "sponsorship": "Not stated",
    "title": "WPM NM C4 Electroplating Module Engineer",
    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/WPM-NM-C4-Electroplating-Module-Engineer_JR0288660"
-  },
-  "wd:jr0288678": {
-   "closed_at": "2026-12-20T01:50:52+00:00",
-   "company": "Intel",
-   "ct": "intel|engineer equipment process",
-   "first_seen": "2026-12-15T03:30:55+00:00",
-   "infra": false,
-   "level": "New grad (list)",
-   "location": "Malaysia, Kulim",
-   "misses": 3,
-   "posted": "2026-12-14",
-   "source": "Workday · Intel",
-   "sponsorship": "Not read",
-   "title": "Process and Equipment Engineer",
-   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Kulim/Process-and-Equipment-Engineer_JR0288678"
   },
   "wd:jr0288720": {
    "company": "Intel",
@@ -2220,7 +2204,7 @@
    "first_seen": "2026-12-18T02:43:16+00:00",
    "infra": false,
    "level": "New grad",
-   "location": "6 Locations",
+   "location": "US, CA, Santa Clara; US, TX, Austin; US, NC, Durham; US, CO, Boulder; US, WA, Redmond; US, UT, Salt Lake City",
    "posted": "2026-12-17",
    "source": "Workday · NVIDIA",
    "sponsorship": "Not stated",
@@ -2262,7 +2246,7 @@
    "infra": false,
    "level": "New grad",
    "location": "US, CA, Santa Clara",
-   "posted": "2026-11-26+",
+   "posted": "2026-11-25",
    "source": "Workday · NVIDIA",
    "sponsorship": "Not stated",
    "title": "Architecture Energy Modeling Engineer - New College Grad 2026",
@@ -2509,6 +2493,6 @@
    "Workday · Intel"
   ],
   "initialized_at": "2026-12-05T10:52:26+00:00",
-  "last_write": "2026-12-26T23:36:54+00:00"
+  "last_write": "2026-12-27T02:51:52+00:00"
  }
 }
