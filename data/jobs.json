@@ -221,7 +221,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "Arlington, VA",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-06",
    "source": "speedyapply SWE",
    "sponsorship": "List doesn't say",
@@ -1188,6 +1188,19 @@
    "title": "Software Engineer, Compute Test",
    "url": "https://go.vansh.nyc/26q?s=A"
   },
+  "go.vansh.nyc/2bm": {
+   "company": "Manufacturers and Traders Trust",
+   "ct": "manufacturers|cloud development engineering platform program technology",
+   "first_seen": "2026-12-28T01:39:45+00:00",
+   "infra": true,
+   "level": "New grad",
+   "location": "Buffalo, NY",
+   "posted": "2026-12-24",
+   "source": "vanshb03",
+   "sponsorship": "List doesn't say",
+   "title": "New Grad 2027: Technology Development Program, Cloud Platform Engineering",
+   "url": "https://go.vansh.nyc/2bm?s=A"
+  },
   "google.com/about/careers/applications/jobs/results/93417524359504582": {
    "company": "Google",
    "ct": "google|engineer polaris research",
@@ -1557,21 +1570,6 @@
    "title": "New Grad 2027: AI Platform, Autonomy",
    "url": "https://go.vansh.nyc/1VO?s=A"
   },
-  "wd:jr0286111": {
-   "closed_at": "2026-12-21T01:31:59+00:00",
-   "company": "Intel",
-   "ct": "intel|c4 engineer fbe metro module organization wpm",
-   "first_seen": "2026-12-06T18:12:13+00:00",
-   "infra": false,
-   "level": "New grad (list)",
-   "location": "US, New Mexico, Albuquerque",
-   "misses": 3,
-   "posted": "2026-11-17+",
-   "source": "Workday · Intel",
-   "sponsorship": "Not stated",
-   "title": "C4/FBE Metro Module Engineer in WPM Organization",
-   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/C4-FBE-Metro-Module-Engineer-in-WPM-Organization_JR0286111-1"
-  },
   "wd:jr0286648": {
    "company": "Intel",
    "ct": "intel|engineer module",
@@ -1612,21 +1610,6 @@
    "sponsorship": "Not read",
    "title": "NMSI F11X Thin Films Module Engineer-Technologist",
    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/NMSI-F11X-Thin-Films-Module-Engineer-Technologist_JR0287015"
-  },
-  "wd:jr0287416": {
-   "closed_at": "2026-12-21T01:31:59+00:00",
-   "company": "Intel",
-   "ct": "intel|development engineer software system",
-   "first_seen": "2026-12-15T03:30:55+00:00",
-   "infra": true,
-   "level": "New grad (list)",
-   "location": "2 Locations",
-   "misses": 3,
-   "posted": "2026-12-14",
-   "source": "Workday · Intel",
-   "sponsorship": "Not stated",
-   "title": "System Software Development Engineer",
-   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/System-Software-Development-Engineer_JR0287416"
   },
   "wd:jr0287496": {
    "company": "Intel",
@@ -2207,12 +2190,12 @@
    "first_seen": "2026-12-16T11:41:52+00:00",
    "infra": true,
    "level": "New grad",
-   "location": "Hillsboro, OR",
+   "location": "US, OR, Hillsboro",
    "posted": "2026-12-15",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
    "title": "Systems Software Engineer - New College Grad 2026",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083"
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083"
   },
   "wd:jr2021242": {
    "closed_at": null,
@@ -2222,7 +2205,7 @@
    "infra": true,
    "level": "New grad",
    "location": "US, CA, Santa Clara",
-   "misses": 1,
+   "misses": 0,
    "posted": "2026-12-02",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
@@ -2291,8 +2274,8 @@
    "infra": true,
    "level": "New grad",
    "location": "US, CA, Santa Clara",
-   "misses": 1,
-   "posted": "2026-11-27+",
+   "misses": 0,
+   "posted": "2026-11-25",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
    "title": "Software Engineer, DL Kernel Libraries - New College Grad 2027",
@@ -2332,7 +2315,7 @@
    "infra": true,
    "level": "New grad",
    "location": "2 Locations",
-   "misses": 1,
+   "misses": 0,
    "posted": "2026-11-30",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "Not stated",
@@ -2347,7 +2330,7 @@
    "infra": true,
    "level": "New grad",
    "location": "US, CA, Santa Clara",
-   "misses": 1,
+   "misses": 0,
    "posted": "2026-12-08",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "Not stated",
@@ -2480,10 +2463,9 @@
  },
  "meta": {
   "errors": [
-   "Workday · Intel",
-   "Workday · NVIDIA"
+   "Workday · Intel"
   ],
   "initialized_at": "2026-12-05T10:52:26+00:00",
-  "last_write": "2026-12-27T21:24:42+00:00"
+  "last_write": "2026-12-28T01:39:45+00:00"
  }
 }

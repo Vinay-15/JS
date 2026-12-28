@@ -1,6 +1,6 @@
 # AI Infra New-Grad Job Watch
 
-**Last updated:** 2026-12-27 14:24 MST · **148 open roles** · **1 new in the last 24 hours** · 46 of 48 sources read
+**Last updated:** 2026-12-27 18:39 MST · **149 open roles** · **2 new in the last 24 hours** · 47 of 48 sources read
 
 US new-grad and early-career roles in AI/ML infrastructure, checked every 30 minutes. Roles that say they can't sponsor, need US citizenship or a security clearance, are internships, or ask for 3+ years are left out. 🆕 marks roles first seen in the last 24 hours; ⭐ marks infra titles.
 
@@ -8,6 +8,7 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 
 | Seen | Company | Role | Location | Posted | Level | Sponsorship | Link |
 |---|---|---|---|---|---|---|---|
+| Dec 27 18:39 | **Manufacturers and Traders Trust** | 🆕 ⭐ New Grad 2027: Technology Development Program, Cloud Platform Engineering | Buffalo, NY | 2026-12-24 | New grad | List doesn't say | [Apply](https://go.vansh.nyc/2bm?s=A) |
 | Dec 26 19:51 | **OpenBots** | 🆕 ⭐ Junior AI Engineer | Sunrise, FL | 2026-12-26 | New grad | List doesn't say | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&id=8a7887a8a1f5f44e01a2079a7ebc0454) |
 | Dec 26 12:40 | **TetraMem** | ⭐ Software Engineer 1 - Compiler & Runtime | San Jose, CA | 2026-12-26 | New grad | List doesn't say | [Apply](https://tetramem.clearcompany.com/careers/jobs/2ac445de-b548-2ace-bb64-1a009f82507c/apply) |
 | Dec 26 08:15 | **Huntington Ingalls Industries** | ⭐ Systems Engineer 1 - Navy Training Systems | Virginia Beach, VA | 2026-12-26 | New grad | List doesn't say | [Apply](https://jobs.hii-tsd.com/job/Virginia-Beach,-VA-Systems-Engineer-I-Navy-Training-Systems-31319-Virg/1455053200/?ats=successfactors) |
@@ -78,7 +79,7 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Dec 17 01:20 | **Intel** | Tool Equipment Install Engineer | US, Oregon, Hillsboro | 2026-12-15 | New grad (list) | Not stated | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Tool-Equipment-Install-Engineer_JR0289971-1) |
 | Dec 16 18:45 | **Red Hawk Technologies** | ⭐ AI Engineer Entry Level | Remote in USA | 2026-12-16 | New grad | List doesn't say | [Apply](https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level) |
 | Dec 16 13:59 | **neurohire.ai** | ⭐ AI & ML Engineer | Remote in USA | 2026-12-16 | New grad (list) | List doesn't say | [Apply](https://apply.workable.com/neurohire-dot-a-i/j/05C3F4EF3F/apply) |
-| Dec 16 04:41 | **NVIDIA** | ⭐ Systems Software Engineer - New College Grad 2026 | Hillsboro, OR | 2026-12-15 | New grad | Not stated | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083) |
+| Dec 16 04:41 | **NVIDIA** | ⭐ Systems Software Engineer - New College Grad 2026 | US, OR, Hillsboro | 2026-12-15 | New grad | Not stated | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083) |
 | Dec 16 04:41 | **Boise Cascade** | ⭐ Infrastructure Engineer I | Boise, ID | 2026-12-15 | New grad | List doesn't say | [Apply](https://go.vansh.nyc/22r?s=A) |
 | Dec 15 16:46 | **Roblox** | ⭐ 2027 Machine Learning Engineer - Early Career | San Mateo, CA | 2026-12-16 | New grad | List doesn't say | [Apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) |
 | Dec 15 16:46 | **Zaimler** | ⭐ Infrastructure Software Engineer, Cloud Deployments | San Mateo, CA | 2026-12-14 | New grad (list) | List doesn't say | [Apply](https://go.vansh.nyc/21g?s=A) |
@@ -136,7 +137,7 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Dec 05 03:52 | **NVIDIA** | ⭐ Developer Technology Compute Engineer, Compression and Data Processing– New College Grad 2027 | US, CA, Santa Clara | 2026-12-08 | New grad | Not stated | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--Compute-Compression-and-Data-Processing---New-College-Grad-2027_JR2030999) |
 | Dec 05 03:52 | **NVIDIA** | ⭐ Backend Compiler Engineer - New College Grad 2026 | US, CA, Santa Clara | 2026-12-02 | New grad | Not stated | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242) |
 | Dec 05 03:52 | **NVIDIA** | ⭐ Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027 | 2 Locations | 2026-11-30 | New grad | Not stated | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928) |
-| Dec 05 03:52 | **NVIDIA** | ⭐ Software Engineer, DL Kernel Libraries - New College Grad 2027 | US, CA, Santa Clara | 2026-11-27+ | New grad | Not stated | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--DL-Kernel-Libraries---New-College-Grad-2027_JR2027337) |
+| Dec 05 03:52 | **NVIDIA** | ⭐ Software Engineer, DL Kernel Libraries - New College Grad 2027 | US, CA, Santa Clara | 2026-11-25 | New grad | Not stated | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--DL-Kernel-Libraries---New-College-Grad-2027_JR2027337) |
 | Dec 05 03:52 | **SambaNova** | ⭐ Machine Learning Engineer - New Grad | Austin, Texas, United States; San Jose, California, Unite… | 2026-11-03 | New grad | Not stated | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6240725004) |
 | Dec 05 03:52 | **Together AI** | ⭐ (Senior/Junior AI Inference Reliability Engineer, Compute Infra | San Francisco | 2026-10-27 | New grad | Not stated | [Apply](https://job-boards.greenhouse.io/togetherai/jobs/5268939007) |
 | Dec 05 03:52 | **SambaNova** | ⭐ Compiler Engineer - New Grad | Austin, Texas, United States; San Jose, California, Unite… | 2026-10-27 | New grad | Not stated | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224835004) |
@@ -194,17 +195,14 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Dec 22 | NewsBreak | [Data Infra Engineer, New Grad](https://job-boards.greenhouse.io/newsbreak/jobs/4735078006) |
 | Dec 22 | NewsBreak | [New Grad: Data Infrastructure Engineer](https://go.vansh.nyc/1VB?s=A) |
 | Dec 22 | TOGA Technology | [Junior AI Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697285) |
-| Dec 20 | Intel | [C4/FBE Metro Module Engineer in WPM Organization](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/C4-FBE-Metro-Module-Engineer-in-WPM-Organization_JR0286111-1) |
-| Dec 20 | Intel | [System Software Development Engineer](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/System-Software-Development-Engineer_JR0287416) |
 
 ## Sources
 
-<details><summary>46 read, 2 failed this run</summary>
+<details><summary>47 read, 1 failed this run</summary>
 
 | Source | Jobs read | Matches | Status |
 |---|---|---|---|
 | Workday · Intel | 0 | 0 | HTTPError: HTTP Error 429: Too Many Requests |
-| Workday · NVIDIA | 0 | 0 | HTTPError: HTTP Error 429: Too Many Requests |
 | Amazon Jobs | 66 | 7 | OK |
 | Ashby · Anyscale | 21 | 0 | OK |
 | Ashby · Baseten | 118 | 0 | OK |
@@ -241,16 +239,17 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Greenhouse · Nuance Labs | 6 | 1 | OK |
 | Greenhouse · Nuro | 99 | 2 | OK |
 | Greenhouse · SambaNova | 98 | 6 | OK |
-| Greenhouse · Samsara | 321 | 0 | OK |
+| Greenhouse · Samsara | 319 | 0 | OK |
 | Greenhouse · Scale AI | 150 | 2 | OK |
 | Greenhouse · Snorkel AI | 40 | 0 | OK |
 | Greenhouse · Tenstorrent | 140 | 0 | OK |
 | Greenhouse · Together AI | 81 | 1 | OK |
 | Lever · Zoox | 264 | 0 | OK |
-| SimplifyJobs New-Grad-Positions | 52 | 48 | OK |
+| SimplifyJobs New-Grad-Positions | 52 | 45 | OK |
+| Workday · NVIDIA | 12 | 12 | OK |
 | speedyapply AI | 17 | 16 | OK |
-| speedyapply SWE | 32 | 28 | OK |
-| vanshb03 | 30 | 30 | OK |
+| speedyapply SWE | 32 | 25 | OK |
+| vanshb03 | 31 | 31 | OK |
 
 </details>
 
