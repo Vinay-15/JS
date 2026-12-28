@@ -483,13 +483,13 @@
    "ct": "microsoft|coreai engineering software",
    "first_seen": "2026-12-07T22:45:49+00:00",
    "infra": false,
-   "level": "New grad (list)",
-   "location": "United States",
+   "level": "New grad",
+   "location": "Remote",
    "posted": "2026-12-07",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
-   "title": "Software Engineering - CoreAI",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114914"
+   "title": "New Grad 2027: Software Engineering, CoreAI",
+   "url": "https://go.vansh.nyc/1TU?s=A"
   },
   "apply.workable.com/jeffreym-consulting/j/992f511f7e/": {
    "company": "JeffreyM Consulting",
@@ -2206,7 +2206,7 @@
    "infra": true,
    "level": "New grad",
    "location": "US, CA, Santa Clara",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-02",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
@@ -2275,7 +2275,7 @@
    "infra": true,
    "level": "New grad",
    "location": "US, CA, Santa Clara",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-25",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
@@ -2316,7 +2316,7 @@
    "infra": true,
    "level": "New grad",
    "location": "2 Locations",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-30",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "Not stated",
@@ -2331,7 +2331,7 @@
    "infra": true,
    "level": "New grad",
    "location": "US, CA, Santa Clara",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-08",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "Not stated",
@@ -2378,6 +2378,19 @@
    "sponsorship": "List doesn't say",
    "title": "Machine Learning Engineer",
    "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer_R0139483"
+  },
+  "wd:r0179234": {
+   "company": "Amentum",
+   "ct": "amentum|component computer engineer lab",
+   "first_seen": "2026-12-28T20:46:12+00:00",
+   "infra": true,
+   "level": "New grad (list)",
+   "location": "Crane, IN",
+   "posted": "2026-12-27",
+   "source": "SimplifyJobs New-Grad-Positions",
+   "sponsorship": "List doesn't say",
+   "title": "Component Lab Computer Engineer",
+   "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-IN-Crane/Job-Posting-Title-Component-Lab-Computer-Engineer_R0179234"
   },
   "wd:r173575": {
    "closed_at": "2026-12-25T08:54:59+00:00",
@@ -2468,6 +2481,6 @@
    "Workday · NVIDIA"
   ],
   "initialized_at": "2026-12-05T10:52:26+00:00",
-  "last_write": "2026-12-28T09:42:02+00:00"
+  "last_write": "2026-12-28T20:46:12+00:00"
  }
 }

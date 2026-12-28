@@ -1,6 +1,6 @@
 # AI Infra New-Grad Job Watch
 
-**Last updated:** 2026-12-28 02:42 MST · **148 open roles** · **1 new in the last 24 hours** · 46 of 48 sources read
+**Last updated:** 2026-12-28 13:46 MST · **149 open roles** · **2 new in the last 24 hours** · 46 of 48 sources read
 
 US new-grad and early-career roles in AI/ML infrastructure, checked every 30 minutes. Roles that say they can't sponsor, need US citizenship or a security clearance, are internships, or ask for 3+ years are left out. 🆕 marks roles first seen in the last 24 hours; ⭐ marks infra titles.
 
@@ -8,6 +8,7 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 
 | Seen | Company | Role | Location | Posted | Level | Sponsorship | Link |
 |---|---|---|---|---|---|---|---|
+| Dec 28 13:46 | **Amentum** | 🆕 ⭐ Component Lab Computer Engineer | Crane, IN | 2026-12-27 | New grad (list) | List doesn't say | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-IN-Crane/Job-Posting-Title-Component-Lab-Computer-Engineer_R0179234) |
 | Dec 27 18:39 | **Manufacturers and Traders Trust** | 🆕 ⭐ New Grad 2027: Technology Development Program, Cloud Platform Engineering | Buffalo, NY | 2026-12-24 | New grad | List doesn't say | [Apply](https://go.vansh.nyc/2bm?s=A) |
 | Dec 26 19:51 | **OpenBots** | ⭐ Junior AI Engineer | Sunrise, FL | 2026-12-26 | New grad | List doesn't say | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&id=8a7887a8a1f5f44e01a2079a7ebc0454) |
 | Dec 26 12:40 | **TetraMem** | ⭐ Software Engineer 1 - Compiler & Runtime | San Jose, CA | 2026-12-26 | New grad | List doesn't say | [Apply](https://tetramem.clearcompany.com/careers/jobs/2ac445de-b548-2ace-bb64-1a009f82507c/apply) |
@@ -109,7 +110,7 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Dec 08 22:38 | **Little Caesars Enterprises** | ⭐ Applied AI Engineer I | Detroit, MI | 2026-12-09 | New grad | List doesn't say | [Apply](https://ilitch.wd5.myworkdayjobs.com/en-US/lc/job/Detroit-MI/Applied-AI-Engineer-I_R9639) |
 | Dec 08 22:38 | **Intel** | AI Frameworks Engineer | Folsom, CA +1 | 2026-12-19 | New grad (list) | List doesn't say | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-California-Folsom/AI-Frameworks-Engineer_JR0289178) |
 | Dec 08 13:49 | **Finastra** | ⭐ Associate AI Engineer | Atlanta, GA | 2026-12-07 | New grad (list) | List doesn't say | [Apply](https://finastra.wd3.myworkdayjobs.com/FINC/job/Atlanta/Associate-AI-Engineer_REQ1226_0038595) |
-| Dec 07 15:45 | **Microsoft** | Software Engineering - CoreAI | United States | 2026-12-07 | New grad (list) | List doesn't say | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114914) |
+| Dec 07 15:45 | **Microsoft** | New Grad 2027: Software Engineering, CoreAI | Remote | 2026-12-07 | New grad | List doesn't say | [Apply](https://go.vansh.nyc/1TU?s=A) |
 | Dec 07 01:57 | **Vals AI** | ⭐ Platform Engineer | San Francisco, CA | 2026-12-07 | New grad (list) | List doesn't say | [Apply](https://go.vansh.nyc/1TR?s=A) |
 | Dec 07 01:57 | **Intel** | Process Integration Development Engineer | US, Oregon, Hillsboro | 2026-11-27+ | New grad (list) | Not read | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Process-Integration-Development-Engineer_JR0288541) |
 | Dec 06 11:12 | **Intel** | Sort Probe Card Module Engineer | US, New Mexico, Albuquerque | 2026-12-17 | New grad (list) | Not stated | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/Sort-Probe-Card-Module-Engineer_JR0288385) |
@@ -204,7 +205,7 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 |---|---|---|---|
 | Workday · Intel | 0 | 0 | HTTPError: HTTP Error 429: Too Many Requests |
 | Workday · NVIDIA | 0 | 0 | HTTPError: HTTP Error 429: Too Many Requests |
-| Amazon Jobs | 66 | 7 | OK |
+| Amazon Jobs | 67 | 7 | OK |
 | Ashby · Anyscale | 21 | 0 | OK |
 | Ashby · Baseten | 118 | 0 | OK |
 | Ashby · Brain Co. | 40 | 1 | OK |
@@ -212,15 +213,15 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Ashby · Character.AI | 0 | 0 | OK |
 | Ashby · Cognition | 188 | 0 | OK |
 | Ashby · Cohere | 141 | 0 | OK |
-| Ashby · Crusoe | 243 | 0 | OK |
+| Ashby · Crusoe | 241 | 0 | OK |
 | Ashby · Etched | 129 | 3 | OK |
 | Ashby · Fireworks AI | 101 | 0 | OK |
 | Ashby · Inferact | 38 | 0 | OK |
-| Ashby · Lambda | 116 | 0 | OK |
+| Ashby · Lambda | 117 | 0 | OK |
 | Ashby · Liquid AI | 21 | 0 | OK |
 | Ashby · LiteLLM | 18 | 0 | OK |
 | Ashby · Modal | 73 | 0 | OK |
-| Ashby · OpenAI | 877 | 0 | OK |
+| Ashby · OpenAI | 875 | 0 | OK |
 | Ashby · Perplexity | 153 | 2 | OK |
 | Ashby · Physical Intelligence | 40 | 0 | OK |
 | Ashby · Poolside | 3 | 0 | OK |
@@ -228,25 +229,25 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Ashby · RadixArk | 3 | 0 | OK |
 | Ashby · RunPod | 15 | 0 | OK |
 | Ashby · SF Compute | 17 | 0 | OK |
-| Ashby · TensorWave | 47 | 0 | OK |
+| Ashby · TensorWave | 46 | 0 | OK |
 | Ashby · Thinking Machines Lab | 54 | 0 | OK |
 | Ashby · d-Matrix | 39 | 0 | OK |
-| Greenhouse · Anthropic | 737 | 0 | OK |
-| Greenhouse · CoreWeave | 332 | 0 | OK |
-| Greenhouse · Databricks | 716 | 1 | OK |
+| Greenhouse · Anthropic | 738 | 0 | OK |
+| Greenhouse · CoreWeave | 335 | 0 | OK |
+| Greenhouse · Databricks | 710 | 1 | OK |
 | Greenhouse · Figure AI | 116 | 0 | OK |
 | Greenhouse · Lightmatter | 78 | 0 | OK |
 | Greenhouse · NewsBreak | 33 | 0 | OK |
 | Greenhouse · Nuance Labs | 6 | 1 | OK |
 | Greenhouse · Nuro | 99 | 2 | OK |
 | Greenhouse · SambaNova | 98 | 6 | OK |
-| Greenhouse · Samsara | 321 | 0 | OK |
+| Greenhouse · Samsara | 320 | 0 | OK |
 | Greenhouse · Scale AI | 151 | 2 | OK |
 | Greenhouse · Snorkel AI | 40 | 0 | OK |
-| Greenhouse · Tenstorrent | 140 | 0 | OK |
-| Greenhouse · Together AI | 81 | 1 | OK |
+| Greenhouse · Tenstorrent | 139 | 0 | OK |
+| Greenhouse · Together AI | 82 | 1 | OK |
 | Lever · Zoox | 264 | 0 | OK |
-| SimplifyJobs New-Grad-Positions | 52 | 48 | OK |
+| SimplifyJobs New-Grad-Positions | 53 | 49 | OK |
 | speedyapply AI | 17 | 16 | OK |
 | speedyapply SWE | 32 | 28 | OK |
 | vanshb03 | 31 | 31 | OK |
