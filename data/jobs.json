@@ -143,7 +143,7 @@
    "infra": true,
    "level": "New grad",
    "location": "Remote - USA +1",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-17",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
@@ -291,7 +291,7 @@
    "infra": false,
    "level": "New grad",
    "location": "New York City, NY",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-15",
    "source": "speedyapply SWE",
    "sponsorship": "List doesn't say",
@@ -474,11 +474,11 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "Annapolis Junction, MD; Redmond, WA; Reston, VA",
-   "posted": "2026-12-08",
+   "posted": "2026-12-11",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
    "title": "Software Engineer",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557113820"
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557098591"
   },
   "apply.careers.microsoft.com/careers/job/1970393557114914": {
    "closed_at": "2026-12-29T20:26:18+00:00",
@@ -556,6 +556,7 @@
    "infra": true,
    "level": "New grad (list)",
    "location": "Austin, TX; San Jose, CA",
+   "misses": 1,
    "posted": "2026-12-28",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
@@ -859,6 +860,19 @@
    "sponsorship": "Not stated",
    "title": "Software Engineer - New Grad",
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730851005"
+  },
+  "gh:5211582007": {
+   "company": "Together AI",
+   "ct": "together|engineer software",
+   "first_seen": "2026-12-30T01:33:36+00:00",
+   "infra": false,
+   "level": "New grad",
+   "location": "San Francisco",
+   "posted": "2026-09-18",
+   "source": "Greenhouse · Together AI",
+   "sponsorship": "Not stated",
+   "title": "Software Engineer, New Grad (2027)",
+   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5211582007"
   },
   "gh:5268939007": {
    "company": "Together AI",
@@ -1397,6 +1411,19 @@
    "sponsorship": "List doesn't say",
    "title": "Cloud Enginnering/ SRE Kubernetes",
    "url": "https://jobs.smartrecruiters.com/SQLI1/744000168122136-cloud-enginnering-sre-kubernetes?oga=true"
+  },
+  "jobs.venturafoods.com/job/irvine-associate-ai-engineer-ca-92618/1452644800/": {
+   "company": "Ventura Foods",
+   "ct": "ventura|ai associate engineer",
+   "first_seen": "2026-12-30T01:33:36+00:00",
+   "infra": true,
+   "level": "New grad (list)",
+   "location": "Irvine, CA",
+   "posted": "2026-12-29",
+   "source": "SimplifyJobs New-Grad-Positions",
+   "sponsorship": "List doesn't say",
+   "title": "Associate AI Engineer",
+   "url": "https://jobs.venturafoods.com/job/Irvine-Associate-AI-Engineer-CA-92618/1452644800/?ats=successfactors"
   },
   "kcura.wd1.myworkdayjobs.com/en-us/external_career_site/job/illinois/advanced-ai-engineer_26-0536": {
    "closed_at": "2026-12-24T08:44:58+00:00",
@@ -2240,7 +2267,7 @@
    "infra": true,
    "level": "New grad",
    "location": "US, CA, Santa Clara",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-02",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
@@ -2309,7 +2336,7 @@
    "infra": true,
    "level": "New grad",
    "location": "US, CA, Santa Clara",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-25",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
@@ -2350,7 +2377,7 @@
    "infra": true,
    "level": "New grad",
    "location": "2 Locations",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-30",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "Not stated",
@@ -2365,7 +2392,7 @@
    "infra": true,
    "level": "New grad",
    "location": "US, CA, Santa Clara",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-08",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "Not stated",
@@ -2515,6 +2542,6 @@
    "Workday · NVIDIA"
   ],
   "initialized_at": "2026-12-05T10:52:26+00:00",
-  "last_write": "2026-12-29T20:26:18+00:00"
+  "last_write": "2026-12-30T01:33:36+00:00"
  }
 }

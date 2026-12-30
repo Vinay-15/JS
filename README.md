@@ -1,6 +1,6 @@
 # AI Infra New-Grad Job Watch
 
-**Last updated:** 2026-12-29 13:26 MST · **146 open roles** · **7 new in the last 24 hours** · 46 of 48 sources read
+**Last updated:** 2026-12-29 18:33 MST · **148 open roles** · **8 new in the last 24 hours** · 46 of 48 sources read
 
 US new-grad and early-career roles in AI/ML infrastructure, checked every 30 minutes. Roles that say they can't sponsor, need US citizenship or a security clearance, are internships, or ask for 3+ years are left out. 🆕 marks roles first seen in the last 24 hours; ⭐ marks infra titles.
 
@@ -8,13 +8,15 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 
 | Seen | Company | Role | Location | Posted | Level | Sponsorship | Link |
 |---|---|---|---|---|---|---|---|
+| Dec 29 18:33 | **Ventura Foods** | 🆕 ⭐ Associate AI Engineer | Irvine, CA | 2026-12-29 | New grad (list) | List doesn't say | [Apply](https://jobs.venturafoods.com/job/Irvine-Associate-AI-Engineer-CA-92618/1452644800/?ats=successfactors) |
+| Dec 29 18:33 | **Together AI** | 🆕 Software Engineer, New Grad (2027) | San Francisco | 2026-09-18 | New grad | Not stated | [Apply](https://job-boards.greenhouse.io/togetherai/jobs/5211582007) |
 | Dec 29 13:26 | **Xperteez Technology** | 🆕 ⭐ Junior Machine Learning Engineer - Remote | USA | 2026-12-17 | New grad | List doesn't say | [Apply](https://app.dover.io/apply/job/72283c16-039d-4643-b272-16041d4b57b2/) |
 | Dec 29 13:26 | **Google** | 🆕 Data Engineer - Users and Products Engineering | Boulder, CO | 2026-12-29 | New grad (list) | List doesn't say | [Apply](https://www.google.com/about/careers/applications/jobs/results/74757914387980998) |
 | Dec 29 13:26 | **Meta** | 🆕 Software Engineer - Systems | New York City, NY | 2026-12-24 | New grad (list) | List doesn't say | [Apply](https://www.metacareers.com/jobs/1864104884808218) |
 | Dec 28 20:38 | **Matrix Global** | 🆕 ⭐ AI Engineer | Miami, FL | 2026-12-28 | New grad (list) | List doesn't say | [Apply](https://www.comeet.com/jobs/matrix-ifs/19.00F/ai-engineer/AF.57E) |
 | Dec 28 20:38 | **General Atomics** | 🆕 ⭐ Machine Learning Engineer 1 | Poway, CA | 2026-12-28 | New grad | List doesn't say | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5236877) |
 | Dec 28 20:38 | **Bitdeer** | 🆕 ⭐ Site Reliability Engineer Monitoring Platform Software Engineer | Austin, TX; San Jose, CA | 2026-12-28 | New grad (list) | List doesn't say | [Apply](https://bitdeer.breezy.hr/p/ed6314823d0c/apply) |
-| Dec 28 13:46 | **Amentum** | 🆕 ⭐ Component Lab Computer Engineer | Crane, IN | 2026-12-27 | New grad (list) | List doesn't say | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-IN-Crane/Job-Posting-Title-Component-Lab-Computer-Engineer_R0179234) |
+| Dec 28 13:46 | **Amentum** | ⭐ Component Lab Computer Engineer | Crane, IN | 2026-12-27 | New grad (list) | List doesn't say | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-IN-Crane/Job-Posting-Title-Component-Lab-Computer-Engineer_R0179234) |
 | Dec 27 18:39 | **Manufacturers and Traders Trust** | ⭐ New Grad 2027: Technology Development Program, Cloud Platform Engineering | Buffalo, NY | 2026-12-24 | New grad | List doesn't say | [Apply](https://go.vansh.nyc/2bm?s=A) |
 | Dec 26 19:51 | **OpenBots** | ⭐ Junior AI Engineer | Sunrise, FL | 2026-12-26 | New grad | List doesn't say | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&id=8a7887a8a1f5f44e01a2079a7ebc0454) |
 | Dec 26 12:40 | **TetraMem** | ⭐ Software Engineer 1 - Compiler & Runtime | San Jose, CA | 2026-12-26 | New grad | List doesn't say | [Apply](https://tetramem.clearcompany.com/careers/jobs/2ac445de-b548-2ace-bb64-1a009f82507c/apply) |
@@ -150,7 +152,7 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Dec 05 03:52 | **Nuance Labs** | ⭐ Member of Technical Staff — Model Optimization and Inference (New Grad) | Seattle, Washington | 2026-06-11 | New grad | Says it sponsors | [Apply](https://job-boards.greenhouse.io/nuancelabs/jobs/4283935009) |
 | Dec 05 03:52 | **Nuro** | ⭐ Software Engineer, Offboard Infrastructure | Mountain View, California (HQ) | 2026-02-19 | 2+ yrs | Not stated | [Apply](https://nuro.ai/careersitem?gh_jid=7638789) |
 | Dec 05 03:52 | **Brain Co.** | ⭐ AI Platform Engineer, Backend | San Francisco Bay Area (United States) | 2025-10-28 | 2+ yrs | Not stated | [Apply](https://jobs.ashbyhq.com/brainco/0b8c4f13-c8bd-4987-b3b3-0c1adb57c6d8) |
-| Dec 05 03:52 | **Microsoft** | Software Engineer | Annapolis Junction, MD; Redmond, WA; Reston, VA | 2026-12-08 | New grad (list) | List doesn't say | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113820) |
+| Dec 05 03:52 | **Microsoft** | Software Engineer | Annapolis Junction, MD; Redmond, WA; Reston, VA | 2026-12-11 | New grad (list) | List doesn't say | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557098591) |
 | Dec 05 03:52 | **Amazon** | Software Development Engineer (Database) Early Career- 2027 (US) | Seattle, Washington, USA | 2026-10-30 | New grad | Not stated | [Apply](https://www.amazon.jobs/en/jobs/10593902/software-development-engineer-database-early-career-2027-us) |
 | Dec 05 03:52 | **Amazon** | Software Development Engineer I, Annapurna Labs, Early Career - 2027 | Cupertino, California, USA | 2026-09-24 | New grad | Not stated | [Apply](https://www.amazon.jobs/en/jobs/10558915/software-development-engineer-i-annapurna-labs-early-career-2027) |
 | Dec 05 03:52 | **Scale AI** | Software Engineer - New Grad | Doha, Qatar | 2026-09-14 | New grad | Not stated | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4730851005) |
@@ -209,7 +211,7 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Workday · NVIDIA | 0 | 0 | HTTPError: HTTP Error 429: Too Many Requests |
 | Amazon Jobs | 68 | 7 | OK |
 | Ashby · Anyscale | 21 | 0 | OK |
-| Ashby · Baseten | 118 | 0 | OK |
+| Ashby · Baseten | 116 | 0 | OK |
 | Ashby · Brain Co. | 40 | 1 | OK |
 | Ashby · Cerebras | 109 | 1 | OK |
 | Ashby · Character.AI | 0 | 0 | OK |
@@ -217,13 +219,13 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Ashby · Cohere | 140 | 0 | OK |
 | Ashby · Crusoe | 238 | 0 | OK |
 | Ashby · Etched | 129 | 3 | OK |
-| Ashby · Fireworks AI | 100 | 0 | OK |
+| Ashby · Fireworks AI | 102 | 0 | OK |
 | Ashby · Inferact | 38 | 0 | OK |
 | Ashby · Lambda | 117 | 0 | OK |
 | Ashby · Liquid AI | 21 | 0 | OK |
 | Ashby · LiteLLM | 18 | 0 | OK |
 | Ashby · Modal | 73 | 0 | OK |
-| Ashby · OpenAI | 874 | 0 | OK |
+| Ashby · OpenAI | 875 | 0 | OK |
 | Ashby · Perplexity | 153 | 2 | OK |
 | Ashby · Physical Intelligence | 40 | 0 | OK |
 | Ashby · Poolside | 3 | 0 | OK |
@@ -234,25 +236,25 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Ashby · TensorWave | 44 | 0 | OK |
 | Ashby · Thinking Machines Lab | 54 | 0 | OK |
 | Ashby · d-Matrix | 39 | 0 | OK |
-| Greenhouse · Anthropic | 737 | 0 | OK |
-| Greenhouse · CoreWeave | 340 | 0 | OK |
-| Greenhouse · Databricks | 690 | 1 | OK |
+| Greenhouse · Anthropic | 736 | 0 | OK |
+| Greenhouse · CoreWeave | 342 | 0 | OK |
+| Greenhouse · Databricks | 685 | 1 | OK |
 | Greenhouse · Figure AI | 116 | 0 | OK |
 | Greenhouse · Lightmatter | 78 | 0 | OK |
 | Greenhouse · NewsBreak | 33 | 0 | OK |
 | Greenhouse · Nuance Labs | 6 | 1 | OK |
 | Greenhouse · Nuro | 99 | 2 | OK |
-| Greenhouse · SambaNova | 98 | 6 | OK |
-| Greenhouse · Samsara | 314 | 0 | OK |
+| Greenhouse · SambaNova | 97 | 6 | OK |
+| Greenhouse · Samsara | 315 | 0 | OK |
 | Greenhouse · Scale AI | 151 | 2 | OK |
 | Greenhouse · Snorkel AI | 41 | 0 | OK |
 | Greenhouse · Tenstorrent | 140 | 0 | OK |
-| Greenhouse · Together AI | 83 | 1 | OK |
+| Greenhouse · Together AI | 84 | 2 | OK |
 | Lever · Zoox | 264 | 0 | OK |
-| SimplifyJobs New-Grad-Positions | 55 | 51 | OK |
+| SimplifyJobs New-Grad-Positions | 53 | 49 | OK |
 | speedyapply AI | 14 | 13 | OK |
 | speedyapply SWE | 24 | 20 | OK |
-| vanshb03 | 29 | 29 | OK |
+| vanshb03 | 31 | 31 | OK |
 
 </details>
 
