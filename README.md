@@ -1,6 +1,6 @@
 # AI Infra New-Grad Job Watch
 
-**Last updated:** 2026-12-30 01:37 MST · **142 open roles** · **5 new in the last 24 hours** · 46 of 48 sources read
+**Last updated:** 2026-12-30 09:56 MST · **141 open roles** · **5 new in the last 24 hours** · 46 of 48 sources read
 
 US new-grad and early-career roles in AI/ML infrastructure, checked every 30 minutes. Roles that say they can't sponsor, need US citizenship or a security clearance, are internships, or ask for 3+ years are left out. 🆕 marks roles first seen in the last 24 hours; ⭐ marks infra titles.
 
@@ -15,7 +15,6 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Dec 29 13:26 | **Meta** | 🆕 Software Engineer - Systems | New York City, NY | 2026-12-25 | New grad (list) | List doesn't say | [Apply](https://www.metacareers.com/jobs/1864104884808218) |
 | Dec 28 20:38 | **Matrix Global** | ⭐ AI Engineer | Miami, FL | 2026-12-28 | New grad (list) | List doesn't say | [Apply](https://www.comeet.com/jobs/matrix-ifs/19.00F/ai-engineer/AF.57E) |
 | Dec 28 20:38 | **General Atomics** | ⭐ Machine Learning Engineer 1 | Poway, CA | 2026-12-28 | New grad | List doesn't say | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5236877) |
-| Dec 28 20:38 | **Bitdeer** | ⭐ Site Reliability Engineer Monitoring Platform Software Engineer | Austin, TX; San Jose, CA | 2026-12-28 | New grad (list) | List doesn't say | [Apply](https://bitdeer.breezy.hr/p/ed6314823d0c/apply) |
 | Dec 28 13:46 | **Amentum** | ⭐ Component Lab Computer Engineer | Crane, IN | 2026-12-27 | New grad (list) | List doesn't say | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-IN-Crane/Job-Posting-Title-Component-Lab-Computer-Engineer_R0179234) |
 | Dec 27 18:39 | **Manufacturers and Traders Trust** | ⭐ New Grad 2027: Technology Development Program, Cloud Platform Engineering | Buffalo, NY | 2026-12-24 | New grad | List doesn't say | [Apply](https://go.vansh.nyc/2bm?s=A) |
 | Dec 26 19:51 | **OpenBots** | ⭐ Junior AI Engineer | Sunrise, FL | 2026-12-26 | New grad | List doesn't say | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&id=8a7887a8a1f5f44e01a2079a7ebc0454) |
@@ -155,6 +154,7 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 
 | Closed | Company | Role |
 |---|---|---|
+| Dec 30 | Bitdeer | [Site Reliability Engineer Monitoring Platform Software Engineer](https://bitdeer.breezy.hr/p/ed6314823d0c/apply) |
 | Dec 30 | Quora | [Software Engineer New Grad - Machine Learning Platform - Quora - Remote](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0) |
 | Dec 30 | Amazon | [Jr. Software Development Engineer - New York - NY - Jr. Developer Program](https://www.amazon.jobs/jobs/10628296/apply) |
 | Dec 30 | NVIDIA | [Backend Compiler Engineer - New College Grad 2026](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242) |
@@ -206,14 +206,14 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 |---|---|---|---|
 | Workday · Intel | 0 | 0 | HTTPError: HTTP Error 429: Too Many Requests |
 | Workday · NVIDIA | 0 | 0 | HTTPError: HTTP Error 429: Too Many Requests |
-| Amazon Jobs | 68 | 7 | OK |
+| Amazon Jobs | 69 | 7 | OK |
 | Ashby · Anyscale | 21 | 0 | OK |
 | Ashby · Baseten | 116 | 0 | OK |
 | Ashby · Brain Co. | 40 | 1 | OK |
 | Ashby · Cerebras | 109 | 1 | OK |
 | Ashby · Character.AI | 0 | 0 | OK |
 | Ashby · Cognition | 188 | 0 | OK |
-| Ashby · Cohere | 140 | 0 | OK |
+| Ashby · Cohere | 139 | 0 | OK |
 | Ashby · Crusoe | 238 | 0 | OK |
 | Ashby · Etched | 129 | 3 | OK |
 | Ashby · Fireworks AI | 102 | 0 | OK |
@@ -234,21 +234,21 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Ashby · Thinking Machines Lab | 54 | 0 | OK |
 | Ashby · d-Matrix | 39 | 0 | OK |
 | Greenhouse · Anthropic | 735 | 0 | OK |
-| Greenhouse · CoreWeave | 342 | 0 | OK |
-| Greenhouse · Databricks | 686 | 1 | OK |
+| Greenhouse · CoreWeave | 341 | 0 | OK |
+| Greenhouse · Databricks | 684 | 1 | OK |
 | Greenhouse · Figure AI | 116 | 0 | OK |
 | Greenhouse · Lightmatter | 78 | 0 | OK |
 | Greenhouse · NewsBreak | 33 | 0 | OK |
 | Greenhouse · Nuance Labs | 6 | 1 | OK |
 | Greenhouse · Nuro | 99 | 2 | OK |
 | Greenhouse · SambaNova | 97 | 6 | OK |
-| Greenhouse · Samsara | 315 | 0 | OK |
+| Greenhouse · Samsara | 313 | 0 | OK |
 | Greenhouse · Scale AI | 151 | 2 | OK |
 | Greenhouse · Snorkel AI | 41 | 0 | OK |
 | Greenhouse · Tenstorrent | 142 | 0 | OK |
 | Greenhouse · Together AI | 84 | 2 | OK |
 | Lever · Zoox | 264 | 0 | OK |
-| SimplifyJobs New-Grad-Positions | 53 | 49 | OK |
+| SimplifyJobs New-Grad-Positions | 52 | 48 | OK |
 | speedyapply AI | 14 | 13 | OK |
 | speedyapply SWE | 24 | 20 | OK |
 | vanshb03 | 31 | 31 | OK |
