@@ -1,6 +1,6 @@
 # AI Infra New-Grad Job Watch
 
-**Last updated:** 2027-01-01 02:39 MST · **139 open roles** · **6 new in the last 24 hours** · 46 of 48 sources read
+**Last updated:** 2027-01-01 11:07 MST · **137 open roles** · **6 new in the last 24 hours** · 46 of 48 sources read
 
 US new-grad and early-career roles in AI/ML infrastructure, checked every 30 minutes. Roles that say they can't sponsor, need US citizenship or a security clearance, are internships, or ask for 3+ years are left out. 🆕 marks roles first seen in the last 24 hours; ⭐ marks infra titles.
 
@@ -101,10 +101,8 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Dec 13 09:38 | **Apple** | Software Developer - AI Development Workflows | Sunnyvale, CA | 2026-12-13 | New grad (list) | List doesn't say | [Apply](https://jobs.apple.com/en-us/details/200699328-3956) |
 | Dec 12 03:17 | **Oracle** | ⭐ Software Engineer - Core Infrastructure | Nashville, TN | 2026-12-11 | New grad (list) | List doesn't say | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352948) |
 | Dec 12 03:17 | **Amazon** | Systems Development Engineer, Early Career – 2027 (US) | Seattle, Washington, USA | 2026-12-11 | New grad | Not stated | [Apply](https://www.amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us) |
-| Dec 11 12:22 | **NXP Semiconductors** | ⭐ HPC/Linux DevOps Engineer | Austin, TX | 2026-12-10 | New grad (list) | List doesn't say | [Apply](https://go.vansh.nyc/1XN?s=A) |
 | Dec 10 19:52 | **Mayo Clinic** | ⭐ Associate AI/ML Engineer | Rochester, MN | 2026-12-11 | New grad (list) | List doesn't say | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/390863) |
 | Dec 10 19:52 | **Apple** | AR/VR Applications Engineer - visionOS Spatial Media - Vision Products Software | Sunnyvale, CA | 2026-12-11 | New grad (list) | List doesn't say | [Apply](https://jobs.apple.com/en-us/details/200698930-3956) |
-| Dec 10 02:29 | **Parasail** | ⭐ New Grad 2027: Forward Deploy Engineer, Model Inference | San Mateo, CA | 2026-12-10 | New grad | List doesn't say | [Apply](https://go.vansh.nyc/1WE?s=A) |
 | Dec 10 02:29 | **NVIDIA** | ⭐ Deep Learning Computer Architect - New College Grad 2027 | US, CA, Santa Clara; US, WA, Redmond | 2026-12-09 | New grad | Not stated | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Computer-Architect---New-College-Grad-2027_JR2030918) |
 | Dec 10 02:29 | **Intel** | ⭐ Advanced Packaging Quality and Reliability Engineer | US, New Mexico, Albuquerque | 2026-12-09 | New grad (list) | Not stated | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/Advanced-Packaging-Quality-and-Reliability-Engineer_JR0289133-1) |
 | Dec 09 13:43 | **Amazon** | Forward Deployed Engineer, AWS SDE Early Career (US) 2027 | New York, New York, USA | 2026-12-09 | New grad | Not stated | [Apply](https://www.amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027) |
@@ -152,6 +150,8 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 
 | Closed | Company | Role |
 |---|---|---|
+| Jan 01 | Parasail | [New Grad 2027: Forward Deploy Engineer, Model Inference](https://go.vansh.nyc/1WE?s=A) |
+| Jan 01 | NXP Semiconductors | [HPC/Linux DevOps Engineer](https://go.vansh.nyc/1XN?s=A) |
 | Jan 01 | INDUS Technology | [Software Defined Networking Associate Engineer](https://careers-industechnology.icims.com/jobs/2542/software-defined-networking-associate-engineer/job) |
 | Jan 01 | City of New York | [IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering](https://go.vansh.nyc/24P?s=A) |
 | Dec 31 | NVIDIA | [Backend Compiler Engineer - New College Grad 2026](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242) |
@@ -190,8 +190,6 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Dec 26 | Sopra Steria I2S | [Junior Agentic AI Engineer - m/w/d](https://jobs.smartrecruiters.com/SopraSteria1/744000165790043--junior-agentic-ai-engineer-m-w-d-?oga=true) |
 | Dec 26 | PayPal | [Machine Learning Engineer](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer_R0139483) |
 | Dec 25 | Intel | [Yield Development Engineer](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Yield-Development-Engineer_JR0290006) |
-| Dec 25 | Oracle | [Site Reliability Engineer 1](https://go.vansh.nyc/1TG?s=A) |
-| Dec 25 | PayPal | [Machine Learning Engineer - Machine Learning Engineering](https://paypal.eightfold.ai/careers/job/274923791064) |
 
 ## Sources
 
@@ -229,7 +227,7 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Ashby · Thinking Machines Lab | 54 | 0 | OK |
 | Ashby · d-Matrix | 39 | 0 | OK |
 | Greenhouse · Anthropic | 736 | 0 | OK |
-| Greenhouse · CoreWeave | 343 | 0 | OK |
+| Greenhouse · CoreWeave | 346 | 0 | OK |
 | Greenhouse · Databricks | 683 | 2 | OK |
 | Greenhouse · Figure AI | 116 | 0 | OK |
 | Greenhouse · Lightmatter | 76 | 0 | OK |
@@ -237,7 +235,7 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Greenhouse · Nuance Labs | 6 | 1 | OK |
 | Greenhouse · Nuro | 99 | 2 | OK |
 | Greenhouse · SambaNova | 98 | 6 | OK |
-| Greenhouse · Samsara | 304 | 0 | OK |
+| Greenhouse · Samsara | 306 | 0 | OK |
 | Greenhouse · Scale AI | 152 | 2 | OK |
 | Greenhouse · Snorkel AI | 41 | 0 | OK |
 | Greenhouse · Tenstorrent | 140 | 0 | OK |

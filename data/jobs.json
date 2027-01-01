@@ -1057,21 +1057,6 @@
    "title": "AI FDE (Forward Deployed Engineer) - New Grad (2027)",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002"
   },
-  "go.vansh.nyc/1tg": {
-   "closed_at": "2026-12-25T16:29:43+00:00",
-   "company": "Oracle",
-   "ct": "oracle|1 engineer reliability site",
-   "first_seen": "2026-12-07T00:36:34+00:00",
-   "infra": true,
-   "level": "New grad",
-   "location": "Nashville, TN",
-   "misses": 3,
-   "posted": "2026-12-03",
-   "source": "vanshb03",
-   "sponsorship": "List doesn't say",
-   "title": "Site Reliability Engineer 1",
-   "url": "https://go.vansh.nyc/1TG?s=A"
-  },
   "go.vansh.nyc/1tr": {
    "closed_at": "2026-12-29T20:26:18+00:00",
    "company": "Vals AI",
@@ -1088,13 +1073,14 @@
    "url": "https://go.vansh.nyc/1TR?s=A"
   },
   "go.vansh.nyc/1we": {
+   "closed_at": "2027-01-01T18:07:20+00:00",
    "company": "Parasail",
    "ct": "parasail|deploy engineer forward inference model",
    "first_seen": "2026-12-10T09:29:44+00:00",
    "infra": true,
    "level": "New grad",
    "location": "San Mateo, CA",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-12-10",
    "source": "vanshb03",
    "sponsorship": "List doesn't say",
@@ -1102,13 +1088,14 @@
    "url": "https://go.vansh.nyc/1WE?s=A"
   },
   "go.vansh.nyc/1xn": {
+   "closed_at": "2027-01-01T18:07:20+00:00",
    "company": "NXP Semiconductors",
    "ct": "nxp|devops engineer hpc linux",
    "first_seen": "2026-12-11T19:22:14+00:00",
    "infra": true,
    "level": "New grad (list)",
    "location": "Austin, TX",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-12-10",
    "source": "vanshb03",
    "sponsorship": "List doesn't say",
@@ -1466,21 +1453,6 @@
    "sponsorship": "List doesn't say",
    "title": "Associate AI Engineer",
    "url": "https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001245930006"
-  },
-  "paypal.eightfold.ai/careers/job/274923791064": {
-   "closed_at": "2026-12-25T16:29:43+00:00",
-   "company": "PayPal",
-   "ct": "paypal|engineer engineering learning machine",
-   "first_seen": "2026-12-05T10:52:26+00:00",
-   "infra": true,
-   "level": "New grad (list)",
-   "location": "San Jose, CA",
-   "misses": 3,
-   "posted": "2026-12-03",
-   "source": "SimplifyJobs New-Grad-Positions",
-   "sponsorship": "List doesn't say",
-   "title": "Machine Learning Engineer - Machine Learning Engineering",
-   "url": "https://paypal.eightfold.ai/careers/job/274923791064"
   },
   "pfizer.wd1.myworkdayjobs.com/en-us/pfizercareers/job/united-states---massachusetts---cambridge/translational-ai-engineer_4962398-1": {
    "closed_at": "2026-12-29T20:26:18+00:00",
@@ -2431,6 +2403,6 @@
    "Workday · NVIDIA"
   ],
   "initialized_at": "2026-12-05T10:52:26+00:00",
-  "last_write": "2027-01-01T09:39:23+00:00"
+  "last_write": "2027-01-01T18:07:20+00:00"
  }
 }
