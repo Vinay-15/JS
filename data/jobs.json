@@ -586,7 +586,7 @@
    "infra": true,
    "level": "New grad (list)",
    "location": "Newport, RI",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-10",
    "source": "speedyapply SWE",
    "sponsorship": "List doesn't say",
@@ -728,6 +728,19 @@
    "sponsorship": "List doesn't say",
    "title": "Associate Automation & AI Engineer",
    "url": "https://conagrabrands.wd1.myworkdayjobs.com/en-US/careers_us/job/Omaha-Nebraska/Associate-Automation---AI-Engineer_Req-041581-1"
+  },
+  "edel.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_2001/job/25587": {
+   "company": "Fortinet",
+   "ct": "fortinet|ai applied engineer s",
+   "first_seen": "2027-01-01T01:37:36+00:00",
+   "infra": true,
+   "level": "New grad",
+   "location": "Sunnyvale, CA",
+   "posted": "2026-12-31",
+   "source": "SimplifyJobs New-Grad-Positions",
+   "sponsorship": "List doesn't say",
+   "title": "Early Careers: Applied AI Engineer",
+   "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587"
   },
   "eeho.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_45001/job/351466": {
    "closed_at": "2026-12-31T20:10:40+00:00",
@@ -1110,6 +1123,7 @@
    "infra": true,
    "level": "New grad",
    "location": "San Mateo, CA",
+   "misses": 1,
    "posted": "2026-12-10",
    "source": "vanshb03",
    "sponsorship": "List doesn't say",
@@ -1123,6 +1137,7 @@
    "infra": true,
    "level": "New grad (list)",
    "location": "Austin, TX",
+   "misses": 1,
    "posted": "2026-12-10",
    "source": "vanshb03",
    "sponsorship": "List doesn't say",
@@ -1175,7 +1190,7 @@
    "infra": true,
    "level": "New grad (list)",
    "location": "Long Island City, NY",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-17",
    "source": "vanshb03",
    "sponsorship": "List doesn't say",
@@ -1285,8 +1300,8 @@
    "posted": "2026-12-10",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
-   "title": "AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software",
-   "url": "https://jobs.apple.com/en-us/details/200698930"
+   "title": "AR/VR Applications Engineer - visionOS Spatial Media - Vision Products Software",
+   "url": "https://jobs.apple.com/en-us/details/200698930-3956"
   },
   "jobs.apple.com/en-us/details/200699328-3956": {
    "company": "Apple",
@@ -1466,6 +1481,19 @@
    "sponsorship": "List doesn't say",
    "title": "Software Engineer - Machine Learning",
    "url": "https://www.metacareers.com/jobs/4613457905576736"
+  },
+  "myjobs.adp.com/hmsacareers/cx/job-details": {
+   "company": "HMSA",
+   "ct": "hmsa|ai associate engineer",
+   "first_seen": "2027-01-01T01:37:36+00:00",
+   "infra": true,
+   "level": "New grad (list)",
+   "location": "Honolulu, HI",
+   "posted": "2026-12-31",
+   "source": "SimplifyJobs New-Grad-Positions",
+   "sponsorship": "List doesn't say",
+   "title": "Associate AI Engineer",
+   "url": "https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001245930006"
   },
   "paypal.eightfold.ai/careers/job/274923791064": {
    "closed_at": "2026-12-25T16:29:43+00:00",
@@ -1848,21 +1876,6 @@
    "title": "Intel Foundry Module Equipment Engineer - Dielectrics",
    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Intel-Foundry-Module-Equipment-Engineer---Dielectrics_JR0289262"
   },
-  "wd:jr0289321": {
-   "closed_at": "2026-12-24T21:28:26+00:00",
-   "company": "Intel",
-   "ct": "intel|engineer npi",
-   "first_seen": "2026-12-06T18:12:13+00:00",
-   "infra": false,
-   "level": "New grad (list)",
-   "location": "Malaysia, Penang",
-   "misses": 3,
-   "posted": "2026-11-20+",
-   "source": "Workday · Intel",
-   "sponsorship": "Not read",
-   "title": "NPI Engineer",
-   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Penang/NPI-Engineer_JR0289321"
-  },
   "wd:jr0289470": {
    "company": "Intel",
    "ct": "intel|cellset engineer foundry frame intel process td",
@@ -1875,21 +1888,6 @@
    "sponsorship": "Not stated",
    "title": "Intel Foundry Process TD Frame CellSet Engineer",
    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Intel-Foundry-Process-TD-Frame-CellSet-Engineer_JR0289470"
-  },
-  "wd:jr0289599": {
-   "closed_at": "2026-12-24T21:28:26+00:00",
-   "company": "Intel",
-   "ct": "intel|engineer module tcm",
-   "first_seen": "2026-12-18T02:43:16+00:00",
-   "infra": false,
-   "level": "New grad (list)",
-   "location": "US, Arizona, Phoenix",
-   "misses": 3,
-   "posted": "2026-12-03",
-   "source": "Workday · Intel",
-   "sponsorship": "Not stated",
-   "title": "TCM Module Engineer",
-   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/TCM-Module-Engineer_JR0289599"
   },
   "wd:jr0289630": {
    "company": "Intel",
@@ -2235,14 +2233,14 @@
    "url": "https://go.vansh.nyc/22f?s=A"
   },
   "wd:jr2021242": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T01:37:36+00:00",
    "company": "NVIDIA",
    "ct": "nvidia|backend compiler engineer",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
    "location": "US, CA, Santa Clara",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-12-02",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
@@ -2289,14 +2287,14 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Compute-Engineer---NVIS_JR2025216"
   },
   "wd:jr2027337": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T01:37:36+00:00",
    "company": "NVIDIA",
    "ct": "nvidia|dl engineer kernel libraries software",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
    "location": "US, CA, Santa Clara",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-11-25",
    "source": "speedyapply SWE",
    "sponsorship": "Not stated",
@@ -2330,14 +2328,14 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Computer-Architect---New-College-Grad-2027_JR2030918"
   },
   "wd:jr2030928": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T01:37:36+00:00",
    "company": "NVIDIA",
    "ct": "nvidia|deep engineer inference learning model optimization software",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
    "location": "2 Locations",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-11-30",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "Not stated",
@@ -2345,14 +2343,14 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928"
   },
   "wd:jr2030999": {
-   "closed_at": null,
+   "closed_at": "2027-01-01T01:37:36+00:00",
    "company": "NVIDIA",
    "ct": "nvidia|compression compute data developer engineer processing technology",
    "first_seen": "2026-12-05T10:52:26+00:00",
    "infra": true,
    "level": "New grad",
    "location": "US, CA, Santa Clara",
-   "misses": 2,
+   "misses": 3,
    "posted": "2026-12-08",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "Not stated",
@@ -2506,6 +2504,6 @@
    "Workday · NVIDIA"
   ],
   "initialized_at": "2026-12-05T10:52:26+00:00",
-  "last_write": "2026-12-31T20:10:40+00:00"
+  "last_write": "2027-01-01T01:37:36+00:00"
  }
 }
