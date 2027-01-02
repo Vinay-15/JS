@@ -1,6 +1,6 @@
 # AI Infra New-Grad Job Watch
 
-**Last updated:** 2027-01-01 17:05 MST · **137 open roles** · **2 new in the last 24 hours** · 46 of 48 sources read
+**Last updated:** 2027-01-01 22:58 MST · **137 open roles** · **0 new in the last 24 hours** · 46 of 48 sources read
 
 US new-grad and early-career roles in AI/ML infrastructure, checked every 30 minutes. Roles that say they can't sponsor, need US citizenship or a security clearance, are internships, or ask for 3+ years are left out. 🆕 marks roles first seen in the last 24 hours; ⭐ marks infra titles.
 
@@ -8,8 +8,8 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 
 | Seen | Company | Role | Location | Posted | Level | Sponsorship | Link |
 |---|---|---|---|---|---|---|---|
-| Dec 31 18:37 | **HMSA** | 🆕 ⭐ Associate AI Engineer | Honolulu, HI | 2026-12-31 | New grad (list) | List doesn't say | [Apply](https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001245930006) |
-| Dec 31 18:37 | **Fortinet** | 🆕 ⭐ Early Careers: Applied AI Engineer | Sunnyvale, CA | 2026-12-31 | New grad | List doesn't say | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587) |
+| Dec 31 18:37 | **HMSA** | ⭐ Associate AI Engineer | Honolulu, HI | 2026-12-31 | New grad (list) | List doesn't say | [Apply](https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001245930006) |
+| Dec 31 18:37 | **Fortinet** | ⭐ Early Careers: Applied AI Engineer | Sunnyvale, CA | 2026-12-31 | New grad | List doesn't say | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587) |
 | Dec 31 13:10 | **Modern Relay** | ⭐ AI Engineer | USA +3 | 2026-12-31 | New grad (list) | List doesn't say | [Apply](https://app.dover.io/apply/job/b4b3a557-0d31-4b64-9696-0ac7be037382/) |
 | Dec 31 13:10 | **CoreVC** | ⭐ Associate AI Engineer | Los Angeles, CA | 2026-12-31 | New grad (list) | List doesn't say | [Apply](https://app.dover.io/apply/job/b6389057-429e-4cd9-9288-9cc5f8a8db7e/) |
 | Dec 31 13:10 | **City of New York** | ⭐ Computer Associate - Software - Level I | New York City, NY | 2026-12-30 | New grad (list) | List doesn't say | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017662126-computer-associate-software-level-i?oga=true) |
@@ -211,7 +211,7 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Ashby · Fireworks AI | 102 | 0 | OK |
 | Ashby · Inferact | 38 | 0 | OK |
 | Ashby · Lambda | 116 | 0 | OK |
-| Ashby · Liquid AI | 23 | 0 | OK |
+| Ashby · Liquid AI | 22 | 0 | OK |
 | Ashby · LiteLLM | 18 | 0 | OK |
 | Ashby · Modal | 73 | 0 | OK |
 | Ashby · OpenAI | 875 | 0 | OK |
@@ -225,7 +225,7 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Ashby · TensorWave | 44 | 0 | OK |
 | Ashby · Thinking Machines Lab | 54 | 0 | OK |
 | Ashby · d-Matrix | 39 | 0 | OK |
-| Greenhouse · Anthropic | 736 | 0 | OK |
+| Greenhouse · Anthropic | 737 | 0 | OK |
 | Greenhouse · CoreWeave | 346 | 0 | OK |
 | Greenhouse · Databricks | 683 | 2 | OK |
 | Greenhouse · Figure AI | 116 | 0 | OK |
@@ -234,13 +234,13 @@ Seen = when this scanner first found it. Posted = the date the site gives. Spons
 | Greenhouse · Nuance Labs | 6 | 1 | OK |
 | Greenhouse · Nuro | 99 | 2 | OK |
 | Greenhouse · SambaNova | 98 | 6 | OK |
-| Greenhouse · Samsara | 310 | 0 | OK |
+| Greenhouse · Samsara | 311 | 0 | OK |
 | Greenhouse · Scale AI | 152 | 2 | OK |
 | Greenhouse · Snorkel AI | 41 | 0 | OK |
 | Greenhouse · Tenstorrent | 140 | 0 | OK |
 | Greenhouse · Together AI | 84 | 2 | OK |
 | Lever · Zoox | 264 | 0 | OK |
-| SimplifyJobs New-Grad-Positions | 45 | 43 | OK |
+| SimplifyJobs New-Grad-Positions | 43 | 41 | OK |
 | speedyapply AI | 19 | 17 | OK |
 | speedyapply SWE | 22 | 19 | OK |
 | vanshb03 | 24 | 24 | OK |

@@ -750,6 +750,7 @@
    "infra": true,
    "level": "New grad (list)",
    "location": "Nashville, TN",
+   "misses": 1,
    "posted": "2026-12-11",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
@@ -763,7 +764,7 @@
    "infra": true,
    "level": "New grad (list)",
    "location": "Rochester, MN",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-11",
    "source": "speedyapply AI",
    "sponsorship": "List doesn't say",
@@ -777,7 +778,7 @@
    "infra": true,
    "level": "New grad (list)",
    "location": "Rochester, MN",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-11",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
@@ -1258,7 +1259,7 @@
    "infra": false,
    "level": "New grad (list)",
    "location": "Sunnyvale, CA",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-11",
    "source": "SimplifyJobs New-Grad-Positions",
    "sponsorship": "List doesn't say",
@@ -2391,6 +2392,6 @@
    "Workday · NVIDIA"
   ],
   "initialized_at": "2026-12-05T10:52:26+00:00",
-  "last_write": "2027-01-02T00:05:21+00:00"
+  "last_write": "2027-01-02T05:58:42+00:00"
  }
 }
